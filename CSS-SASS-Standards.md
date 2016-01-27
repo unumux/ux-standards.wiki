@@ -1,4 +1,3 @@
-# CSS/SASS Standards
 Styleguide - In Process :neckbeard:
 
 # Contents
