@@ -1,5 +1,5 @@
 ### Code Standards
-- [CSS](CSS-Standards)
+- [CSS](CSS-&-SASS-Standards)
 
 ### Development Environment
 - [Atom](Atom)
