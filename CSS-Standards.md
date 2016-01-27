@@ -1,0 +1,120 @@
+# CSS/SASS Standards
+Styleguide - In Process :neckbeard:
+
+# Contents
+* [Scaffolding](https://github.com/unumux/css-standards#star-scaffolding)
+
+* [Formatting](https://github.com/unumux/css-standards#star-formatting)
+
+* [Selectors](https://github.com/unumux/css-standards#star-selectors)
+
+* [Properties and Values](https://github.com/unumux/css-standards#star-properties-and-values)
+
+* [Comments](https://github.com/unumux/css-standards#star-comments)
+
+* [Future Discussion Items](https://github.com/unumux/css-standards#star-future-discussion-items)
+
+## :star: Best Practices
+1. If you are attempting to fix an issue, attempt to remove code before adding more.
+
+2. **OOCSS, BEM, Atomic Methodologies**
+
+## :star: Scaffolding
+1. **Basic setup of global resets**
+
+2. **Folder structure for SASS partials**
+
+3. **Common global rules**
+
+## :star: Formatting
+1. Everything is lowercase
+
+2. Use double quotes "like this"
+
+3. Length of code or comment lines should be 80 characters or less
+
+4. Remove empty rulesets
+
+5. **Structure and Spacing**
+  * Tabs should equal 4 spaces
+  * Vendor prefixes should be aligned
+  ```css
+    .example {
+      -webkit-border-radius: 3px;
+         -moz-border-radius: 3px;
+              border-radius: 3px;
+    }
+  ```
+  * Selectors and declarations should be written on single lines
+  ```css
+    .a,
+    .h1,
+    .p {
+      color: blue;
+      font-size: 10px;
+    }
+  ```
+  * Rulesets should be properly spaced (see below)
+  ```css
+    .example {
+      property-name: value;
+    }
+
+    .another-example {
+      property-name: value;
+    }
+  ```
+  * Combinators should have a space before and after
+  ```css
+    header > ul {
+
+    }
+  ```
+
+## :star: Selectors
+1. **Specificity**
+
+2. **Nesting**
+  * Do not nest more than three selectors deep
+
+3. **Classes vs. IDs**
+  * Use dashes over camelCasing in class names. Underscores are only okay if they are part of a methodology.
+  ```css
+      .this-is-good {
+        //code
+      }
+
+      .thisIsBad {
+        //code
+      }
+  ```
+  * Do not use IDs as selectors
+
+4. **JavaScript Hooks**
+
+## :star: Properties and Values
+1. **Order of Properties**
+
+2. **Values**
+  * Shorten color values when possible
+  * Be consistent with the units used throughout your document
+  * Line-Height value should be unitless
+  ```css
+      .good-example {
+        line-height: 10;
+      }
+  ```
+  * Values less than 1 should have a leading zero - 0.5
+
+
+## :star: Comments
+1. Use line comments (//) over block comments
+2. Put comments on their own line (avoid end-of-line comments)
+3. Write detailed comments for code that isn't self-documenting:
+  * Uses of z-index
+  * Compatibility or browser-specific hacks
+
+## :star: Future Discussion Items
+* Shorthand Properties (for the Properties Sections)
+* Media Queries
+* Mixins and Variables
