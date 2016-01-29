@@ -1,17 +1,17 @@
 Styleguide - In Process :neckbeard:
 
 # Contents
-* [Scaffolding](https://github.com/unumux/css-standards#star-scaffolding)
+* [Scaffolding](#star-scaffolding)
 
-* [Formatting](https://github.com/unumux/css-standards#star-formatting)
+* [Formatting](#star-formatting)
 
-* [Selectors](https://github.com/unumux/css-standards#star-selectors)
+* [Selectors](#star-selectors)
 
-* [Properties and Values](https://github.com/unumux/css-standards#star-properties-and-values)
+* [Properties and Values](#star-properties-and-values)
 
-* [Comments](https://github.com/unumux/css-standards#star-comments)
+* [Comments](#star-comments)
 
-* [Future Discussion Items](https://github.com/unumux/css-standards#star-future-discussion-items)
+* [Future Discussion Items](#star-future-discussion-items)
 
 ## :star: Best Practices
 1. If you are attempting to fix an issue, attempt to remove code before adding more.
