@@ -3,3 +3,6 @@
 
 ### Development Environment
 - [Atom](Atom)
+
+### Notes
+- [Notes](Notes)
