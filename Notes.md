@@ -6,8 +6,6 @@ No pages folder name, no page specific css partials – all css should be compon
 
 Read up on bootstrap 4
 
-Mina 
-
 Index file inside each folder
 
 
