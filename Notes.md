@@ -1,4 +1,4 @@
-# Notes on SCSS folder structure so far
+## Notes on SCSS folder structure so far
 
 Agree on what we should call each folder in the sass structure
 
@@ -8,19 +8,19 @@ No 'pages' folder name, no page specific css partials – all css should be brok
 
 Index file inside each folder
 
-## Proposed Folder Structure
+### Proposed Folder Structure
 
 * Variables should never be things like “$ocean” within a project. Strive for things like “$primary” or “$active”
 * Determine framework before coming up with project layout
 
 
-### Themes
+#### Themes
 Colonial life /unum branding…
 
-### Global
+#### Global
 Framework-only
 
-### Components
+#### Components
 Table, button etc
 
 * Components should be defined in the framework and not in the project…
