@@ -14,8 +14,8 @@ Index file inside each folder
 
 ## Folder structure
 
-Variables should never be things like “$ocean” within a project. Strive for things like “$primary” or “$active”
-
+- Variables should never be things like “$ocean” within a project. Strive for things like “$primary” or “$active”
+- Determine framework before coming up with project layout
 
 
 ### Themes
@@ -28,7 +28,3 @@ Framework-only
 Table, button etc
 
 * Components should be defined in the framework and not in the project…
-
-
-
-Determine framework before coming up with project layout
