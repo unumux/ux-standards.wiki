@@ -1,5 +1,6 @@
-### Code Standards
-- [CSS](CSS-&-SASS-Standards)
+### Styles
+- [CSS & SASS Standards](CSS-&-SASS-Standards)
+- [Linting](https://github.com/unumux/stylelint-config-unumux)
 
 ### Development Environment
 - [Atom](Atom)
