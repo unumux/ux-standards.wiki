@@ -37,13 +37,13 @@ Styleguide - In Process :neckbeard:
 
 3. **Common global rules**
     * Variable names should not be how something looks, but rather what the something *does*.
-      ```css
-         $primaryColor: #fefefe;
-      ```   
-      not 
-      ```css
-         $ocean: #2200bb;
-      ```
+    ```css
+       $primaryColor: #fefefe;
+    ```   
+    not 
+    ```css
+       $ocean: #2200bb;
+    ```
 
 ## :star: Formatting
 1. Everything is lowercase
