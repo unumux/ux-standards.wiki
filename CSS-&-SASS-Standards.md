@@ -24,8 +24,8 @@ Styleguide - In Process :neckbeard:
 2. **Folder structure for SASS partials**
     1. :white_check_mark: There should be only one css file in the root, along with folders for each partial:  
         * **styles** - (project's root styles folder)
-            * :white_check_mark: style.min.css
-            * :white_check_mark: style.scss
+            * :white_check_mark: site.min.css
+            * :white_check_mark: site.scss
             * :exclamation: **helpers**
                 _index.scss
                 _mixins.scss
@@ -36,6 +36,7 @@ Styleguide - In Process :neckbeard:
                 * :white_check_mark: _index.scss
 
 3. **Common global rules**
+* Variable names should not be detail how something looks, but rather what the something * does *.
 
 ## :star: Formatting
 1. Everything is lowercase
