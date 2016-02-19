@@ -25,9 +25,9 @@ Styleguide - In Process :neckbeard:
     1. There should be only one css file in the root, along with folders for each partial:  
      * styles - (project's root styles folder)
         * style.min.css
-        * **_partials folder 1 **
+        * **_partials folder 1**
             *_index.scss
-        * **_partials folder 2 **     
+        * **_partials folder 2**     
 
 
 3. **Common global rules**
