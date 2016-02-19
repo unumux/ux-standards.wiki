@@ -38,10 +38,12 @@ Styleguide - In Process :neckbeard:
 3. **Common global rules**
     * Variable names should not be how something looks, but rather what the something *does*.
     ```css
+       //THIS IS GOOD
        $primaryColor: #fefefe;
     ```   
-    not 
+
     ```css
+       // THIS IS BAD
        $ocean: #2200bb;
     ```
 
