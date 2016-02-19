@@ -26,6 +26,10 @@ Styleguide - In Process :neckbeard:
         * **styles** - (project's root styles folder)
             * :white_check_mark: style.min.css
             * :white_check_mark: style.scss
+            * :exclamation: **helpers**
+                _index.scss
+                _mixins.scss
+                _variables.scss
             * **partials folder 1**
                 * :white_check_mark: _index.scss
             * **partials folder 2**    
