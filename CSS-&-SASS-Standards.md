@@ -36,7 +36,7 @@ Styleguide - In Process :neckbeard:
                 * :white_check_mark: _index.scss
 
 3. **Common global rules**
-    * Variable names should not be detail how something looks, but rather what the something * does *.
+    * Variable names should not be detail how something looks, but rather what the something **does**.
 
 ## :star: Formatting
 1. Everything is lowercase
