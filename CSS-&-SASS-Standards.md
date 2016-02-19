@@ -22,7 +22,7 @@ Styleguide - In Process :neckbeard:
 1. **Basic setup of global resets**
 
 2. **Folder structure for SASS partials**
-    1. There should be only one css file in the root, along with folders for each partial:  
+    :white_check_mark:1. There should be only one css file in the root, along with folders for each partial:  
         * **styles** - (project's root styles folder)
             * style.min.css
             * style.scss
