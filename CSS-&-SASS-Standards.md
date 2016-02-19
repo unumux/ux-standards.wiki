@@ -30,9 +30,9 @@ Styleguide - In Process :neckbeard:
                 _index.scss
                 _mixins.scss
                 _variables.scss
-            * **partials folder 1**
+            * :exclamation: **sample partials folder**
                 * :white_check_mark: _index.scss
-            * **partials folder 2**    
+            * :exclamation: **sample partials folder 2**    
                 * :white_check_mark: _index.scss
 
 3. **Common global rules**
