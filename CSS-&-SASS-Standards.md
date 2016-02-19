@@ -43,7 +43,7 @@ Styleguide - In Process :neckbeard:
     ```   
 
     ```css
-       // THIS IS BAD
+       //THIS IS BAD
        $ocean: #2200bb;
     ```
 
