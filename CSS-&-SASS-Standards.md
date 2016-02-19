@@ -26,7 +26,7 @@ Styleguide - In Process :neckbeard:
      * styles - (project's root styles folder)
         * style.min.css
         * **_partials folder 1**
-            *_index.scss
+            * _index.scss
         * **_partials folder 2**     
 
 
