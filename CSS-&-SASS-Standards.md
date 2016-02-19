@@ -23,12 +23,12 @@ Styleguide - In Process :neckbeard:
 
 2. **Folder structure for SASS partials**
     1. There should be only one css file in the root, along with folders for each partial:  
-     * styles - (project's root styles folder)
-        * style.min.css
-        * **_partials folder 1**
-            * _index.scss
-        * **_partials folder 2**     
-
+        * styles - (project's root styles folder)
+            * style.min.css
+            * **_partials folder 1**
+                * _index.scss
+            * **_partials folder 2**    
+                * _index.scss
 
 3. **Common global rules**
 
