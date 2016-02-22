@@ -27,9 +27,9 @@ Styleguide - In Process :neckbeard:
             * :white_check_mark: site.min.css
             * :white_check_mark: site.scss
             * :exclamation: **helpers**
-                _index.scss
-                _mixins.scss
-                _variables.scss
+                * _index.scss
+                * _mixins.scss
+                * _variables.scss
             * :exclamation: **sample partials folder**
                 * :white_check_mark: _index.scss
             * :exclamation: **sample partials folder 2**    
