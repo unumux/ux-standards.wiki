@@ -39,7 +39,7 @@ Styleguide - In Process :neckbeard:
     * Variable names should not be how something looks, but rather what the something *does*.
     ```css
        //THIS IS GOOD
-       $primaryColor: #fefefe;
+       $primaryColor: #00a3bb;
     ```   
 
     ```css
