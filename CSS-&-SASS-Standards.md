@@ -17,6 +17,11 @@ Styleguide - In Process :neckbeard:
 1. If you are attempting to fix an issue, attempt to remove code before adding more.
 
 2. **OOCSS, BEM, Atomic Methodologies**
+* BEM Methodology for most work
+** Strive for component-based modules, not content-based
+** Helper type file that would contain all mixins and variables referenced in a project
+ 
+
 
 ## :star: Scaffolding
 1. **Basic setup of global resets**
@@ -99,6 +104,7 @@ Styleguide - In Process :neckbeard:
   * Do not nest more than three selectors deep
 
 3. **Classes vs. IDs**
+  * Do not use IDs as selectors
   * Use dashes over camelCasing in class names. Underscores are only okay if they are part of a methodology.
   ```css
       .this-is-good {
@@ -109,7 +115,7 @@ Styleguide - In Process :neckbeard:
         //code
       }
   ```
-  * Do not use IDs as selectors
+
 
 4. **JavaScript Hooks**
 
