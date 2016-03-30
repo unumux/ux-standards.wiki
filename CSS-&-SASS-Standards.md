@@ -107,12 +107,13 @@ Styleguide - In Process :neckbeard:
 
 ## :star: Selectors
 1. **Specificity**
-    1. Using BEM principles, attempt to keep one class per element. 
-        * This decreases specificity issues, leaky css, and aids in future-proofing code.
+    * Attempt to keep one class per element. 
+        1. This decreases specificity issues, leaky css, and aids in future-proofing code.
+        2. Enforcing BEM principles will help maintain this code structure.
 2. **Nesting**
-  * Do not nest selectors.
-    1. If you must, no more than three selectors deep
-    2. Again enforcing BEM principles will assist you in keeping to this rule.
+    * Do not nest selectors.
+        1. If you have no choice, nest no more than three selectors deep.
+        2. Again enforcing BEM principles will assist you in keeping to this rule.
 
 3. **Classes vs. IDs**
   * Do not use IDs as selectors
