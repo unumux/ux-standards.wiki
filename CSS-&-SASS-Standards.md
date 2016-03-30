@@ -55,8 +55,8 @@ Styleguide - In Process :neckbeard:
     ```css
        // Import from mixins
        .required {
-       @import "basic-format";
-       color: $primaryColor;
+           @import "basic-format";
+           color: $primaryColor;
        }
     ```
 
