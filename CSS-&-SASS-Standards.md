@@ -17,9 +17,9 @@ Styleguide - In Process :neckbeard:
 1. If you are attempting to fix an issue, attempt to remove code before adding more.
 
 2. **OOCSS, BEM, Atomic Methodologies**
-* BEM Methodology for most work
-** Strive for component-based modules, not content-based
-** Helper type file that would contain all mixins and variables referenced in a project
+    1. BEM Methodology for most work
+        * Strive for component-based modules, not content-based
+        * Helper type file that would contain all mixins and variables referenced in a project
  
 
 
