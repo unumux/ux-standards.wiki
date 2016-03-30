@@ -51,6 +51,14 @@ Styleguide - In Process :neckbeard:
        //THIS IS BAD
        $ocean: #00a3bb;
     ```
+    * Import mixins using @import, reserve using @extend for very specific use cases
+    ```css
+       // Import from mixins
+       .required {
+       @import "basic-format";
+       color: $primaryColor;
+       }
+    ```
 
 ## :star: Formatting
 1. Everything is lowercase
