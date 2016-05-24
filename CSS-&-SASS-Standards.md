@@ -152,6 +152,7 @@ Styleguide - In Process :neckbeard:
     * Attempt to keep one class per element. 
         1. This decreases specificity issues, leaky css, and aids in future-proofing code.
         2. Enforcing BEM principles will help maintain this code structure.
+
 2. **Nesting**
     * Do not nest selectors.
         1. If you have no choice, nest no more than three selectors deep.
