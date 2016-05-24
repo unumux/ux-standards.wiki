@@ -5,6 +5,8 @@ Styleguide - In Process :neckbeard:
 
 * [Formatting](#star-formatting)
 
+* [SCSS](#star-scss)
+
 * [Selectors](#star-selectors)
 
 * [Properties and Values](#star-properties-and-values)
@@ -104,6 +106,46 @@ Styleguide - In Process :neckbeard:
 
     }
   ```
+
+## :star: SCSS
+1. **Basic scss formatting**
+    * Don't nest more than 4 selectors deep unless unavoidable (existing code exceptions)
+    * Start with attributes for the element, then media queries for the element, then nested selectors' attributes and MQs
+```css
+    .pageContent {
+        background: #fff;
+        margin-bottom: 1.5em;
+
+    @media only screen and (min-width: 768px) {
+        box-sizing: border-box;
+    }
+
+    @media only screen and (min-width: 1024px) {
+        width: 65%;
+    }
+
+    &__view {
+        color: #fff;
+        margin-bottom: 20px;
+        background: $moss;
+
+        @media only screen and (min-width: 768px) {
+            margin-left: 20px;
+        }
+
+        @media only screen and (min-width: 1024px) {
+            width: 30%;
+            display: inline-block;
+        }
+
+        .wrapper {
+            padding: 10px 15px 15px;
+            position: relative;
+            min-height: 150px;
+        }
+    }
+}
+```
 
 ## :star: Selectors
 1. **Specificity**
