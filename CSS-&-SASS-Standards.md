@@ -5,8 +5,6 @@ Styleguide - In Process :neckbeard:
 
 * [Formatting](#star-formatting)
 
-* [SCSS](#star-scss)
-
 * [Selectors](#star-selectors)
 
 * [Properties and Values](#star-properties-and-values)
@@ -106,11 +104,37 @@ Styleguide - In Process :neckbeard:
 
     }
   ```
+    
+## :star: Selectors
+1. **Specificity**
+    * Attempt to keep one class per element. 
+        1. This decreases specificity issues, leaky css, and aids in future-proofing code.
+        2. Enforcing BEM principles will help maintain this code structure.
 
-## :star: SCSS
-1. **Basic scss formatting**
-    * Don't nest more than 4 selectors deep unless unavoidable (existing code exceptions)
-    * Start with attributes for the element, then media queries for the element, then nested selectors' attributes and MQs
+2. **Nesting**
+    * Do not nest selectors.
+        1. If you have no choice, nest no more than three selectors deep.
+        2. Again enforcing BEM principles will assist you in keeping to this rule.
+
+3. **Classes vs. IDs**
+  * Do not use IDs as selectors
+  * Use dashes over camelCasing in class names. Underscores are only okay if they are part of a methodology.
+  ```css
+      .this-is-good {
+        //code
+      }
+
+      .thisIsBad {
+        //code
+      }
+  ```
+
+
+4. **JavaScript Hooks**
+
+## :star: Properties and Values
+1. **Order of Properties**
+    * SCSS-Specific: Start with attributes for the element, then media queries for the element, then nested selectors' attributes and MQs:
 ```css
     .pageContent {
         background: #fff;
@@ -146,36 +170,6 @@ Styleguide - In Process :neckbeard:
     }
 }
 ```
-
-## :star: Selectors
-1. **Specificity**
-    * Attempt to keep one class per element. 
-        1. This decreases specificity issues, leaky css, and aids in future-proofing code.
-        2. Enforcing BEM principles will help maintain this code structure.
-
-2. **Nesting**
-    * Do not nest selectors.
-        1. If you have no choice, nest no more than three selectors deep.
-        2. Again enforcing BEM principles will assist you in keeping to this rule.
-
-3. **Classes vs. IDs**
-  * Do not use IDs as selectors
-  * Use dashes over camelCasing in class names. Underscores are only okay if they are part of a methodology.
-  ```css
-      .this-is-good {
-        //code
-      }
-
-      .thisIsBad {
-        //code
-      }
-  ```
-
-
-4. **JavaScript Hooks**
-
-## :star: Properties and Values
-1. **Order of Properties**
 
 2. **Values**
   * Shorten color values when possible
