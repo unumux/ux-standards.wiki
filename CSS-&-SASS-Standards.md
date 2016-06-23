@@ -139,7 +139,7 @@ Styleguide - In Process :neckbeard:
 
 ## :star: Properties and Values
 1. **Order of Properties**
-    * SCSS-Specific: Start with attributes for the element, then media queries for the element, then nested selectors' attributes and MQs:
+    * :exclamation: SCSS-Specific: Start with attributes for the element, then media queries for the element, then nested selectors' attributes and MQs:
 ```css
     .pageContent {
         background: #fff;
