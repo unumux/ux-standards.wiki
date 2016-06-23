@@ -53,7 +53,7 @@ Styleguide - In Process :neckbeard:
     ```
     * :exclamation: Alternately, you might use branding colors as bases for your variables, but by extension like so: 
     ```css
-       //Using an existing branding variable, create a more semantic one for the project
+       // Using an existing branding variable, create a more semantic one for the project
        $primaryColor: $ocean;
     ```
     * Import mixins using @import, reserve using @extend for very specific use cases
