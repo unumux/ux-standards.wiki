@@ -105,7 +105,7 @@ Styleguide - In Process :neckbeard:
   ```
   * Combinators should have a space before and after
   ```css
-    header > ul {
+    .block > block__element {
 
     }
   ```
