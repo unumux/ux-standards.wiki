@@ -154,23 +154,23 @@ Styleguide - In Process :neckbeard:
         }
 
         &__view {
+            background: $moss;
             color: #fff;
             margin-bottom: 20px;
-            background: $moss;
-
+            
             @media only screen and (min-width: 768px) {
                 margin-left: 20px;
             }
 
             @media only screen and (min-width: 1024px) {
-                width: 30%;
                 display: inline-block;
+                width: 30%;
             }
 
             .wrapper {
+                min-height: 150px;
                 padding: 10px 15px 15px;
                 position: relative;
-                min-height: 150px;
             }
         }
     }
