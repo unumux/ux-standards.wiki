@@ -145,35 +145,35 @@ Styleguide - In Process :neckbeard:
         background: #fff;
         margin-bottom: 1.5em;
 
-    @media only screen and (min-width: 768px) {
-        box-sizing: border-box;
-    }
-
-    @media only screen and (min-width: 1024px) {
-        width: 65%;
-    }
-
-    &__view {
-        color: #fff;
-        margin-bottom: 20px;
-        background: $moss;
-
         @media only screen and (min-width: 768px) {
-            margin-left: 20px;
+            box-sizing: border-box;
         }
 
         @media only screen and (min-width: 1024px) {
-            width: 30%;
-            display: inline-block;
+            width: 65%;
         }
 
-        .wrapper {
-            padding: 10px 15px 15px;
-            position: relative;
-            min-height: 150px;
+        &__view {
+            color: #fff;
+            margin-bottom: 20px;
+            background: $moss;
+
+            @media only screen and (min-width: 768px) {
+                margin-left: 20px;
+            }
+
+            @media only screen and (min-width: 1024px) {
+                width: 30%;
+                display: inline-block;
+            }
+
+            .wrapper {
+                padding: 10px 15px 15px;
+                position: relative;
+                min-height: 150px;
+            }
         }
     }
-}
 ```
 
 2. **Values**
