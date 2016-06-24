@@ -136,6 +136,10 @@ Styleguide - In Process :neckbeard:
 
 
 4. **JavaScript Hooks**
+  *Sometimes you will need to use JS in order to hook into a module. In that case, a separate class, prefixed with 'js' is recommended
+```html
+    <h1 class="primaryFeature--headline js-toggle">Title</h1>
+```
 
 ## :star: Properties and Values
 1. **Order of Properties**
