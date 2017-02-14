@@ -47,7 +47,7 @@ CSS & SCSS Standards - In Process
 @import "./button/styles/button";
 @import "./dialog/styles/dialog";
 ```
-    3. The component index file should be the name of component - this helps when you have many components open in text editor. This file imports the .scss partials that make up the component, and creates a base mixin:
+The component index file should be the name of component - this helps when you have many components open in text editor. This file imports the .scss partials that make up the component, and creates a base mixin:
 ```css
 //Individual Component root file - for ex. 'banner.scss'
 @mixin base() {
@@ -74,17 +74,17 @@ CSS & SCSS Standards - In Process
        //THIS IS BAD
        $ocean: #00a3bb;
     ```
-    * :exclamation: Alternately, you might use branding colors as bases for your variables, but by extension like so: 
+    *  Use imported or already existing branding or theme colors as bases for your variables, abstracted out: 
     ```css
        // Using an existing branding variable, create a more semantic one for the project
-       $primaryColor: $ocean;
+       $primary-color: $ocean;
     ```
     * Import mixins using @import, reserve using @extend for very specific use cases
     ```css
        // Import from mixins
        .required {
            @import "basic-format";
-           color: $primaryColor;
+           color: $primary-color;
        }
     ```
 
