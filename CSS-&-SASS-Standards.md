@@ -61,17 +61,19 @@ CSS & SCSS Standards - In Process
         @import "./subheading";
         @import "./actions";
     }
-
     ```
 3. **Common global rules**
     * Variable names should not be how something looks, but rather what the something *does*.
     ```css
-       //THIS IS GOOD
-       $primaryColor: #00a3bb;
+       //This is good
+       $primary-color: #00a3bb;
+
+       //This is even BETTER
+       $component-banner-background: $primary-color;
     ```   
 
     ```css
-       //THIS IS BAD
+       //This is BAD
        $ocean: #00a3bb;
     ```
     *  Use imported or already existing branding or theme colors as bases for your variables, abstracted out: 
