@@ -101,7 +101,7 @@ CSS & SCSS Standards - In Process
 2. Use double quotes for properties
 ```css
     .cool__heading--positive {
-        font-family: "Source Sans Pro", sans-serif;
+        font-family: "Open Sans", helvetica, sans-serif;
     }
 ```
 
