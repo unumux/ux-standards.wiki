@@ -78,7 +78,8 @@ CSS & SCSS Standards - In Process
     ```
     *  Use imported or already existing branding or theme colors as bases for your variables, abstracted out: 
     ```css
-       // Using an existing branding variable, create a more semantic one for the project
+       // Using an existing branding variable,
+       // create a more semantic one for the project
        $primary-color: $ocean;
     ```
     * Import mixins using @import, reserve using @extend for very specific use cases
