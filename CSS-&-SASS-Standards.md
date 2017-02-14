@@ -29,24 +29,20 @@ CSS & SCSS Standards - In Process
     1. :white_check_mark: There should be only one css file in the root, along with folders for mixins and components:  
         * **styles** - (project's root styles folder)
             * :white_check_mark: site.min.css
-            * :white_check_mark: site.scss (this pulls in the component index.scss and the [component].scss files)
+            * :white_check_mark: site.scss
             * :white_check_mark: **mixins**
-                * _index.scss
-                * _mixins.scss
-                * _variables.scss
             * :white_check_mark: **components**
-                * _index.scss
-                * banner (folder - named after the component it styles)
-                    *_actions.scss
-                    *_banner.scss 
-                    *_heading.scss (a portion of the component that has its own styles)
+
+        *The site.scss file would pull in the mixins, base styles, vars and component index:  
 
 ```css
-//BASE INDEX FILE
+//Root site.scss
 @import "./components/index";
 @import "./mixins/index";
-             
-//BASE COMPONENT INDEX
+```
+
+```css            
+//Base Component Index - the file in the root of the components folder
 @import "./banner/styles/banner";
 @import "./breadcrumbs/styles/breadcrumbs";
 @import "./button/styles/button";
@@ -54,7 +50,7 @@ CSS & SCSS Standards - In Process
 ```
 *The component index file should be the name of component - this helps when you have many components open in text editor. This file imports the .scss partials that make up the component, and creates a base mixin:
 ```css
-//COMPONENT INDEX for ex 'banner.scss'
+//Component Index for ex 'banner.scss'
 @mixin base() {
     text-align: center;
 }
