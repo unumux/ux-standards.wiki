@@ -34,17 +34,17 @@ CSS & SCSS Standards - In Process
             * :white_check_mark: **components**
     2. The site.scss file would pull in the mixins, base styles, vars and component index:  
         ```css
-        //Root site.scss
-        @import "./components/index";
-        @import "./mixins/index";
+            //Root site.scss
+            @import "./components/index";
+            @import "./mixins/index";
         ```
     3. The root components index will import the base file for each of the component files nested in their own specific component folder:
         ```css            
-        //Base Component Index - the file in the root of the components folder
-        @import "./banner/styles/banner";
-        @import "./breadcrumbs/styles/breadcrumbs";
-        @import "./button/styles/button";
-        @import "./dialog/styles/dialog";
+            //Base Component Index - the file in the root of the components folder
+            @import "./banner/styles/banner";
+            @import "./breadcrumbs/styles/breadcrumbs";
+            @import "./button/styles/button";
+            @import "./dialog/styles/dialog";
         ```
     4. The component index file should be the name of component - this helps when you have many components open in text editor. This file imports the .scss partials that make up the component, and creates a base mixin:
         ```css
