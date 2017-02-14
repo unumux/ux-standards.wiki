@@ -39,28 +39,28 @@ CSS & SCSS Standards - In Process
         @import "./mixins/index";
         ```
     3. The root components index will import the base file for each of the component files nested in their own specific component folder:
-    ```css            
-    //Base Component Index - the file in the root of the components folder
-    @import "./banner/styles/banner";
-    @import "./breadcrumbs/styles/breadcrumbs";
-    @import "./button/styles/button";
-    @import "./dialog/styles/dialog";
-    ```
+        ```css            
+        //Base Component Index - the file in the root of the components folder
+        @import "./banner/styles/banner";
+        @import "./breadcrumbs/styles/breadcrumbs";
+        @import "./button/styles/button";
+        @import "./dialog/styles/dialog";
+        ```
     4. The component index file should be the name of component - this helps when you have many components open in text editor. This file imports the .scss partials that make up the component, and creates a base mixin:
-    ```css
-    //Individual Component root file - for ex. 'banner.scss'
-    @mixin base() {
-        text-align: center;
-    }
+        ```css
+        //Individual Component root file - for ex. 'banner.scss'
+        @mixin base() {
+            text-align: center;
+        }
 
-    .banner {
-        @include base;
+        .banner {
+            @include base;
 
-        @import "./heading";
-        @import "./subheading";
-        @import "./actions";
-    }
-    ```
+            @import "./heading";
+            @import "./subheading";
+            @import "./actions";
+        }
+        ```
 3. **Common global rules**
     * Variable names should not be how something looks, but rather what the something *does*.
     ```css
