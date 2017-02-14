@@ -91,11 +91,27 @@ CSS & SCSS Standards - In Process
     ```
 
 ## :star: Formatting
-1. Everything is lowercase
+1. use all lowercase when creating a class or variable
+```css
+    .cool__heading--positive {...}
 
-2. Use double quotes "like this"
+    $component-heading-text: #ccc;
+```
+
+2. Use double quotes for properties
+```css
+    .cool__heading--positive {
+        font-family: "Source Sans Pro", sans-serif;
+    }
+```
 
 3. Length of code or comment lines should be 80 characters or less
+```css
+    //Dang this is a really long comment, it really had to detail
+    //what happened in this particular segment of css
+    //it should be easy to read without having to scroll
+    //for three hundred characters horizontally
+```
 
 4. Remove empty rulesets
 
