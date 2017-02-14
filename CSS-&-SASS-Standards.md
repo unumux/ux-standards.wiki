@@ -34,12 +34,12 @@ CSS & SCSS Standards - In Process
             * :white_check_mark: **components**
     2. The site.scss file would pull in the mixins, base styles, vars and component index:  
         ```css
-            //Root site.scss
-            @import "./components/index";
-            @import "./mixins/index";
+        //Root site.scss
+        @import "./components/index";
+        @import "./mixins/index";
         ```
     3. The root components index will import the base file for each of the component files nested in their own specific component folder:
-        ```css            
+        ```css
         //Base Component Index - the file in the root of the components folder
         @import "./banner/styles/banner";
         @import "./breadcrumbs/styles/breadcrumbs";
