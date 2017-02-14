@@ -51,7 +51,7 @@ CSS & SCSS Standards - In Process
 @import "./breadcrumbs/styles/breadcrumbs";
 @import "./button/styles/button";
 @import "./dialog/styles/dialog";
-
+```
 *The component index file should be the name of component - this helps when you have many components open in text editor. This file imports the .scss partials that make up the component, and creates a base mixin:
 ```css
 //COMPONENT INDEX for ex 'banner.scss'
