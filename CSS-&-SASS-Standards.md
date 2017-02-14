@@ -1,4 +1,4 @@
-Styleguide - In Process :neckbeard:
+CSS & SCSS Standards - In Process
 
 # Contents
 * [Scaffolding](#star-scaffolding)
@@ -22,12 +22,11 @@ Styleguide - In Process :neckbeard:
         * Helper type file that would contain all mixins and variables referenced in a project
  
 
-
 ## :star: Scaffolding
 1. **Basic setup of global resets**
 
 2. **Folder structure for SASS partials**
-    1. :white_check_mark: There should be only one css file in the root, along with folders for each partial:  
+    1. :white_check_mark: There should be only one css file in the root, along with folders for mixins and components:  
         * **styles** - (project's root styles folder)
             * :white_check_mark: site.min.css
             * :white_check_mark: site.scss (this pulls in the component index.scss and the [component].scss files)
@@ -39,14 +38,13 @@ Styleguide - In Process :neckbeard:
                 * _index.scss
                 * banner (folder - named after the component it styles)
                     *_actions.scss
-                    *_banner.scss (name of component - this helps when you have many components open in text editor. This file imports the .scss partials that make up the component, and creates a base mixin)
+                    *_banner.scss 
                     *_heading.scss (a portion of the component that has its own styles)
 
 ```css
 //BASE INDEX FILE
 @import "./components/index";
 @import "./mixins/index";
-
              
 //BASE COMPONENT INDEX
 @import "./banner/styles/banner";
@@ -54,10 +52,20 @@ Styleguide - In Process :neckbeard:
 @import "./button/styles/button";
 @import "./dialog/styles/dialog";
 
+*The component index file should be the name of component - this helps when you have many components open in text editor. This file imports the .scss partials that make up the component, and creates a base mixin:
+```css
 //COMPONENT INDEX for ex 'banner.scss'
-@import "./heading";
-@import "./subheading";
-@import "./actions";
+@mixin base() {
+    text-align: center;
+}
+
+.banner {
+    @include base;
+
+    @import "./heading";
+    @import "./subheading";
+    @import "./actions";
+}
 
 ```
 3. **Common global rules**
