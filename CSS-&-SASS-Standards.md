@@ -40,11 +40,11 @@ CSS & SCSS Standards - In Process
         ```
     3. The root components index will import the base file for each of the component files nested in their own specific component folder:
         ```css            
-            //Base Component Index - the file in the root of the components folder
-            @import "./banner/styles/banner";
-            @import "./breadcrumbs/styles/breadcrumbs";
-            @import "./button/styles/button";
-            @import "./dialog/styles/dialog";
+        //Base Component Index - the file in the root of the components folder
+        @import "./banner/styles/banner";
+        @import "./breadcrumbs/styles/breadcrumbs";
+        @import "./button/styles/button";
+        @import "./dialog/styles/dialog";
         ```
     4. The component index file should be the name of component - this helps when you have many components open in text editor. This file imports the .scss partials that make up the component, and creates a base mixin:
         ```css
