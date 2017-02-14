@@ -34,35 +34,35 @@ CSS & SCSS Standards - In Process
             * :white_check_mark: **components**
     2. The site.scss file would pull in the mixins, base styles, vars and component index:  
 
-```css
-//Root site.scss
-@import "./components/index";
-@import "./mixins/index";
-```
+    ```css
+    //Root site.scss
+    @import "./components/index";
+    @import "./mixins/index";
+    ```
 
-```css            
-//Base Component Index - the file in the root of the components folder
-@import "./banner/styles/banner";
-@import "./breadcrumbs/styles/breadcrumbs";
-@import "./button/styles/button";
-@import "./dialog/styles/dialog";
-```
-The component index file should be the name of component - this helps when you have many components open in text editor. This file imports the .scss partials that make up the component, and creates a base mixin:
-```css
-//Individual Component root file - for ex. 'banner.scss'
-@mixin base() {
-    text-align: center;
-}
+    ```css            
+    //Base Component Index - the file in the root of the components folder
+    @import "./banner/styles/banner";
+    @import "./breadcrumbs/styles/breadcrumbs";
+    @import "./button/styles/button";
+    @import "./dialog/styles/dialog";
+    ```
+    3. The component index file should be the name of component - this helps when you have many components open in text editor. This file imports the .scss partials that make up the component, and creates a base mixin:
+    ```css
+    //Individual Component root file - for ex. 'banner.scss'
+    @mixin base() {
+        text-align: center;
+    }
 
-.banner {
-    @include base;
+    .banner {
+        @include base;
 
-    @import "./heading";
-    @import "./subheading";
-    @import "./actions";
-}
+        @import "./heading";
+        @import "./subheading";
+        @import "./actions";
+    }
 
-```
+    ```
 3. **Common global rules**
     * Variable names should not be how something looks, but rather what the something *does*.
     ```css
