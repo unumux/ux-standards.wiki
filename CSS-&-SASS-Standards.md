@@ -26,7 +26,7 @@ CSS & SCSS Standards - In Process
 1. **Basic setup of global resets**
 
 2. **Folder structure for SASS partials**
-    1. There should be only one css file in the root, along with folders for mixins and components:  
+    1. There should be only one .css file in the 'style' root, only one .scss file, and folders for mixins and components:  
         * **styles** - (project's root styles folder)
             * :white_check_mark: site.min.css
             * :white_check_mark: site.scss
