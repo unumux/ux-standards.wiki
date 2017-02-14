@@ -32,8 +32,7 @@ CSS & SCSS Standards - In Process
             * :white_check_mark: site.scss
             * :white_check_mark: **mixins**
             * :white_check_mark: **components**
-
-     2. The site.scss file would pull in the mixins, base styles, vars and component index:  
+    2. The site.scss file would pull in the mixins, base styles, vars and component index:  
 
 ```css
 //Root site.scss
