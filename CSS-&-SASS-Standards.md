@@ -91,21 +91,21 @@ CSS & SCSS Standards - In Process
     ```
 
 ## :star: Formatting
-1. use all lowercase when creating a class or variable
+1. use all lowercase when creating a class or variable, or when referencing a div or element:
 ```css
     .cool__heading--positive {...}
 
     $component-heading-text: #ccc;
 ```
 
-2. Use double quotes for properties
+2. Use double quotes for properties:
 ```css
     .cool__heading--positive {
         font-family: "Open Sans", helvetica, sans-serif;
     }
 ```
 
-3. Length of code or comment lines should be 80 characters or less
+3. Length of code or comment lines should be 80 characters or less:
 ```css
     //Dang this is a really long comment, it really had to detail
     //what happened in this particular segment of css
@@ -117,7 +117,7 @@ CSS & SCSS Standards - In Process
 
 5. **Structure and Spacing**
   * Tabs should equal 4 spaces
-  * Vendor prefixes should be aligned
+  * Vendor prefixes should be aligned:
   ```css
     .example {
       -webkit-border-radius: 3px;
@@ -125,7 +125,7 @@ CSS & SCSS Standards - In Process
               border-radius: 3px;
     }
   ```
-  * Selectors and declarations should be written on single lines
+  * Selectors and declarations should be written on single lines:
   ```css
     .a,
     .h1,
@@ -134,7 +134,7 @@ CSS & SCSS Standards - In Process
       font-size: 10px;
     }
   ```
-  * Rulesets should be properly spaced (see below)
+  * Rulesets should have an empty line between them:
   ```css
     .example {
       property-name: value;
@@ -144,7 +144,7 @@ CSS & SCSS Standards - In Process
       property-name: value;
     }
   ```
-  * Combinators should have a space before and after
+  * Combinators should have a space before and after:
   ```css
     .block > block__element {
 
