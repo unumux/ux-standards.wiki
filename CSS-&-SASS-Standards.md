@@ -31,11 +31,17 @@ Styleguide - In Process :neckbeard:
         * **styles** - (project's root styles folder)
             * :white_check_mark: site.min.css
             * :white_check_mark: site.scss
-            * :exclamation: **helpers**
+            * :white_check_mark: **components**
+                * _index.scss
+                * banner (folder)
+                    *_actions.scss
+                    *_banner.scss (name of component - this helps when you have many components open in text editor)
+                    *_content.scss
+                    *_heading.scss
+            * :white_check_mark: **mixins**
                 * _index.scss
                 * _mixins.scss
                 * _variables.scss
-            * :exclamation: **sample partials folder**
                 * :white_check_mark: _index.scss
             * :exclamation: **sample partials folder 2**    
                 * :white_check_mark: _index.scss
