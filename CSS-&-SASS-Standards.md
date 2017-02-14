@@ -30,22 +30,36 @@ Styleguide - In Process :neckbeard:
     1. :white_check_mark: There should be only one css file in the root, along with folders for each partial:  
         * **styles** - (project's root styles folder)
             * :white_check_mark: site.min.css
-            * :white_check_mark: site.scss
-            * :white_check_mark: **components**
-                * _index.scss
-                * banner (folder)
-                    *_actions.scss
-                    *_banner.scss (name of component - this helps when you have many components open in text editor)
-                    *_content.scss
-                    *_heading.scss
+            * :white_check_mark: site.scss (this pulls in the component index.scss and the [component].scss files)
             * :white_check_mark: **mixins**
                 * _index.scss
                 * _mixins.scss
                 * _variables.scss
-                * :white_check_mark: _index.scss
-            * :exclamation: **sample partials folder 2**    
-                * :white_check_mark: _index.scss
+            * :white_check_mark: **components**
+                * _index.scss
+                * banner (folder - named after the component it styles)
+                    *_actions.scss
+                    *_banner.scss (name of component - this helps when you have many components open in text editor. This file imports the .scss partials that make up the component, and creates a base mixin)
+                    *_heading.scss (a portion of the component that has its own styles)
 
+```css
+//BASE INDEX FILE
+@import "./components/index";
+@import "./mixins/index";
+
+             
+//BASE COMPONENT INDEX
+@import "./banner/styles/banner";
+@import "./breadcrumbs/styles/breadcrumbs";
+@import "./button/styles/button";
+@import "./dialog/styles/dialog";
+
+//COMPONENT INDEX for ex 'banner.scss'
+@import "./heading";
+@import "./subheading";
+@import "./actions";
+
+```
 3. **Common global rules**
     * Variable names should not be how something looks, but rather what the something *does*.
     ```css
