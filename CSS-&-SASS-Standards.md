@@ -135,9 +135,10 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 * Do not use IDs as selectors
 * Use dashes over camelCasing in class names. Underscores are used as part of the BEM methodology.
 ```css
-    //This is a good example
+    //This is a good -if verbose- example:
     .primary-banner__heading--postive {...} 
 
+    //This is terrible dont do this:
     .thisIsBad_dontDoThis-BadStuff {...}
 ```
 
