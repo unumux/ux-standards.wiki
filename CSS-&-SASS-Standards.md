@@ -31,13 +31,13 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
   * Use tab indention 
   * Tabs should equal 4 spaces
   * Use a space between the opening brace and the class name:
-    ```css
+  ```css
       //Bad
       .class-name{...}
-   
+ 
       //Good
       .class-name {...}
-    ```
+  ```
   * Vendor prefixes should be aligned:  
   ```css
        .example {
@@ -47,9 +47,9 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
       }
   ```
   * Combinators should have a space before and after:
-    ```css
+  ```css
       .block > block__element {...}
-    ```
+  ```
 
 
   * Use all lowercase when creating a class or variable, or when referencing a div or element:
