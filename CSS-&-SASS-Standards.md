@@ -135,8 +135,18 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 * Write detailed comments for code that isn't self-documenting:
   * Uses of z-index
   * Compatibility or browser-specific hacks
+* Ensure comments are user-friendly (can easily be understood by other devs)
+* highlight purpose or context of item being explained in comment
+```css 
+    // Bad example of a comment:
+    //Class Name
+    .class-name {...}
 
-  * Length of code or comment lines should be 80 characters or less:
+    //Good example of a comment:
+    //Wrapping element for .class-a and .class-b
+    .class-name {...}
+```
+* Length of code or comment lines should be 80 characters or less:
 ```css
     //Dang this is a really long comment, it really had to detail
     //what happened in this particular segment of css
