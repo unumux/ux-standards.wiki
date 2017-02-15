@@ -323,6 +323,6 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 
 ## :star: Future Discussion Items
 **Basic setup of global resets**
-* Shorthand Properties (for the Properties Sections)
+* Shorthand Properties (for the Properties Sections) - Do not use, need to add to guide
 * Media Queries
 * Mixins and Variables
