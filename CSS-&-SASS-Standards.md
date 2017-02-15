@@ -205,11 +205,11 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
   * Shorten color values when possible
   * Be consistent with the units used throughout your document
   * Line-Height value should be unitless
-  ```css
-      .good-example {
+```css
+    .good-example {
         line-height: 10;
-      }
-  ```
+    }
+```
   * Values less than 1 should have a leading zero - 0.5
 
 ## SCSS
@@ -259,7 +259,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
    $primary-color: $ocean;
 ```
 
-###Folder structure for SCSS partials
+### Folder structure for SCSS partials
     * There should be only one .css file in the 'style' root, only one .scss file, and folders for mixins and components:  
         * **styles** - (project's root styles folder)
             * site.min.css
