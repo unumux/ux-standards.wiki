@@ -171,6 +171,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 ```
 ### Classes 
 * Use only classes to do the majority of the styling
+
 ### IDs
 * Use classes to style elements
 * Do not use IDs as selectors
@@ -184,8 +185,6 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 * If you have no choice, apply styles to an element by using nested rulesets no more than three selectors deep.
     *BEM principles will help restrict and enforce this convention for most use cases
 
-
-
 ### JavaScript Hooks
 * Sometimes you will need to use JS in order to hook into a module. In that case, a separate class, prefixed with 'js' is recommended
 ```html
@@ -194,10 +193,22 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 
 ## :star: Rule Properties and Values
 ### Order of Properties
-* SCSS-Specific: Start with attributes for the element, then media queries for the element, then nested selectors' attributes and MQs:
+    * @extends;
+    * @includes;
+    * declaration list (property: name;);
+    * @imports;
+    * media queries{};
+    * :pseudo-states;
+    * { nested elements {}};
+    * { nested classes {}};
+    * repeat the above hierarchy within nested elements/classes.
+
+* SCSS structure: Start with any includes/extends, attributes for the element, property-value pairs, then media queries for the element, then nested selectors' attributes and MQs:
 ```css
-    .page-content {
-        background: #fff;
+    .banner {
+        @include base;
+
+        background-color: #fff;
         margin-bottom: 1.5rem;
 
         @media only screen and (min-width: 768px) {
@@ -208,7 +219,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
             width: 65%;
         }
 
-        &__view {
+        &__heading {
             background: $primary-component-heading-background;
             color: #fff;
             margin-bottom: 1.5rem;
@@ -222,7 +233,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
                 width: 30%;
             }
 
-            .wrapper {
+            &--positive {
                 min-height: 150px;
                 padding-top: 1rem;
                 position: relative;
