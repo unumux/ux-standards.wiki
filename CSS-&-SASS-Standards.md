@@ -1,6 +1,6 @@
 This document is in process
 
-# Contents
+## Contents
 * [Scaffolding](#star-scaffolding)
 
 * [Formatting](#star-formatting)
@@ -16,7 +16,7 @@ This document is in process
 ## CSS Guiding Principles and Practices
 The purpose of this document is to help create consistent CSS/SCSS across the Unum enterprise. This is a living document, and as such can be amended and alterations can be made as real-life examples are addressed.
 
-**Pre-Processor**
+###Pre-Processor###
   * The Unum enterprise is currently using SASS. 
   * [SCSS](http://sass-lang.com/)
 
