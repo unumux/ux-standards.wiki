@@ -1,14 +1,16 @@
 This document is in process
 
 ## Contents
-[SCSS](#scss)   
+
 [Formatting](#formatting)  
 [Selectors](#star-selectors)  
 [Properties and Values](#star-rule-properties-and-values)  
 [Comments](#star-comments)  
-[Future Discussion Items](#star-future-discussion-items)  
+ 
+[SCSS](#scss)  
+[Scaffolding](#star-scaffolding)  
 
-[Scaffolding](#star-scaffolding)
+[Future Discussion Items](#star-future-discussion-items) 
 
 ## CSS Guiding Principles and Practices
 The purpose of this document is to help create consistent CSS/SCSS across the Unum enterprise. This is a living document, and as such can be amended and alterations can be made as real-life examples are addressed.
@@ -200,21 +202,21 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
   ```
   * Values less than 1 should have a leading zero - 0.5
 
-## :star: SCSS
+## SCSS
 * All sass partials should be prefixed with an underscore:
 ```html
     _banner.scss   
 ```
 * All sass files should be using the .scss file extension
 
-## :star: Comments
+## Comments
 1. Use line comments (//) over block comments
 2. Put comments on their own line (avoid end-of-line comments)
 3. Write detailed comments for code that isn't self-documenting:
   * Uses of z-index
   * Compatibility or browser-specific hacks
 
-## :star: Scaffolding
+## Scaffolding
 1. **Basic setup of global resets**
 
 2. **Folder structure for SASS partials**
