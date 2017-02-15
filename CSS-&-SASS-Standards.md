@@ -89,7 +89,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
         font-family: "Open Sans", helvetica, sans-serif;
     }
 ```
-  * All property-value pairs should be on a new line:
+  * All property-value pairs should be on a new line, indented once and have an ending semi-colon:
 ```css
     .class-name {
         color: #fff;
