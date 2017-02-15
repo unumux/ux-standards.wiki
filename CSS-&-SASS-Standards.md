@@ -26,7 +26,6 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
     * Helper type file that would contain all mixins and variables referenced in a project
   * OOCS reference for structural composition (reusable chunks of css for specific modules/components) 
 
-
 ## :star: Formatting
 1. Spacing
   * Use tab indention 
@@ -50,10 +49,10 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
   * Combinators should have a space before and after:
     ```css
       .block > block__element {...}
-  ```
+    ```
 
 
-use all lowercase when creating a class or variable, or when referencing a div or element:
+  * Use all lowercase when creating a class or variable, or when referencing a div or element:
 ```css
     .banner__heading--positive {...}
 
