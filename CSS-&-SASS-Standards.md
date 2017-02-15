@@ -258,11 +258,16 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 
 
 ### SCSS Variables
-*  Use imported or already existing branding or theme colors as bases for your variables, abstracted out: 
+* Use imported or already existing branding or theme colors as bases for your variables, abstracted out and ensure you add 'default' at the end of any variables you create/use that you might need to easily override in a later partial: 
 ```css
-   // Using an existing branding variable,
-   // create a more semantic one for the project
-   $primary-color: $ocean;
+    // Variable from the 'descriptive-colors.scss' theme partial:
+    $color-ocean: #3baecc;
+
+    // Using the descriptive color in the theme palate:
+    $color-text-primary: $color-ocean !default;
+
+    // Using the theme palate color in a component variable:
+    $component-text-heading: $color-text-primary !default;
 ```  
 
 ### Folder structure for SCSS partials
