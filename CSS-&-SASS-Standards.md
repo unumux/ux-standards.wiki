@@ -156,8 +156,22 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 
   
 ## :star: Selectors
-
-### Classes vs. IDs
+### html and attribute selectors
+* Use attribute selectors only when necessary
+```css
+    [type=input] {...}
+```
+* When styling html elements, use only a supplied theme or class (.context-style):
+```css
+    .context-style {
+        h1 {
+            font-weight: 700;
+        }
+    }
+```
+### Classes 
+* Use only classes to do the majority of the styling
+### IDs
 * Use classes to style elements
 * Do not use IDs as selectors
 
