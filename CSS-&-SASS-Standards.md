@@ -1,12 +1,12 @@
 This document is in process
 
 ## Contents
-[Scaffolding](#star-scaffolding)
-[Formatting](#star-formatting)
-[Selectors](#star-selectors)
-[Properties and Values](#star-rule-properties-and-values)
-[Comments](#star-comments)
-[Future Discussion Items](#star-future-discussion-items)
+[Scaffolding](#star-scaffolding)  
+[Formatting](#star-formatting)  
+[Selectors](#star-selectors)  
+[Properties and Values](#star-rule-properties-and-values)  
+[Comments](#star-comments)  
+[Future Discussion Items](#star-future-discussion-items)  
 
 ## CSS Guiding Principles and Practices
 The purpose of this document is to help create consistent CSS/SCSS across the Unum enterprise. This is a living document, and as such can be amended and alterations can be made as real-life examples are addressed.
