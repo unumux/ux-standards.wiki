@@ -89,6 +89,14 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
         font-family: "Open Sans", helvetica, sans-serif;
     }
 ```
+  * All property-value pairs should be on a new line:
+```css
+    .class-name {
+        color: #fff;
+        font-weight: 300;
+        text-decoration: underline;
+```
+
 ### Colors ###
   * Hexadecimal codes should be in lowercase
   * Use shorthand hex notation where available:
