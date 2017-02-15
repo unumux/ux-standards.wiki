@@ -84,7 +84,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
     .example {
       property-name: value;
     }
-
+  
     .another-example {
       property-name: value;
     }
@@ -94,9 +94,9 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
   * Use shorthand hex notation where available:
   ```css
         .class-name {
-            color: #ffffff; //Regular hex notation
+            color: #ffffff; //regular hex notation
         }
-
+  
         //Should be
         .class-name {
             color: #fff; //shortened hex notation
@@ -108,7 +108,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
             color: blue; //bad   
         }
   ```
-
+  
 ## :star: Selectors
 1. **Specificity**
     * In normal usage, try to use only one class per element. 
