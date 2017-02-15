@@ -213,11 +213,13 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
   * Values less than 1 should have a leading zero - 0.5
 
 ## SCSS
-* All sass partials should be prefixed with an underscore:
+### SCSS Basics
+* All sass partials should be prefixed with an underscore and use the .scss file extension:
 ```html
     _banner.scss   
 ```
-* All sass files should be using the .scss file extension
+
+### SCSS Selector Composition
 * Include files should be at the top of the selector:
 ```css
     @mixin base() {
@@ -231,6 +233,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
     
     }
 ```
+* Import mixins using @import, reserve using @extend for very specific use cases.
 * Import files should be at the end of the selector:
 ```css
     @mixin base() {
@@ -246,58 +249,53 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
         @import "subheading";
     }
 ```
+
+
+### SCSS Variables
 *  Use imported or already existing branding or theme colors as bases for your variables, abstracted out: 
 ```css
    // Using an existing branding variable,
    // create a more semantic one for the project
    $primary-color: $ocean;
 ```
-* Import mixins using @import, reserve using @extend for very specific use cases
-```css
-   // Import from mixins
-   .required {
-       @import "basic-format";
-       color: $primary-color;
-   }
-```
 
-2. **Folder structure for SASS partials**
+###Folder structure for SCSS partials
     * There should be only one .css file in the 'style' root, only one .scss file, and folders for mixins and components:  
         * **styles** - (project's root styles folder)
             * site.min.css
             * site.scss
-            * :white_check_mark: **mixins**
-            * :white_check_mark: **components**
+            * **mixins** (folder)
+            * **components** (folder)
     * The site.scss file would pull in the mixins, base styles, vars and component index:  
-    ```css
-        //Root site.scss
-        @import "./components/index";
-        @import "./mixins/index";
-    ```
+```css
+    //Root site.scss
+    @import "./components/index";
+    @import "./mixins/index";
+```
     * The root components index will import the base file for each of the component files nested in their own specific component folder:
-    ```css
-        //Base Component Index - the file in the root of the components folder
-        @import "./banner/styles/banner";
-        @import "./breadcrumbs/styles/breadcrumbs";
-        @import "./button/styles/button";
-        @import "./dialog/styles/dialog";
-    ```
+```css
+    //Base Component Index - the file in the root of the components folder
+    @import "./banner/styles/banner";
+    @import "./breadcrumbs/styles/breadcrumbs";
+    @import "./button/styles/button";
+    @import "./dialog/styles/dialog";
+```
     * The component index file should be the name of component - this helps when you have many components open in text editor. This file imports the .scss partials that make up the component, and creates a base mixin:
-    ```css
-        //Individual Component root file - for ex. 'banner.scss'
-        @mixin base() {
-            text-align: center;
-        }
+```css
+    //Individual Component root file - for ex. 'banner.scss'
+    @mixin base() {
+        text-align: center;
+    }
+     
+   .banner {
+        @include base;
 
-        .banner {
-            @include base;
-
-            @import "./heading";
-            @import "./subheading";
-            @import "./actions";
+        @import "./heading";
+        @import "./subheading";
+        @import "./actions";
         }
-    ```
-3. **Common global rules**
+```
+##Common Global Rules
     * When attempting a fix, always try to remove code before adding more.
     * Variable names should not be how something looks, but rather what the something *does*.
     ```css
