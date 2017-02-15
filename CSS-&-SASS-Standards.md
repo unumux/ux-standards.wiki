@@ -26,7 +26,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
     * Helper type file that would contain all mixins and variables referenced in a project
   * OOCS reference for structural composition (reusable chunks of css for specific modules/components) 
 
-## :star: Formatting
+## Formatting
 ### Spacing ###
   * Use tab indention 
   * Tabs should equal 4 spaces
@@ -58,21 +58,20 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 
       $component-heading-text: #ccc;
   ```
-2. Use double quotes for properties:
+  * Use double quotes for properties:
   ```css
       .banner__heading--positive {
           font-family: "Open Sans", helvetica, sans-serif;
       }
   ```
 
-3. Length of code or comment lines should be 80 characters or less:
-```css
+  * Length of code or comment lines should be 80 characters or less:
+  ```css
     //Dang this is a really long comment, it really had to detail
     //what happened in this particular segment of css
     //it should be easy to read without having to scroll
     //for three hundred characters horizontally
-```
-
+  ```
 
 ### Rule Structure ###
   * Remove empty rulesets
