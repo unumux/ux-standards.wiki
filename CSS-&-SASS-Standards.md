@@ -1,8 +1,8 @@
 This document is in process
 
 ## Contents
-[SCSS](#scss) 
-[Formatting](#star-formatting)  
+[SCSS](#scss)   
+[Formatting](#formatting)  
 [Selectors](#star-selectors)  
 [Properties and Values](#star-rule-properties-and-values)  
 [Comments](#star-comments)  
