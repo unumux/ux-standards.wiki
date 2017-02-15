@@ -97,16 +97,17 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
   ```
   * ##Colors##
     * Hexadecimal codes should be in lowercase
-    * Use shorthand code where available:
-      ```css
+    * Use shorthand hex notation where available:
+    ```css
           .class-name {
-              color: #ffffff; //Regular Notation
+              color: #ffffff; //Regular hex notation
           }
-      //Should be
+
+          //Should be
           .class-name {
-              color: #fff;
+              color: #fff; //shortened hex notation
           }
-      ```
+    ```
     
 ## :star: Selectors
 1. **Specificity**
