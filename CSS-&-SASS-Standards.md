@@ -130,27 +130,30 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 
   
 ## :star: Selectors
-1. **Specificity**
-    * Use class name(s) to apply styles. Avoid using elements for as much as possible except base theme styles. 
-    * This decreases specificity issues, leaky css, and aids in future-proofing code.
 
-2. **Nesting**
-    * Try to avoid using combined or nested selectors.
-    * If you have no choice, apply styles to an element by using nested rulesets no more than three selectors deep.
-      *BEM principles will help restrict and enforce this convention for most use cases
-
-
-3. **Classes vs. IDs**
-  * Do not use IDs as selectors
-  * Use dashes over camelCasing in class names. Underscores are only okay if they are part of a methodology.
+### Classes vs. IDs
+* Do not use IDs as selectors
+* Use dashes over camelCasing in class names. Underscores are used as part of the BEM methodology.
 ```css
-    .this-is-good {...}
+    //This is a good example
+    .primary-banner__heading--postive {...} 
 
-    .thisIsBad {...}
+    .thisIsBad_dontDoThis-BadStuff {...}
 ```
 
-4. **JavaScript Hooks**
-  *Sometimes you will need to use JS in order to hook into a module. In that case, a separate class, prefixed with 'js' is recommended
+### Specificity
+* Use class name(s) to apply styles. Avoid using elements for as much as possible except base theme styles. 
+* This decreases specificity issues, leaky css, and aids in future-proofing code.
+
+### Nesting
+* Try to avoid using combined or nested selectors.
+* If you have no choice, apply styles to an element by using nested rulesets no more than three selectors deep.
+    *BEM principles will help restrict and enforce this convention for most use cases
+
+
+
+### JavaScript Hooks
+* Sometimes you will need to use JS in order to hook into a module. In that case, a separate class, prefixed with 'js' is recommended
 ```html
     <h1 class="primary-feature--headline js-toggle">Title</h1>
 ```
