@@ -13,7 +13,7 @@ This document is in process
 
 * [Future Discussion Items](#star-future-discussion-items)
 
-## :star: Best Practices
+## Guiding Principles and Practices
 1. If you are attempting to fix an issue, attempt to remove code before adding more.
 
 2. **CSS Methodologies**
