@@ -328,7 +328,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
         @import "./heading";
         @import "./subheading";
         @import "./actions";
-        }
+    }
 ```
 ##Common Global Rules
 * When attempting a fix, always try to remove code before adding more.
