@@ -17,10 +17,10 @@ This document is in process
 1. If you are attempting to fix an issue, attempt to remove code before adding more.
 
 2. **CSS Methodologies**
-    1. BEM Methodology for most work
+    1. BEM Methodology for most SCSS/CSS structure
         * Strive for component-based modules, not content-based
         * Helper type file that would contain all mixins and variables referenced in a project
- 
+    2. OOCS for structural composition (reusable chunks of css for specific modules/components) 
 
 ## :star: Scaffolding
 1. **Basic setup of global resets**
