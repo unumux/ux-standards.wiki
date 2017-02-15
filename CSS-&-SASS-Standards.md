@@ -246,6 +246,21 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
         @import "subheading";
     }
 ```
+*  Use imported or already existing branding or theme colors as bases for your variables, abstracted out: 
+```css
+   // Using an existing branding variable,
+   // create a more semantic one for the project
+   $primary-color: $ocean;
+```
+* Import mixins using @import, reserve using @extend for very specific use cases
+```css
+   // Import from mixins
+   .required {
+       @import "basic-format";
+       color: $primary-color;
+   }
+```
+
 2. **Folder structure for SASS partials**
     * There should be only one .css file in the 'style' root, only one .scss file, and folders for mixins and components:  
         * **styles** - (project's root styles folder)
@@ -296,20 +311,6 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
     ```css
        //This is BAD
        $ocean: #00a3bb;
-    ```
-    *  Use imported or already existing branding or theme colors as bases for your variables, abstracted out: 
-    ```css
-       // Using an existing branding variable,
-       // create a more semantic one for the project
-       $primary-color: $ocean;
-    ```
-    * Import mixins using @import, reserve using @extend for very specific use cases
-    ```css
-       // Import from mixins
-       .required {
-           @import "basic-format";
-           color: $primary-color;
-       }
     ```
 
 
