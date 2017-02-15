@@ -20,7 +20,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
   * The Unum enterprise is currently using SASS. 
   * [SCSS](http://sass-lang.com/)
 
-**CSS Methodologies**
+###CSS Methodologies###
   * BEM for most SCSS/CSS structure
     * Strive for component-based modules, not content-based
     * Helper type file that would contain all mixins and variables referenced in a project
@@ -29,41 +29,39 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 
 ## :star: Formatting
 1. Spacing
-* Use tab indention 
+  * Use tab indention 
   * Tabs should equal 4 spaces
-* Use a space between the opening brace and the class name:
-  ```css
-    //Bad
-    .class-name{...}
+  * Use a space between the opening brace and the class name:
+    ```css
+      //Bad
+      .class-name{...}
    
-    //Good
-    .class-name {...}
-  ```
+      //Good
+      .class-name {...}
+    ```
   * Vendor prefixes should be aligned:
-  ```css
-    .example {
-      -webkit-border-radius: 3px;
-         -moz-border-radius: 3px;
-              border-radius: 3px;
-    }
-  ```
+    ```css
+      .example {
+        -webkit-border-radius: 3px;
+           -moz-border-radius: 3px;
+                border-radius: 3px;
+      }
+    ```
   * Combinators should have a space before and after:
-  ```css
-    .block > block__element {
-
-    }
+    ```css
+      .block > block__element {...}
   ```
 
 
 use all lowercase when creating a class or variable, or when referencing a div or element:
 ```css
-    .cool__heading--positive {...}
+    .banner__heading--positive {...}
 
     $component-heading-text: #ccc;
 ```
 2. Use double quotes for properties:
 ```css
-    .cool__heading--positive {
+    .banner__heading--positive {
         font-family: "Open Sans", helvetica, sans-serif;
     }
 ```
