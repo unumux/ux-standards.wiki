@@ -127,7 +127,15 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
             color: blue; //bad   
         }
 ```
+* For examples of color variables, see the section in [SCSS Color Variables](#scss-variables)
+
 ###Comments###
+* Use line comments (//) over block comments
+* Put comments on their own line (avoid end-of-line comments)
+* Write detailed comments for code that isn't self-documenting:
+  * Uses of z-index
+  * Compatibility or browser-specific hacks
+
   * Length of code or comment lines should be 80 characters or less:
 ```css
     //Dang this is a really long comment, it really had to detail
@@ -308,14 +316,6 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
    //This is BAD
    $ocean: #00a3bb;
 ```
-
-## Comments
-* Use line comments (//) over block comments
-* Put comments on their own line (avoid end-of-line comments)
-* Write detailed comments for code that isn't self-documenting:
-  * Uses of z-index
-  * Compatibility or browser-specific hacks
-
 
 
 ## :star: Future Discussion Items
