@@ -34,13 +34,13 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
       .class-name {...}
   ```
   * Vendor prefixes should be aligned:  
-```css
+  ```css
        .example {
         -webkit-border-radius: 3px;
            -moz-border-radius: 3px;
                 border-radius: 3px;
       }
-```
+  ```
   * Combinators should have a space before and after:
   ```css
       .block > block__element {...}
