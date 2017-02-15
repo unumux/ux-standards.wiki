@@ -74,7 +74,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 ```
 
 
-5. **Rule Structure**
+5. ###Rule Structure###
   * Remove empty rulesets
   * Selectors and declarations should be written on single lines:
   ```css
@@ -95,7 +95,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
       property-name: value;
     }
   ```
-  * ##Colors##
+  * ###Colors###
     * Hexadecimal codes should be in lowercase
     * Use shorthand hex notation where available:
     ```css
