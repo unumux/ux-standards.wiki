@@ -153,11 +153,11 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 
 ## :star: Rule Properties and Values
 1. **Order of Properties**
-    * :exclamation: SCSS-Specific: Start with attributes for the element, then media queries for the element, then nested selectors' attributes and MQs:
+    * SCSS-Specific: Start with attributes for the element, then media queries for the element, then nested selectors' attributes and MQs:
 ```css
-    .pageContent {
+    .page-content {
         background: #fff;
-        margin-bottom: 1.5em;
+        margin-bottom: 1.5rem;
 
         @media only screen and (min-width: 768px) {
             box-sizing: border-box;
@@ -168,12 +168,12 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
         }
 
         &__view {
-            background: $moss;
+            background: $primary-component-heading-background;
             color: #fff;
-            margin-bottom: 20px;
+            margin-bottom: 1.5rem;
             
             @media only screen and (min-width: 768px) {
-                margin-left: 20px;
+                margin-left: 1rem;
             }
 
             @media only screen and (min-width: 1024px) {
@@ -183,7 +183,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 
             .wrapper {
                 min-height: 150px;
-                padding: 10px 15px 15px;
+                padding-top: 1rem;
                 position: relative;
             }
         }
