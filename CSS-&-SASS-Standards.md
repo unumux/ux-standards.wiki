@@ -334,17 +334,16 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 * When attempting a fix, always try to remove code before adding more.
 * Variable names should not be how something looks, but rather what the something *does*.
 ```css
-   //This is good
+   //This is ok:
+   $ocean: #00a3bb;
+
+   //This is better:
    $primary-color: #00a3bb;
 
-   //This is even BETTER
+   //This is even BETTER better:
    $component-banner-background: $primary-color;
 ```   
 
-```css
-   //This is BAD
-   $ocean: #00a3bb;
-```
 
 
 ## :star: Future Discussion Items
