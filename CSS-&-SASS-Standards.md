@@ -22,73 +22,6 @@ This document is in process
         * Helper type file that would contain all mixins and variables referenced in a project
     2. OOCS for structural composition (reusable chunks of css for specific modules/components) 
 
-## :star: Scaffolding
-1. **Basic setup of global resets**
-
-2. **Folder structure for SASS partials**
-    * There should be only one .css file in the 'style' root, only one .scss file, and folders for mixins and components:  
-        * **styles** - (project's root styles folder)
-            * :white_check_mark: site.min.css
-            * :white_check_mark: site.scss
-            * :white_check_mark: **mixins**
-            * :white_check_mark: **components**
-    * The site.scss file would pull in the mixins, base styles, vars and component index:  
-    ```css
-        //Root site.scss
-        @import "./components/index";
-        @import "./mixins/index";
-    ```
-    * The root components index will import the base file for each of the component files nested in their own specific component folder:
-    ```css
-        //Base Component Index - the file in the root of the components folder
-        @import "./banner/styles/banner";
-        @import "./breadcrumbs/styles/breadcrumbs";
-        @import "./button/styles/button";
-        @import "./dialog/styles/dialog";
-    ```
-    * The component index file should be the name of component - this helps when you have many components open in text editor. This file imports the .scss partials that make up the component, and creates a base mixin:
-    ```css
-        //Individual Component root file - for ex. 'banner.scss'
-        @mixin base() {
-            text-align: center;
-        }
-
-        .banner {
-            @include base;
-
-            @import "./heading";
-            @import "./subheading";
-            @import "./actions";
-        }
-    ```
-3. **Common global rules**
-    * Variable names should not be how something looks, but rather what the something *does*.
-    ```css
-       //This is good
-       $primary-color: #00a3bb;
-
-       //This is even BETTER
-       $component-banner-background: $primary-color;
-    ```   
-
-    ```css
-       //This is BAD
-       $ocean: #00a3bb;
-    ```
-    *  Use imported or already existing branding or theme colors as bases for your variables, abstracted out: 
-    ```css
-       // Using an existing branding variable,
-       // create a more semantic one for the project
-       $primary-color: $ocean;
-    ```
-    * Import mixins using @import, reserve using @extend for very specific use cases
-    ```css
-       // Import from mixins
-       .required {
-           @import "basic-format";
-           color: $primary-color;
-       }
-    ```
 
 ## :star: Formatting
 1. use all lowercase when creating a class or variable, or when referencing a div or element:
@@ -246,6 +179,75 @@ This document is in process
 3. Write detailed comments for code that isn't self-documenting:
   * Uses of z-index
   * Compatibility or browser-specific hacks
+
+## :star: Scaffolding
+1. **Basic setup of global resets**
+
+2. **Folder structure for SASS partials**
+    * There should be only one .css file in the 'style' root, only one .scss file, and folders for mixins and components:  
+        * **styles** - (project's root styles folder)
+            * :white_check_mark: site.min.css
+            * :white_check_mark: site.scss
+            * :white_check_mark: **mixins**
+            * :white_check_mark: **components**
+    * The site.scss file would pull in the mixins, base styles, vars and component index:  
+    ```css
+        //Root site.scss
+        @import "./components/index";
+        @import "./mixins/index";
+    ```
+    * The root components index will import the base file for each of the component files nested in their own specific component folder:
+    ```css
+        //Base Component Index - the file in the root of the components folder
+        @import "./banner/styles/banner";
+        @import "./breadcrumbs/styles/breadcrumbs";
+        @import "./button/styles/button";
+        @import "./dialog/styles/dialog";
+    ```
+    * The component index file should be the name of component - this helps when you have many components open in text editor. This file imports the .scss partials that make up the component, and creates a base mixin:
+    ```css
+        //Individual Component root file - for ex. 'banner.scss'
+        @mixin base() {
+            text-align: center;
+        }
+
+        .banner {
+            @include base;
+
+            @import "./heading";
+            @import "./subheading";
+            @import "./actions";
+        }
+    ```
+3. **Common global rules**
+    * Variable names should not be how something looks, but rather what the something *does*.
+    ```css
+       //This is good
+       $primary-color: #00a3bb;
+
+       //This is even BETTER
+       $component-banner-background: $primary-color;
+    ```   
+
+    ```css
+       //This is BAD
+       $ocean: #00a3bb;
+    ```
+    *  Use imported or already existing branding or theme colors as bases for your variables, abstracted out: 
+    ```css
+       // Using an existing branding variable,
+       // create a more semantic one for the project
+       $primary-color: $ocean;
+    ```
+    * Import mixins using @import, reserve using @extend for very specific use cases
+    ```css
+       // Import from mixins
+       .required {
+           @import "basic-format";
+           color: $primary-color;
+       }
+    ```
+
 
 ## :star: Future Discussion Items
 * Shorthand Properties (for the Properties Sections)
