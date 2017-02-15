@@ -27,7 +27,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
   * OOCS reference for structural composition (reusable chunks of css for specific modules/components) 
 
 ## :star: Formatting
-1. Spacing
+###1. Spacing###
   * Use tab indention 
   * Tabs should equal 4 spaces
   * Use a space between the opening brace and the class name:
@@ -74,7 +74,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 ```
 
 
-5. ###Rule Structure###
+###4. Rule Structure###
   * Remove empty rulesets
   * Selectors and declarations should be written on single lines:
   ```css
@@ -95,7 +95,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
       property-name: value;
     }
   ```
-  * ###Colors###
+###* Colors###
     * Hexadecimal codes should be in lowercase
     * Use shorthand hex notation where available:
     ```css
