@@ -95,7 +95,18 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
       property-name: value;
     }
   ```
-
+  * ##Colors##
+    * Hexadecimal codes should be in lowercase
+    * Use shorthand code where available:
+      ```css
+          .class-name {
+              color: #ffffff; //Regular Notation
+          }
+      //Should be
+          .class-name {
+              color: #fff;
+          }
+      ```
     
 ## :star: Selectors
 1. **Specificity**
