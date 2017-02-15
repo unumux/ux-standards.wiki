@@ -7,24 +7,54 @@ This document is in process
 
 * [Selectors](#star-selectors)
 
-* [Properties and Values](#star-properties-and-values)
+* [Properties and Values](#star-rule-properties-and-values)
 
 * [Comments](#star-comments)
 
 * [Future Discussion Items](#star-future-discussion-items)
 
-## Guiding Principles and Practices
-1. If you are attempting to fix an issue, attempt to remove code before adding more.
+## CSS Guiding Principles and Practices
+The purpose of this document is to help create consistent CSS/SCSS across the Unum enterprise. This is a living document, and as such can be amended and alterations can be made as real-life examples are addressed.
+
+1. **Pre-Processor**
+The Unum enterprise is currently using SASS. [SCSS](http://sass-lang.com/)
 
 2. **CSS Methodologies**
-    1. BEM Methodology for most SCSS/CSS structure
+    1. BEM for most SCSS/CSS structure
         * Strive for component-based modules, not content-based
         * Helper type file that would contain all mixins and variables referenced in a project
-    2. OOCS for structural composition (reusable chunks of css for specific modules/components) 
+    2. OOCS reference for structural composition (reusable chunks of css for specific modules/components) 
 
 
 ## :star: Formatting
-1. use all lowercase when creating a class or variable, or when referencing a div or element:
+1. Spacing
+* Use tab indention 
+  * Tabs should equal 4 spaces
+* Use a space between the opening brace and the class name:
+  ```css
+    //Bad
+    .class-name{...}
+   
+    //Good
+    .class-name {...}
+  ```
+  * Vendor prefixes should be aligned:
+  ```css
+    .example {
+      -webkit-border-radius: 3px;
+         -moz-border-radius: 3px;
+              border-radius: 3px;
+    }
+  ```
+  * Combinators should have a space before and after:
+  ```css
+    .block > block__element {
+
+    }
+  ```
+
+
+use all lowercase when creating a class or variable, or when referencing a div or element:
 ```css
     .cool__heading--positive {...}
 
@@ -45,26 +75,9 @@ This document is in process
     //for three hundred characters horizontally
 ```
 
-4. Remove empty rulesets
 
-5. **Structure and Spacing**
-  * Tabs should equal 4 spaces
-  * Use a space between the opening brace and the class name:
-  ```css
-    //Bad
-    .class-name{...}
-   
-    //Good
-    .class-name {...}
-  ```
-  * Vendor prefixes should be aligned:
-  ```css
-    .example {
-      -webkit-border-radius: 3px;
-         -moz-border-radius: 3px;
-              border-radius: 3px;
-    }
-  ```
+5. **Rule Structure**
+  * Remove empty rulesets
   * Selectors and declarations should be written on single lines:
   ```css
     .a,
@@ -84,18 +97,14 @@ This document is in process
       property-name: value;
     }
   ```
-  * Combinators should have a space before and after:
-  ```css
-    .block > block__element {
 
-    }
-  ```
     
 ## :star: Selectors
 1. **Specificity**
-    * Attempt to keep one class per element. 
+    * In normal usage, try to use only one class per element. 
         1. This decreases specificity issues, leaky css, and aids in future-proofing code.
-        2. Enforcing BEM principles will help maintain this code structure.
+        2. In SCSS, when targeting a child of a modified parent, using multiple selectors is ok.
+        3. JS hooks are also immune to the one-class guideline.
 
 2. **Nesting**
     * Do not nest selectors.
@@ -122,7 +131,7 @@ This document is in process
     <h1 class="primary-feature--headline js-toggle">Title</h1>
 ```
 
-## :star: Properties and Values
+## :star: Rule Properties and Values
 1. **Order of Properties**
     * :exclamation: SCSS-Specific: Start with attributes for the element, then media queries for the element, then nested selectors' attributes and MQs:
 ```css
