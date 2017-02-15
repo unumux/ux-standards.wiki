@@ -129,15 +129,14 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
   
 ## :star: Selectors
 1. **Specificity**
-    * In normal usage, try to use only one class per element. 
-        1. This decreases specificity issues, leaky css, and aids in future-proofing code.
-        2. In SCSS, when targeting a child of a modified parent, using multiple selectors is ok.
-        3. JS hooks are also immune to the one-class guideline.
+    * Use class name(s) to apply styles. Avoid using elements for as much as possible except base theme styles. 
+    * This decreases specificity issues, leaky css, and aids in future-proofing code.
 
 2. **Nesting**
-    * Do not nest selectors.
-        1. If you have no choice, nest no more than three selectors deep.
-        2. Again enforcing BEM principles will assist you in keeping to this rule.
+    * Try to avoid using combined or nested selectors.
+    * If you have no choice, apply styles to an element by using nested rulesets no more than three selectors deep.
+      *BEM principles will help restrict and enforce this convention for most use cases
+
 
 3. **Classes vs. IDs**
   * Do not use IDs as selectors
