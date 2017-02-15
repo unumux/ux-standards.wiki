@@ -59,8 +59,8 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 ```
 
 ### Rule Structure ###
-  * Remove empty rulesets
-  * Selectors and declarations should be written on single lines:
+* Remove empty rulesets
+* Selectors and declarations should be written on single lines:
 ```css
     .a,
     .h1,
@@ -69,7 +69,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
       font-size: 10px;
     }
 ```
-  * Rulesets should have an empty line between them:
+* Rulesets should have an empty line between them:
 ```css
     .example {
       property-name: value;
@@ -79,13 +79,21 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
       property-name: value;
     }
 ```
-  * Use all lowercase when creating a class or variable, or when referencing a div or element:
+* Use all lowercase when creating a class or variable, or when referencing a div or element:
 ```css
     .banner__heading--positive {...}
 
     $component-heading-text: #ccc;
 ```
-  * Use double quotes for properties:
+* Use dashes over camelCasing in class names. Underscores are used as part of the BEM methodology.
+```css
+    //This is a good -if verbose- example:
+    .primary-banner__heading--postive {...} 
+
+    //This is terrible dont do this:
+    .thisIsBad_dontDoThis-BadStuff {...}
+```
+* Use double quotes for properties:
 ```css
     .banner__heading--positive {
         font-family: "Open Sans", helvetica, sans-serif;
@@ -132,15 +140,8 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 ## :star: Selectors
 
 ### Classes vs. IDs
+* Use classes to style elements
 * Do not use IDs as selectors
-* Use dashes over camelCasing in class names. Underscores are used as part of the BEM methodology.
-```css
-    //This is a good -if verbose- example:
-    .primary-banner__heading--postive {...} 
-
-    //This is terrible dont do this:
-    .thisIsBad_dontDoThis-BadStuff {...}
-```
 
 ### Specificity
 * Use class name(s) to apply styles. Avoid using elements for as much as possible except base theme styles. 
