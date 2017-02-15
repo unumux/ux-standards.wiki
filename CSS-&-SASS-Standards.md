@@ -53,17 +53,17 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 
 
   * Use all lowercase when creating a class or variable, or when referencing a div or element:
-```css
-    .banner__heading--positive {...}
+  ```css
+      .banner__heading--positive {...}
 
-    $component-heading-text: #ccc;
-```
+      $component-heading-text: #ccc;
+  ```
 2. Use double quotes for properties:
-```css
-    .banner__heading--positive {
-        font-family: "Open Sans", helvetica, sans-serif;
-    }
-```
+  ```css
+      .banner__heading--positive {
+          font-family: "Open Sans", helvetica, sans-serif;
+      }
+  ```
 
 3. Length of code or comment lines should be 80 characters or less:
 ```css
