@@ -209,22 +209,39 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
     _banner.scss   
 ```
 * All sass files should be using the .scss file extension
+* Include files should be at the top of the selector:
+```css
+    @mixin base() {
+        color: $primary-component-background-color;
+    }
 
-## Comments
-1. Use line comments (//) over block comments
-2. Put comments on their own line (avoid end-of-line comments)
-3. Write detailed comments for code that isn't self-documenting:
-  * Uses of z-index
-  * Compatibility or browser-specific hacks
+    .class-name {
+        @include base;
 
-## Scaffolding
-1. **Basic setup of global resets**
+        font-weight: bold;
+    
+    }
+```
+* Import files should be at the end of the selector:
+```css
+    @mixin base() {
+        color: $primary-component-background-color;
+    }
 
+    .class-name {
+        @include base;
+
+        font-weight: bold;
+
+        @import "heading";
+        @import "subheading";
+    }
+```
 2. **Folder structure for SASS partials**
     * There should be only one .css file in the 'style' root, only one .scss file, and folders for mixins and components:  
         * **styles** - (project's root styles folder)
-            * :white_check_mark: site.min.css
-            * :white_check_mark: site.scss
+            * site.min.css
+            * site.scss
             * :white_check_mark: **mixins**
             * :white_check_mark: **components**
     * The site.scss file would pull in the mixins, base styles, vars and component index:  
@@ -286,7 +303,18 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
     ```
 
 
+
+## Comments
+1. Use line comments (//) over block comments
+2. Put comments on their own line (avoid end-of-line comments)
+3. Write detailed comments for code that isn't self-documenting:
+  * Uses of z-index
+  * Compatibility or browser-specific hacks
+
+
+
 ## :star: Future Discussion Items
+**Basic setup of global resets**
 * Shorthand Properties (for the Properties Sections)
 * Media Queries
 * Mixins and Variables
