@@ -9,7 +9,6 @@ This document is in process
 [Comments](#star-comments)  
  
 [SCSS](#scss)  
-[Scaffolding](#star-scaffolding)  
 
 [Future Discussion Items](#star-future-discussion-items) 
 
@@ -274,6 +273,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
         }
     ```
 3. **Common global rules**
+    * When attempting a fix, always try to remove code before adding more.
     * Variable names should not be how something looks, but rather what the something *does*.
     ```css
        //This is good
