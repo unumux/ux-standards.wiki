@@ -106,7 +106,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
   ```css 
         .class-name {
             color: blue; //bad   
-      }
+        }
   ```
 
 ## :star: Selectors
