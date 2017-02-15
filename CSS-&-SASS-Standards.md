@@ -156,8 +156,8 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 ```
 
 ## :star: Rule Properties and Values
-1. **Order of Properties**
-    * SCSS-Specific: Start with attributes for the element, then media queries for the element, then nested selectors' attributes and MQs:
+### Order of Properties
+* SCSS-Specific: Start with attributes for the element, then media queries for the element, then nested selectors' attributes and MQs:
 ```css
     .page-content {
         background: #fff;
@@ -194,16 +194,15 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
     }
 ```
 
-
-2. **Values**
-  * Be consistent with the units used throughout your document
-  * Line-height value should be unitless
+### Values
+* Be consistent with the units used throughout your document
+* Line-height value should be unitless
 ```css
     .good-example {
         line-height: 10;
     }
 ```
-  * Values less than 1 should have a leading zero - 0.5
+* Values less than 1 should have a leading zero - 0.5
 
 ## SCSS
 ### SCSS Basics
