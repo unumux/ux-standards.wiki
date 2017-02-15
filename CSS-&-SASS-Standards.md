@@ -38,7 +38,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
       //Good
       .class-name {...}
     ```
-  * Vendor prefixes should be aligned:
+  * Vendor prefixes should be aligned:  
     ```css
       .example {
         -webkit-border-radius: 3px;
