@@ -1,12 +1,14 @@
 This document is in process
 
 ## Contents
-[Scaffolding](#star-scaffolding)  
+[SCSS](#scss) 
 [Formatting](#star-formatting)  
 [Selectors](#star-selectors)  
 [Properties and Values](#star-rule-properties-and-values)  
 [Comments](#star-comments)  
 [Future Discussion Items](#star-future-discussion-items)  
+
+[Scaffolding](#star-scaffolding)
 
 ## CSS Guiding Principles and Practices
 The purpose of this document is to help create consistent CSS/SCSS across the Unum enterprise. This is a living document, and as such can be amended and alterations can be made as real-life examples are addressed.
@@ -140,6 +142,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
   ```
 
 
+
 4. **JavaScript Hooks**
   *Sometimes you will need to use JS in order to hook into a module. In that case, a separate class, prefixed with 'js' is recommended
 ```html
@@ -185,6 +188,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
     }
 ```
 
+
 2. **Values**
   * Shorten color values when possible
   * Be consistent with the units used throughout your document
@@ -196,6 +200,12 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
   ```
   * Values less than 1 should have a leading zero - 0.5
 
+## :star: SCSS
+* All sass partials should be prefixed with an underscore:
+```html
+    _banner.scss   
+```
+* All sass files should be using the .scss file extension
 
 ## :star: Comments
 1. Use line comments (//) over block comments
