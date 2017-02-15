@@ -253,18 +253,14 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
    $primary-color: $ocean;
 ```  
 
-hrm
-
-
 ### Folder structure for SCSS partials
-    * There should be only one .css file in the "style" root, only one .scss file, and folders for mixins and components:  
-        * **styles** - (project's root styles folder)
-            * site.min.css
-            * site.scss
-            * **mixins** (folder)
-            * **components** (folder)
-    * The site.scss file would pull in the mixins, base styles, vars and component index:  
-
+* There should be only one .CSS file in the "style" root, only one .SCSS file, and folders for mixins and components:  
+    * **styles** - (project's root styles folder)
+        * site.min.css
+        * site.scss
+        * **mixins** (folder)
+        * **components** (folder)
+* The site.scss file would pull in the mixins, base styles, vars and component index:  
 ```css
     //Root site.scss
     @import "./components/index";
