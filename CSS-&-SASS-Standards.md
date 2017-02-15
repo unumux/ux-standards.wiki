@@ -94,25 +94,25 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
       property-name: value;
     }
   ```
-###* Colors###
-    * Hexadecimal codes should be in lowercase
-    * Use shorthand hex notation where available:
-    ```css
-          .class-name {
-              color: #ffffff; //Regular hex notation
-          }
+### Colors ###
+  * Hexadecimal codes should be in lowercase
+  * Use shorthand hex notation where available:
+  ```css
+        .class-name {
+            color: #ffffff; //Regular hex notation
+        }
 
-          //Should be
-          .class-name {
-              color: #fff; //shortened hex notation
-          }
-    ```
-    * Do not use named colors:
-    ```css 
-          .class-name {
-              color: blue; //bad   
-          }
-    ```
+        //Should be
+        .class-name {
+            color: #fff; //shortened hex notation
+        }
+  ```
+  * Do not use named colors:
+  ```css 
+        .class-name {
+            color: blue; //bad   
+        }
+  ```
 
 ## :star: Selectors
 1. **Specificity**
