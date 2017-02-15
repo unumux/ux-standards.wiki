@@ -16,11 +16,11 @@ This document is in process
 ## CSS Guiding Principles and Practices
 The purpose of this document is to help create consistent CSS/SCSS across the Unum enterprise. This is a living document, and as such can be amended and alterations can be made as real-life examples are addressed.
 
-1. **Pre-Processor**
+**Pre-Processor**
   * The Unum enterprise is currently using SASS. 
   * [SCSS](http://sass-lang.com/)
 
-2. **CSS Methodologies**
+**CSS Methodologies**
   * BEM for most SCSS/CSS structure
     * Strive for component-based modules, not content-based
     * Helper type file that would contain all mixins and variables referenced in a project
