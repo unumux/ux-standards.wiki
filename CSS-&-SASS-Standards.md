@@ -102,12 +102,12 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
             color: #fff; //shortened hex notation
         }
   ```
-  * Do not use named colors:
-  ```css 
+  * Do not use named colors:  
+```css 
         .class-name {
             color: blue; //bad   
         }
-  ```
+```
   
 ## :star: Selectors
 1. **Specificity**
