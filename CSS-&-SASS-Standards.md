@@ -95,6 +95,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
         color: #fff;
         font-weight: 300;
         text-decoration: underline;
+    }
 ```
 
 ### Colors ###
