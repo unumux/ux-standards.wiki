@@ -45,6 +45,12 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 ```css
     .block > block__element {...}
 ```
+  * Closing selector braces should be in line with the selector name and on their own line:
+```css
+    .class-name {
+        color: #fff;
+    } // This brace should be in line with the namespace
+```
 
 ### Rule Structure ###
   * Remove empty rulesets
