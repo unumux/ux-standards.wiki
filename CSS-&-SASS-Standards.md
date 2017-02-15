@@ -21,10 +21,10 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
   * [SCSS](http://sass-lang.com/)
 
 2. **CSS Methodologies**
-    1. BEM for most SCSS/CSS structure
-        * Strive for component-based modules, not content-based
-        * Helper type file that would contain all mixins and variables referenced in a project
-    2. OOCS reference for structural composition (reusable chunks of css for specific modules/components) 
+  * BEM for most SCSS/CSS structure
+    * Strive for component-based modules, not content-based
+    * Helper type file that would contain all mixins and variables referenced in a project
+  * OOCS reference for structural composition (reusable chunks of css for specific modules/components) 
 
 
 ## :star: Formatting
