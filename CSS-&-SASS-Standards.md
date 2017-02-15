@@ -143,17 +143,11 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 3. **Classes vs. IDs**
   * Do not use IDs as selectors
   * Use dashes over camelCasing in class names. Underscores are only okay if they are part of a methodology.
-  ```css
-      .this-is-good {
-        //code
-      }
+```css
+    .this-is-good {...}
 
-      .thisIsBad {
-        //code
-      }
-  ```
-
-
+    .thisIsBad {...}
+```
 
 4. **JavaScript Hooks**
   *Sometimes you will need to use JS in order to hook into a module. In that case, a separate class, prefixed with 'js' is recommended
@@ -202,9 +196,8 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 
 
 2. **Values**
-  * Shorten color values when possible
   * Be consistent with the units used throughout your document
-  * Line-Height value should be unitless
+  * Line-height value should be unitless
 ```css
     .good-example {
         line-height: 10;
@@ -221,6 +214,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 
 ### SCSS Selector Composition
 * Include files should be at the top of the selector:
+
 ```css
     @mixin base() {
         color: $primary-component-background-color;
@@ -298,20 +292,18 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 ##Common Global Rules
     * When attempting a fix, always try to remove code before adding more.
     * Variable names should not be how something looks, but rather what the something *does*.
-    ```css
-       //This is good
-       $primary-color: #00a3bb;
+```css
+   //This is good
+   $primary-color: #00a3bb;
 
-       //This is even BETTER
-       $component-banner-background: $primary-color;
-    ```   
+   //This is even BETTER
+   $component-banner-background: $primary-color;
+```   
 
-    ```css
-       //This is BAD
-       $ocean: #00a3bb;
-    ```
-
-
+```css
+   //This is BAD
+   $ocean: #00a3bb;
+```
 
 ## Comments
 1. Use line comments (//) over block comments
