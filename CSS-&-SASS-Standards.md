@@ -66,12 +66,12 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
   ```
 
 3. Length of code or comment lines should be 80 characters or less:
-  ```css
-      //Dang this is a really long comment, it really had to detail
-      //what happened in this particular segment of css
-      //it should be easy to read without having to scroll
-      //for three hundred characters horizontally
-  ```
+```css
+    //Dang this is a really long comment, it really had to detail
+    //what happened in this particular segment of css
+    //it should be easy to read without having to scroll
+    //for three hundred characters horizontally
+```
 
 
 ### Rule Structure ###
