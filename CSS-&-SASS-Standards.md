@@ -45,9 +45,11 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
                 border-radius: 3px;
       }
 ```
-  * Combinators should have a space before and after:
+  * Combinators (and any calc or SCSS computations) should have a space before and after:
 ```css
-    .block > block__element {...}
+    .block > block__element {
+        height: calc(50% - 1rem);
+    }
 ```
   * Closing selector braces should be in line with the selector name and on their own line:
 ```css
