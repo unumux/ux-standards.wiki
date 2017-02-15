@@ -266,7 +266,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
     @import "./components/index";
     @import "./mixins/index";
 ```
-    * The root components index will import the base file for each of the component files nested in their own specific component folder:
+* The root components index will import the base file for each of the component files nested in their own specific component folder:
 ```css
     //Base Component Index - the file in the root of the components folder
     @import "./banner/styles/banner";
@@ -274,7 +274,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
     @import "./button/styles/button";
     @import "./dialog/styles/dialog";
 ```
-    * The component index file should be the name of component - this helps when you have many components open in text editor. This file imports the .scss partials that make up the component, and creates a base mixin:
+* The component index file should be the name of component - this helps when you have many components open in text editor. This file imports the .scss partials that make up the component, and creates a base mixin:
 ```css
     //Individual Component root file - for ex. 'banner.scss'
     @mixin base() {
@@ -290,8 +290,8 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
         }
 ```
 ##Common Global Rules
-    * When attempting a fix, always try to remove code before adding more.
-    * Variable names should not be how something looks, but rather what the something *does*.
+* When attempting a fix, always try to remove code before adding more.
+* Variable names should not be how something looks, but rather what the something *does*.
 ```css
    //This is good
    $primary-color: #00a3bb;
@@ -306,9 +306,9 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 ```
 
 ## Comments
-1. Use line comments (//) over block comments
-2. Put comments on their own line (avoid end-of-line comments)
-3. Write detailed comments for code that isn't self-documenting:
+* Use line comments (//) over block comments
+* Put comments on their own line (avoid end-of-line comments)
+* Write detailed comments for code that isn't self-documenting:
   * Uses of z-index
   * Compatibility or browser-specific hacks
 
