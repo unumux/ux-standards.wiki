@@ -16,18 +16,18 @@ This document is in process
 ## CSS Guiding Principles and Practices
 The purpose of this document is to help create consistent CSS/SCSS across the Unum enterprise. This is a living document, and as such can be amended and alterations can be made as real-life examples are addressed.
 
-###Pre-Processor###
+### Pre-Processor ###
   * The Unum enterprise is currently using SASS. 
   * [SCSS](http://sass-lang.com/)
 
-###CSS Methodologies###
+### CSS Methodologies ###
   * BEM for most SCSS/CSS structure
     * Strive for component-based modules, not content-based
     * Helper type file that would contain all mixins and variables referenced in a project
   * OOCS reference for structural composition (reusable chunks of css for specific modules/components) 
 
 ## :star: Formatting
-###1. Spacing###
+### Spacing ###
   * Use tab indention 
   * Tabs should equal 4 spaces
   * Use a space between the opening brace and the class name:
@@ -74,7 +74,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 ```
 
 
-###4. Rule Structure###
+### Rule Structure ###
   * Remove empty rulesets
   * Selectors and declarations should be written on single lines:
   ```css
