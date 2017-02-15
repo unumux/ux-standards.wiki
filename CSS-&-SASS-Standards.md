@@ -1,7 +1,8 @@
 This document is in process
 
 ## Contents
-
+[Guidelines](#css-guiding-principles-and-practices)  
+[Tools](#pre-processor)  
 [Formatting](#formatting)  
 [Selectors](#star-selectors)  
 [Properties and Values](#star-rule-properties-and-values)  
