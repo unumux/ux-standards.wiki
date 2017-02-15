@@ -1,4 +1,4 @@
-CSS & SCSS Standards - In Process
+This document is in process
 
 # Contents
 * [Scaffolding](#star-scaffolding)
@@ -97,14 +97,20 @@ CSS & SCSS Standards - In Process
 
     $component-heading-text: #ccc;
 ```
-
 2. Use double quotes for properties:
 ```css
     .cool__heading--positive {
         font-family: "Open Sans", helvetica, sans-serif;
     }
 ```
-
+3. Use a space between the opening brace and the class name:
+```css
+    //Bad
+    .class-name{...}
+   
+    //Good
+    .class-name {...}
+```
 3. Length of code or comment lines should be 80 characters or less:
 ```css
     //Dang this is a really long comment, it really had to detail
