@@ -46,28 +46,6 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
     .block > block__element {...}
 ```
 
-
-  * Use all lowercase when creating a class or variable, or when referencing a div or element:
-```css
-    .banner__heading--positive {...}
-
-    $component-heading-text: #ccc;
-```
-  * Use double quotes for properties:
-```css
-    .banner__heading--positive {
-        font-family: "Open Sans", helvetica, sans-serif;
-    }
-```
-
-  * Length of code or comment lines should be 80 characters or less:
-```css
-    //Dang this is a really long comment, it really had to detail
-    //what happened in this particular segment of css
-    //it should be easy to read without having to scroll
-    //for three hundred characters horizontally
-```
-
 ### Rule Structure ###
   * Remove empty rulesets
   * Selectors and declarations should be written on single lines:
@@ -89,6 +67,18 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
       property-name: value;
     }
 ```
+  * Use all lowercase when creating a class or variable, or when referencing a div or element:
+```css
+    .banner__heading--positive {...}
+
+    $component-heading-text: #ccc;
+```
+  * Use double quotes for properties:
+```css
+    .banner__heading--positive {
+        font-family: "Open Sans", helvetica, sans-serif;
+    }
+```
 ### Colors ###
   * Hexadecimal codes should be in lowercase
   * Use shorthand hex notation where available:
@@ -108,6 +98,15 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
             color: blue; //bad   
         }
 ```
+###Comments###
+  * Length of code or comment lines should be 80 characters or less:
+```css
+    //Dang this is a really long comment, it really had to detail
+    //what happened in this particular segment of css
+    //it should be easy to read without having to scroll
+    //for three hundred characters horizontally
+```
+
   
 ## :star: Selectors
 1. **Specificity**
