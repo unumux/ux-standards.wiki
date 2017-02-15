@@ -26,47 +26,47 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
   * Use tab indention 
   * Tabs should equal 4 spaces
   * Use a space between the opening brace and the class name:
-  ```css
+```css
       //Bad
       .class-name{...}
  
       //Good
       .class-name {...}
-  ```
+```
   * Vendor prefixes should be aligned:  
-    ```css
+```css
        .example {
         -webkit-border-radius: 3px;
            -moz-border-radius: 3px;
                 border-radius: 3px;
       }
-    ```
+```
   * Combinators should have a space before and after:
-  ```css
+```css
       .block > block__element {...}
-  ```
+```
 
 
   * Use all lowercase when creating a class or variable, or when referencing a div or element:
-  ```css
+```css
       .banner__heading--positive {...}
 
       $component-heading-text: #ccc;
-  ```
+```
   * Use double quotes for properties:
-  ```css
+```css
       .banner__heading--positive {
           font-family: "Open Sans", helvetica, sans-serif;
       }
-  ```
+```
 
   * Length of code or comment lines should be 80 characters or less:
-  ```css
+```css
     //Dang this is a really long comment, it really had to detail
     //what happened in this particular segment of css
     //it should be easy to read without having to scroll
     //for three hundred characters horizontally
-  ```
+```
 
 ### Rule Structure ###
   * Remove empty rulesets
