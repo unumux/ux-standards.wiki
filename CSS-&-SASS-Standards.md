@@ -27,15 +27,15 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
   * Tabs should equal 4 spaces
   * Use a space between the opening brace and the class name:
 ```css
-      //Bad
-      .class-name{...}
+    //Bad
+    .class-name{...}
  
-      //Good
-      .class-name {...}
+    //Good
+    .class-name {...}
 ```
   * Vendor prefixes should be aligned:  
 ```css
-       .example {
+     .example {
         -webkit-border-radius: 3px;
            -moz-border-radius: 3px;
                 border-radius: 3px;
@@ -43,21 +43,21 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 ```
   * Combinators should have a space before and after:
 ```css
-      .block > block__element {...}
+    .block > block__element {...}
 ```
 
 
   * Use all lowercase when creating a class or variable, or when referencing a div or element:
 ```css
-      .banner__heading--positive {...}
+    .banner__heading--positive {...}
 
-      $component-heading-text: #ccc;
+    $component-heading-text: #ccc;
 ```
   * Use double quotes for properties:
 ```css
-      .banner__heading--positive {
-          font-family: "Open Sans", helvetica, sans-serif;
-      }
+    .banner__heading--positive {
+        font-family: "Open Sans", helvetica, sans-serif;
+    }
 ```
 
   * Length of code or comment lines should be 80 characters or less:
@@ -71,16 +71,16 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 ### Rule Structure ###
   * Remove empty rulesets
   * Selectors and declarations should be written on single lines:
-  ```css
+```css
     .a,
     .h1,
     .p {
       color: blue;
       font-size: 10px;
     }
-  ```
+```
   * Rulesets should have an empty line between them:
-  ```css
+```css
     .example {
       property-name: value;
     }
@@ -88,20 +88,20 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
     .another-example {
       property-name: value;
     }
-  ```
+```
 ### Colors ###
   * Hexadecimal codes should be in lowercase
   * Use shorthand hex notation where available:
-  ```css
-        .class-name {
-            color: #ffffff; //regular hex notation
-        }
+```css
+    .class-name {
+        color: #ffffff; //regular hex notation
+    }
   
-        //Should be
-        .class-name {
-            color: #fff; //shortened hex notation
-        }
-  ```
+    //Should be
+    .class-name {
+        color: #fff; //shortened hex notation
+    }
+```
   * Do not use named colors:  
 ```css 
         .class-name {
