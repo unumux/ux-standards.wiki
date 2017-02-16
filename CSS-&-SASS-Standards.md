@@ -204,7 +204,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 ## :star: Rule Properties and Values
 
 ### Order of CSS Property Declarations (Property: Value; pairs)
-* for a full list of all SCSS properties and their orders, [read the SCSS properties](#SCSS-rule-construction-and-property-order)
+* for a full list of all SCSS properties and their orders, [read the SCSS properties](#scss-rule-construction-and-property-order)
 * Property declaration should be alphabetical
 * Property declarations should contain no shorthand:
     * Should the long-handed declarations also be alphabetized? I believe they should but want team to confirm.
