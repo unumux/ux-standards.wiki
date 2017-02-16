@@ -156,10 +156,14 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 
   
 ## :star: Selectors
-### html and attribute selectors
-* Use attribute selectors only when necessary
+### HTML and attribute selectors
+* Use HTML and attribute selectors only when necessary, - **try to do most styling through an assigned class on the element**.
 ```css
+    //Attribute selector:
     [type=input] {...}
+
+    //Element selector
+    h1 {...}
 ```
 * When styling html elements, use only a supplied theme or class (.context-style):
 ```css
@@ -192,18 +196,38 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 ```
 
 ## :star: Rule Properties and Values
-### Order of Properties
-    * @extends;
-    * @includes;
-    * declaration list (property: name;);
-    * @imports;
-    * media queries{};
-    * :pseudo-states;
-    * { nested elements {}};
-    * { nested classes {}};
-    * repeat the above hierarchy within nested elements/classes.
 
-* SCSS structure: Start with any includes/extends, attributes for the element, property-value pairs, then media queries for the element, then nested selectors' attributes and MQs:
+### Order of Properties
+* @extends;
+* @includes;
+* declaration list (property: name;);
+* @imports;
+* media queries{};
+* :pseudo-states;
+* { nested elements {}};
+* { nested classes {}};
+* repeat the above hierarchy within nested elements/classes.
+
+### Declarations
+* Property declaration should be alphabetical
+* Property declarations should contain no shorthand:
+    * Should the long-handed declarations also be alphabetized? I believe they should but want team to confirm.
+```css
+    //Wrong
+    .class-name {
+        padding: 0 0 1rem 0;
+    }
+    
+    //Right
+    .class-name {
+        padding-bottom: 0;
+        padding-left: 0;
+        padding-right: 0;
+        padding-top: 1rem;
+    }
+```
+
+* Example css/scss properties (Start with any includes/extends, attributes for the element, property-value pairs, then media queries for the element, then nested selectors' attributes and MQs):
 ```css
     .banner {
         @include base;
@@ -359,6 +383,5 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 
 ## :star: Future Discussion Items
 **Basic setup of global resets**
-* Shorthand Properties (for the Properties Sections) - Do not use, need to add to guide
 * Media Queries
 * Mixins and Variables
