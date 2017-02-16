@@ -30,10 +30,10 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
   * Tabs should equal 4 spaces
   * Use a space between the opening brace and the class name:
 ```css
-    //Bad
+    //Wrong
     .class-name{...}
  
-    //Good
+    //Right
     .class-name {...}
 ```
   * Vendor prefixes should be aligned:  
@@ -159,7 +159,19 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
         border: 0;
     }
 ```
-  
+* Avoid specifying units for zero values:  
+```css
+    //Wrong
+    .class-name {
+        border: 0px;
+    }
+
+   //Right
+   .class-name {
+        border: 0;
+    }
+```
+
 ## :star: Selectors
 ### HTML and attribute selectors
 * Use HTML and attribute selectors only when necessary, - **try to do most styling through an assigned class on the element**.
