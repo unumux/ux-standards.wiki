@@ -227,44 +227,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
     }
 ```
 
-* Example css/scss properties (Start with any includes/extends, attributes for the element, property-value pairs, then media queries for the element, then nested selectors' attributes and MQs):
-```css
-    .banner {
-        @include base;
 
-        background-color: #fff;
-        margin-bottom: 1.5rem;
-
-        @media only screen and (min-width: 768px) {
-            box-sizing: border-box;
-        }
-
-        @media only screen and (min-width: 1024px) {
-            width: 65%;
-        }
-
-        &__heading {
-            background: $primary-component-heading-background;
-            color: #fff;
-            margin-bottom: 1.5rem;
-            
-            @media only screen and (min-width: 768px) {
-                margin-left: 1rem;
-            }
-
-            @media only screen and (min-width: 1024px) {
-                display: inline-block;
-                width: 30%;
-            }
-
-            &--positive {
-                min-height: 150px;
-                padding-top: 1rem;
-                position: relative;
-            }
-        }
-    }
-```
 
 ### Values
 * Be consistent with the units used throughout your document
@@ -365,6 +328,45 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
         @import "./actions";
     }
 ```
+* Example css/scss properties (Start with any includes/extends, attributes for the element, property-value pairs, then media queries for the element, then nested selectors' attributes and MQs):
+```css
+    .banner {
+        @include base;
+
+        background-color: #fff;
+        margin-bottom: 1.5rem;
+
+        @media only screen and (min-width: 768px) {
+            box-sizing: border-box;
+        }
+
+        @media only screen and (min-width: 1024px) {
+            width: 65%;
+        }
+
+        &__heading {
+            background: $primary-component-heading-background;
+            color: #fff;
+            margin-bottom: 1.5rem;
+            
+            @media only screen and (min-width: 768px) {
+                margin-left: 1rem;
+            }
+
+            @media only screen and (min-width: 1024px) {
+                display: inline-block;
+                width: 30%;
+            }
+
+            &--positive {
+                min-height: 150px;
+                padding-top: 1rem;
+                position: relative;
+            }
+        }
+    }
+```
+
 ##Common Global Rules
 * When attempting a fix, always try to remove code before adding more.
 * Variable names should not be how something looks, but rather what the something *does*.
