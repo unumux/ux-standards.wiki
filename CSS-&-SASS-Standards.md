@@ -7,7 +7,6 @@ This document is in process
 [Selectors](#star-selectors)  
 [Properties and Values](#star-rule-properties-and-values)  
 [Comments](#star-comments)  
- 
 [SCSS](#scss)  
 
 [Future Discussion Items](#star-future-discussion-items) 
@@ -403,3 +402,4 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 **Basic setup of global resets**
 * Media Queries
 * Mixins and Variables
+* Link to UX CLI or any of our staging process?
