@@ -349,6 +349,10 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
             width: 65%;
         }
 
+        &:hover {
+            background-color: darken($primary-component-heading-background, 10%);
+        }
+
         &__heading {
             background: $primary-component-heading-background;
             color: #fff;
@@ -363,12 +367,19 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
                 width: 30%;
             }
 
+            &:hover {
+                background-color: lighten($primary-component-heading-background, 10%);
+            }
+
             &--positive {
                 min-height: 150px;
                 padding-top: 1rem;
                 position: relative;
             }
         }
+
+    @import "heading";
+    @import "subheading";
     }
 ```
 
