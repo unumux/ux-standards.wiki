@@ -154,6 +154,12 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
     //for three hundred characters horizontally
 ```
 
+* Use a value of '0' instead of none to specify an element has no border:
+```css
+    .class-name {
+        border: 0;
+    }
+```
   
 ## :star: Selectors
 ### HTML and attribute selectors
@@ -197,18 +203,8 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 
 ## :star: Rule Properties and Values
 
-### Order of Properties
-* @extends;
-* @includes;
-* declaration list (property: name;);
-* @imports;
-* media queries{};
-* :pseudo-states;
-* { nested elements {}};
-* { nested classes {}};
-* repeat the above hierarchy within nested elements/classes.
-
-### Declarations
+### Order of CSS Property Declarations (Property: Value; pairs)
+* for a full list of all SCSS properties and their orders, [read the SCSS properties](#SCSS-rule-construction-and-property-order)
 * Property declaration should be alphabetical
 * Property declarations should contain no shorthand:
     * Should the long-handed declarations also be alphabetized? I believe they should but want team to confirm.
@@ -226,7 +222,6 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
         padding-top: 1rem;
     }
 ```
-
 
 
 ### Values
@@ -328,6 +323,16 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
         @import "./actions";
     }
 ```
+### SCSS Rule Construction and Property Order
+* @extends;
+* @includes;
+* declaration list (property: name;);
+* media queries{};
+* :pseudo-states;
+* { nested elements {}};
+* { nested classes {}};
+* @imports;
+* repeat the above hierarchy within nested elements/classes.
 * Example css/scss properties (Start with any includes/extends, attributes for the element, property-value pairs, then media queries for the element, then nested selectors' attributes and MQs):
 ```css
     .banner {
