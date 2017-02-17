@@ -66,10 +66,10 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 * Selectors and declarations should be written on single lines:
 ```css
     .a,
-    .h1,
+    .h4,
     .p {
         color: blue;
-        font-size: 10px;
+        font-size: 1.25rem;
     }
 ```
 * Rulesets should have an empty line between them:
