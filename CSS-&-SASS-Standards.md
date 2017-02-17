@@ -64,18 +64,18 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
     .a,
     .h1,
     .p {
-      color: blue;
-      font-size: 10px;
+        color: blue;
+        font-size: 10px;
     }
 ```
 * Rulesets should have an empty line between them:
 ```css
     .example {
-      property-name: value;
+        property-name: value;
     }
   
     .another-example {
-      property-name: value;
+        property-name: value;
     }
 ```
 * Use all lowercase when creating a class or variable, or when referencing a div or element:
