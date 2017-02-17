@@ -124,9 +124,9 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 ```
   * Do not use named colors:  
 ```css 
-        .class-name {
-            color: blue; //bad   
-        }
+    .class-name {
+        color: blue; //bad   
+    }
 ```
 * For examples of color variables, see the section in [SCSS Color Variables](#scss-variables)
 
