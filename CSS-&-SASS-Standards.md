@@ -193,7 +193,8 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
     .class-name {
         margin-top: $computed-shared-value;    
     }
-    //Where that value is used across multiple components for consistent appearance
+    //Where that value is used across multiple components
+    //for consistent appearance
 ```
 * Values less than 1 should have a leading zero - 0.5
 * Be consistent with the units used throughout your document
