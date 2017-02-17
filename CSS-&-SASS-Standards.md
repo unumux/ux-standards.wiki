@@ -219,6 +219,13 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 * Property declaration should be alphabetical
 * Property declarations should not be written in shorthand:
     * Should the long-handed declarations also be alphabetized, or arranged like the short-hand T-R-B-L order is? I believe they should but want team to confirm.
+    * common overused shorthand properties include:
+        * padding
+        * margin
+        * font
+        * background
+        * border
+        * border-radius
 ```css
     //Wrong
     .class-name {
@@ -233,13 +240,6 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
         padding-top: 1rem;
     }
 ```
-* common overused shorthand properties include:
-    * padding
-    * margin
-    * font
-    * background
-    * border
-    * border-radius
 
 ### Values
 * Be consistent with the units used throughout your document
