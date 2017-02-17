@@ -237,7 +237,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 
 ### Values
 * Be consistent with the units used throughout your document
-* Line-height value should be unitless
+* Line-height value should be [unitless](https://css-tricks.com/almanac/properties/l/line-height/#article-header-id-0)
 ```css
     .good-example {
         line-height: 10;
