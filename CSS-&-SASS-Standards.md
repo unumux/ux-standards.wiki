@@ -15,20 +15,20 @@ This document is in process
 The purpose of this document is to help create consistent CSS/SCSS across the Unum enterprise. This is a living document, and as such can be amended and alterations can be made as real-life examples are addressed.
 
 ### Pre-Processor
-  * The Unum enterprise is currently using SASS. 
-  * [SCSS](http://sass-lang.com/)
+* The Unum enterprise is currently using SASS. 
+* [SCSS](http://sass-lang.com/)
 
 ### CSS Methodologies
-  * BEM for most SCSS/CSS structure
+* BEM for most SCSS/CSS structure
     * Strive for component-based modules, not content-based
     * Helper type file that would contain all mixins and variables referenced in a project
-  * OOCS reference for structural composition (reusable chunks of css for specific modules/components) 
+* OOCS reference for structural composition (reusable chunks of css for specific modules/components) 
 
 ## Formatting
 ### Spacing
-  * Use tab indention 
-  * Tabs should equal 4 spaces
-  * Use a space between the opening brace and the class name:
+* Use tab indention 
+* Tabs should equal 4 spaces
+* Use a space between the opening brace and the class name:
 ```css
     //Wrong
     .class-name{...}
@@ -36,7 +36,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
     //Right
     .class-name {...}
 ```
-  * Vendor prefixes should be aligned:  
+* Vendor prefixes should be aligned:  
 ```css
      .example {
         -webkit-border-radius: 3px;
@@ -44,13 +44,19 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
                 border-radius: 3px;
       }
 ```
-  * Combinators (and any calc or SCSS computations) should have a space before and after:
+* Combinators (and any calc or SCSS computations) should have a space before and after:
 ```css
     .block > block__element {
         height: calc(50% - 1rem);
     }
 ```
-  * Closing selector braces should be in line with the selector name and on their own line:
+* Ensure all calculations are wrapped in parentheses:
+```css
+    .class-name {
+        width: calc(100vw / 2);
+    }
+```
+* Closing selector braces should be in line with the selector name and on their own line:
 ```css
     .class-name {
         color: #fff;
@@ -96,9 +102,10 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 ```css
     .banner__heading--positive {
         font-family: "Open Sans", helvetica, sans-serif;
+          background-image: url("/images/logo.jpg");
     }
 ```
-  * All property-value pairs should be on a new line, indented once and have an ending semi-colon:
+* All property-value pairs should be on a new line, indented once and have an ending semi-colon:
 ```css
     .class-name {
         color: #fff;
@@ -110,8 +117,8 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 * Do not include spaces after commas within () values (like rgb(), rgba() etc).
 
 ### Colors
-  * Hexadecimal codes should be in lowercase
-  * Use shorthand hex notation where available:
+* Hexadecimal codes should be in lowercase
+* Use shorthand hex notation where available:
 ```css
     .class-name {
         color: #ffffff; //regular hex notation
@@ -122,7 +129,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
         color: #fff; //shortened hex notation
     }
 ```
-  * Do not use named colors:  
+* Do not use named colors:  
 ```css 
     .class-name {
         color: blue; //bad   
@@ -134,8 +141,8 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 * Use line comments (//) over block comments
 * Put comments on their own line (avoid end-of-line comments)
 * Write detailed comments for code that isn't self-documenting:
-  * Uses of z-index
-  * Compatibility or browser-specific hacks
+    * Uses of z-index
+    * Compatibility or browser-specific hacks
 * Ensure comments are user-friendly (can easily be understood by other devs)
 * highlight purpose or context of item being explained in comment
 ```css 
@@ -239,7 +246,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 ### Nesting
 * Try to avoid using combined or nested selectors.
 * If you have no choice, apply styles to an element by using nested rulesets no more than three selectors deep.
-    *BEM principles will help restrict and enforce this convention for most use cases
+    * BEM principles will help restrict and enforce this convention for most use cases
 
 ### JavaScript Hooks
 * Sometimes you will need to use JS in order to hook into a module. In that case, a separate class, prefixed with 'js' is recommended
@@ -377,7 +384,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
     }
 ```
 ### SCSS Rule Construction and Property Order
-* @extends; // Do not use unless there is a good reason
+* @extends; // Do not use in day to day code unless there is a need
 * @includes;
 * declaration list (property: name;);
 * media queries{};
