@@ -252,7 +252,6 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 * for a full list of all SCSS properties and their orders, [read the SCSS properties](#scss-rule-construction-and-property-order)
 * Property declaration should be alphabetical
 * Property declarations should not be written in shorthand:
-    * Should the long-handed declarations also be alphabetized, or arranged like the short-hand T-R-B-L order is? I believe they should but want team to confirm.
     * common overused shorthand properties include:
         * padding
         * margin
@@ -454,10 +453,8 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
    $component-banner-background: $primary-color;
 ```   
 
-
-
 ## :star: Future Discussion Items
-**Basic setup of global resets**
-* Media Queries
-* Mixins and Variables
-* Link to UX CLI or any of our staging process?
+* **Basic setup of global resets**
+* Media Queries - global vs component
+* Do we need to link to UX CLI or any of our staging process in the 'preprocessor' area?
+* Should the long-handed declarations in the [shorthand](#order-of-css-property-declarations-(property:-value;-pairs)) section also be alphabetized, or arranged like the short-hand T-R-B-L order is? I believe they should but want team to confirm.
