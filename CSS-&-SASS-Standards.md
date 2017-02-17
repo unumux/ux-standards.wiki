@@ -457,4 +457,4 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 * **Basic setup of global resets**
 * Media Queries - global vs component
 * Do we need to link to UX CLI or any of our staging process in the 'preprocessor' area?
-* Should the long-handed declarations in the [shorthand](#order-of-css-property-declarations-(property:-value;-pairs)) section also be alphabetized, or arranged like the short-hand T-R-B-L order is? I believe they should but want team to confirm.
+* Should the long-handed declarations in the [shorthand](#order-of-css-property-declarations-property-value-pairs) section also be alphabetized, or arranged like the short-hand T-R-B-L order is? I believe they should but want team to confirm.
