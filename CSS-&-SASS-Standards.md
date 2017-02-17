@@ -174,8 +174,9 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
         } 
     }
 ```
-* Note: this will compile to the same structure as the css example above
-### Values
+* Note: this will compile to the same structure as the css example above  
+
+### Values  
 * Values less than 1 should have a leading zero - 0.5
 * Be consistent with the units used throughout your document
 * Line-height value should be [unitless](https://css-tricks.com/almanac/properties/l/line-height/#article-header-id-0)
