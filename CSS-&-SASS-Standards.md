@@ -174,7 +174,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
         } 
     }
 ```
-    * Note: this will compile to the same structure as the css example above
+* Note: this will compile to the same structure as the css example above
 ### Values
 * Values less than 1 should have a leading zero - 0.5
 * Be consistent with the units used throughout your document
