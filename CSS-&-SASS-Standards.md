@@ -4,28 +4,28 @@ This document is in process
 [Guidelines](#css-guiding-principles-and-practices)  
 [Tools](#pre-processor)  
 [Formatting](#formatting)  
-[Selectors](#star-selectors)  
-[Properties and Values](#star-rule-properties-and-values)  
+[Selectors](#selectors)  
+[Properties and Values](#rule-properties-and-values)  
 [Comments](#star-comments)  
 [SCSS](#scss)  
 
 [Future Discussion Items](#star-future-discussion-items) 
 
-## CSS Guiding Principles and Practices
+## CSS Guiding Principles and Practices  
 The purpose of this document is to help create consistent CSS/SCSS across the Unum enterprise. This is a living document, and as such can be amended and alterations can be made as real-life examples are addressed.
 
-### Pre-Processor ###
+### Pre-Processor
   * The Unum enterprise is currently using SASS. 
   * [SCSS](http://sass-lang.com/)
 
-### CSS Methodologies ###
+### CSS Methodologies
   * BEM for most SCSS/CSS structure
     * Strive for component-based modules, not content-based
     * Helper type file that would contain all mixins and variables referenced in a project
   * OOCS reference for structural composition (reusable chunks of css for specific modules/components) 
 
 ## Formatting
-### Spacing ###
+### Spacing
   * Use tab indention 
   * Tabs should equal 4 spaces
   * Use a space between the opening brace and the class name:
@@ -57,7 +57,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
     } // This brace should be in line with the namespace
 ```
 
-### Rule Structure ###
+### Rule Structure
 * Remove empty rulesets
 * Selectors and declarations should be written on single lines:
 ```css
@@ -109,7 +109,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 * Any comma-separated property values should have a space after each comma.
 * Do not include spaces after commas within () values (like rgb(), rgba() etc).
 
-### Colors ###
+### Colors
   * Hexadecimal codes should be in lowercase
   * Use shorthand hex notation where available:
 ```css
@@ -130,7 +130,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 ```
 * For examples of color variables, see the section in [SCSS Color Variables](#scss-variables)
 
-###Comments###
+### Comments
 * Use line comments (//) over block comments
 * Put comments on their own line (avoid end-of-line comments)
 * Write detailed comments for code that isn't self-documenting:
@@ -204,7 +204,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
     }
 ```
 
-## :star: Selectors
+## Selectors
 * Use classes over generic element tag styling
 
 ### HTML and attribute selectors
@@ -247,8 +247,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
     <h1 class="primary-feature--headline js-toggle">Title</h1>
 ```
 
-## :star: Rule Properties and Values
-
+## Rule Properties and Values
 ### Order of CSS Property Declarations (Property: Value; pairs)
 * for a full list of all SCSS properties and their orders, [read the SCSS properties](#scss-rule-construction-and-property-order)
 * Property declaration should be alphabetical
