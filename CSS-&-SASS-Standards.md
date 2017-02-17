@@ -1,5 +1,3 @@
-This document is in process
-
 ## Contents
 [Guidelines](#css-guiding-principles-and-practices)  
 [Tools](#pre-processor)  
