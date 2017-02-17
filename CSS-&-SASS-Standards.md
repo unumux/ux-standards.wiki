@@ -272,10 +272,11 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
     * BEM principles will help restrict and enforce this convention for most use cases
 
 ### JavaScript Hooks
-* Sometimes you will need to use JS in order to hook into a module. In that case, a separate class, prefixed with 'js' is recommended
+* Sometimes you will need to use JS in order to hook into a module. In that case, a separate class, prefixed with 'js' is recommended:
 ```html
     <h1 class="primary-feature--headline js-toggle">Title</h1>
 ```
+* Do not use a 'js-' class to attach styles to an element.
 
 ## Rule Properties and Values
 ### Order of CSS Property Declarations (Property: Value; pairs)
