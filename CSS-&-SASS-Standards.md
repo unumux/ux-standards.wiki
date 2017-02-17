@@ -352,11 +352,14 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 * repeat the above hierarchy within nested elements/classes.
 * Example css/scss properties (Start with any includes/extends, attributes for the element, property-value pairs, then media queries for the element, then nested selectors' attributes and MQs):
 ```css
-    .banner {
-        @include base;
-
+    @mixin base() {
         background-color: #fff;
         margin-bottom: 1.5rem;
+    }
+
+
+    .banner {
+        @include base;
 
         @media only screen and (min-width: 768px) {
             box-sizing: border-box;
