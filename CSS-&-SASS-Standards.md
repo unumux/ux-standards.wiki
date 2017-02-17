@@ -173,8 +173,10 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 ```
 
 ## :star: Selectors
+* Use classes over generic element tag styling
+
 ### HTML and attribute selectors
-* Use HTML and attribute selectors only when necessary, - **try to do most styling through an assigned class on the element**.
+* Use HTML and attribute selectors **only when necessary**.
 ```css
     //Attribute selector:
     [type=input] {...}
@@ -194,12 +196,12 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 * Use only classes to do the majority of the styling
 
 ### IDs
-* Use classes to style elements
 * Do not use IDs as selectors
 
 ### Specificity
 * Use class name(s) to apply styles. Avoid using elements for as much as possible except base theme styles. 
-* This decreases specificity issues, leaky css, and aids in future-proofing code.
+    * This decreases specificity issues, leaky css, and aids in future-proofing code.
+* Scope classes to closest parent only when necessary.
 
 ### Nesting
 * Try to avoid using combined or nested selectors.
