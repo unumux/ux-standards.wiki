@@ -106,6 +106,8 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
         text-decoration: underline;
     }
 ```
+* Any comma-separated property values should have a space after each comma.
+* Do not include spaces after commas within () values (like rgb(), rgba() etc).
 
 ### Colors ###
   * Hexadecimal codes should be in lowercase
@@ -153,6 +155,9 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
     //for three hundred characters horizontally
 ```
 
+### Values
+* Values less than 1 should have a leading zero - 0.5
+
 * Use a value of '0' instead of none to specify an element has no border:
 ```css
     .class-name {
@@ -177,9 +182,10 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 
 ### HTML and attribute selectors
 * Use HTML and attribute selectors **only when necessary**.
+* Attribute values in selectors should also be surrounded by double quotes as well.
 ```css
     //Attribute selector:
-    [type=input] {...}
+    [type="input"] {...}
 
     //Element selector
     h1 {...}
@@ -248,10 +254,9 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 * Line-height value should be [unitless](https://css-tricks.com/almanac/properties/l/line-height/#article-header-id-0)
 ```css
     .good-example {
-        line-height: 10;
+        line-height: 1;
     }
 ```
-* Values less than 1 should have a leading zero - 0.5
 
 ## SCSS
 ### SCSS Basics
@@ -271,7 +276,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
     .class-name {
         @include base;
 
-        font-weight: bold;
+        font-weight: 700;
     
     }
 ```
@@ -285,7 +290,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
     .class-name {
         @include base;
 
-        font-weight: bold;
+        font-weight: 700;
 
         @import "heading";
         @import "subheading";
