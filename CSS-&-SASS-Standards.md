@@ -369,7 +369,8 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
         @include base;
     }
 ```
-
+* Try to use mixins whenever possible for any groups of properties that are repeated and located together.
+* Use mixins when things require [parameters](#https://pages.18f.gov/frontend/#mixins).
 
 ### SCSS Folder Structure for Partials
 * There should be only one .CSS file in the "style" root, only one .SCSS file, and folders for mixins and components:  
