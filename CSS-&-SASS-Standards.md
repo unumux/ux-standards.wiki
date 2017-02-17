@@ -328,7 +328,18 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 ```  
 
 ### SCSS Mixins
-*
+* All .SCSS component-named partials should keep the base styles in a base mixin that is contained at the top of the document:
+```css
+    //This is scss in an individual component root file - for ex. 'banner.scss'
+    @mixin base() {
+        text-align: center;
+    }
+     
+   .banner {
+        @include base;
+    }
+```
+
 
 ### SCSS Folder Structure for Partials
 * There should be only one .CSS file in the "style" root, only one .SCSS file, and folders for mixins and components:  
