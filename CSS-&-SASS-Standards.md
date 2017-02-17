@@ -28,10 +28,10 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 * Tabs should equal 4 spaces
 * Use a space between the opening brace and the class name:
 ```css
-    //Wrong
+    // Wrong
     .class-name{...}
  
-    //Right
+    // Right
     .class-name {...}
 ```
 * Vendor prefixes should be aligned:  
@@ -96,10 +96,10 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 ```
 * Use dashes over camelCasing in class names. Underscores are used as part of the BEM methodology.
 ```css
-    //This is a good -if verbose- example:
+    // This is a good -if verbose- example:
     .primary-banner__heading--postive {...} 
 
-    //This is terrible dont do this:
+    // This is terrible dont do this:
     .thisIsBad_dontDoThis-BadStuff {...}
 ```
 * Use double quotes for properties:
@@ -128,7 +128,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
         color: #ffffff; //regular hex notation
     }
   
-    //Should be
+    // Should be
     .class-name {
         color: #fff; //shortened hex notation
     }
@@ -151,19 +151,19 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 * highlight purpose or context of item being explained in comment
 ```css 
     // Bad example of a comment:
-    //Class Name
+    // Class Name
     .class-name {...}
 
-    //Good example of a comment:
-    //Wrapping element for .class-a and .class-b
+    // Good example of a comment:
+    // Wrapping element for .class-a and .class-b
     .class-name {...}
 ```
 * Length of code or comment lines should be 80 characters or less:
 ```css
-    //Dang this is a really long comment, it really had to detail
-    //what happened in this particular segment of css
-    //it should be easy to read without having to scroll
-    //for three hundred characters horizontally
+    // Dang this is a really long comment, it really had to detail
+    // what happened in this particular segment of css
+    // it should be easy to read without having to scroll
+    // for three hundred characters horizontally
 ```
 
 ### Fonts
@@ -195,17 +195,17 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 ### Values  
 * Avoid using arbitrary numeric values for properties:
 ```css
-    //Wrong
+    // Wrong
     .class-name {
         margin-top: .37rem;
     }
 
-    //Right
+    // Right
     .class-name {
         margin-top: $computed-shared-value;    
     }
-    //Where that value is used across multiple components
-    //for consistent appearance
+    // Where that value is used across multiple components
+    // for consistent appearance
 ```
 * Values less than 1 should have a leading zero - 0.5
 * Be consistent with the units used throughout your document
@@ -223,12 +223,12 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 ```
 * Avoid specifying units for zero values:  
 ```css
-    //Wrong
+    // Wrong
     .class-name {
         border: 0px;
     }
 
-   //Right
+    // Right
    .class-name {
         border: 0;
     }
@@ -241,10 +241,10 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 * Use HTML and attribute selectors **only when necessary**.
 * Attribute values in selectors should also be surrounded by double quotes as well.
 ```css
-    //Attribute selector:
+    // Attribute selector:
     [type="input"] {...}
 
-    //Element selector
+    // Element selector
     h1 {...}
 ```
 * When styling html elements, use only a supplied theme or class (.context-style):
@@ -255,6 +255,19 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
         }
     }
 ```
+* Do not use tag selectors unnecessarily: 
+```css
+    // Wrong
+    p.context-style {
+        font-weight: 700;
+    }
+
+    // Right
+    .context-style {
+        font-weight: 700;
+    }
+```
+
 ### Classes 
 * Use only classes to do the majority of the styling
 
@@ -291,12 +304,12 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
         * border
         * border-radius
 ```css
-    //Wrong
+    // Wrong
     .class-name {
         padding: 0 0 1rem 0;
     }
     
-    //Right
+    // Right
     .class-name {
         padding-bottom: 0;
         padding-left: 0;
@@ -360,7 +373,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 ### SCSS Mixins
 * All .SCSS component-named partials should keep the base styles in a base mixin that is contained at the top of the document:
 ```css
-    //This is scss in an individual component root file - for ex. 'banner.scss'
+    // This is scss in an individual component root file - for ex. 'banner.scss'
     @mixin base() {
         text-align: center;
     }
@@ -371,6 +384,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 ```
 * Try to use mixins whenever possible for any groups of properties that are repeated and located together.
 * Use mixins when things require [parameters](#https://pages.18f.gov/frontend/#mixins).
+* Use mixins to change size.
 
 ### SCSS Folder Structure for Partials
 * There should be only one .CSS file in the "style" root, only one .SCSS file, and folders for mixins and components:  
@@ -381,13 +395,13 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
         * **components** (folder)
 * The site.scss file would pull in the mixins, base styles, vars and component index:  
 ```css
-    //Root site.scss
+    // Root site.scss
     @import "./components/index";
     @import "./mixins/index";
 ```
 * The root components index will import the base file for each of the component files nested in their own specific component folder:
 ```css
-    //Base Component Index - the file in the root of the components folder
+    // Base Component Index - the file in the root of the components folder
     @import "./banner/styles/banner";
     @import "./breadcrumbs/styles/breadcrumbs";
     @import "./button/styles/button";
@@ -395,7 +409,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 ```
 * The component index file should be the name of component - this helps when you have many components open in text editor. This file imports the .scss partials that make up the component, and creates a base mixin:
 ```css
-    //Individual Component root file - for ex. 'banner.scss'
+    // Individual Component root file - for ex. 'banner.scss'
     @mixin base() {
         text-align: center;
     }
@@ -475,15 +489,16 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 * When attempting a fix, always try to remove code before adding more.
 * Variable names should not be how something looks, but rather what the something *_does_*.
 ```css
-   //This is ok:
+   // This is ok:
    $ocean: #00a3bb;
 
-   //This is better:
+   // This is better:
    $primary-color: #00a3bb;
 
-   //This is even BETTER better:
+   // This is even BETTER better:
    $component-banner-background: $primary-color;
 ```   
+* Avoid using '!important' to override styles. 
 
 ## :star: Future Discussion Items
 * **Basic setup of global resets**
