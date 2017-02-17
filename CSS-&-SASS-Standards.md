@@ -61,6 +61,12 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
     } // This brace should be in line with the namespace
 ```
 
+### Measurements
+* Use percentages when layout components stay relational to each other (like a component that always takes up 75% of the screen and a second one that always takes up 25%)
+* Use px units for when measurement should not change based on user-set font size or browser zooming.
+* Use up to 10 decimal places in em units to ensure accuracy - overkill I know but hey
+* Use units when measuring dimensions (margins, borders, padding etc).
+
 ### Rule Structure
 * Remove empty rulesets
 * Selectors and declarations should be written on single lines:
@@ -159,6 +165,11 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
     //it should be easy to read without having to scroll
     //for three hundred characters horizontally
 ```
+
+### Fonts
+* Use number values for font weights, not words.
+* Use rem units for font sizes with a px fallback. [18f example](#https://pages.18f.gov/frontend/#measurements) with mixin. 
+* Set HTML font size to a default size (10px) so .1rem = 1px.
 
 ### Media Queries
 * Place media queries as close to relevant rulesets as possible. Do not bundle them in a separate stylesheet or bunch them at the bottom of the doc:
