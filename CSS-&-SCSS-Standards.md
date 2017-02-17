@@ -191,6 +191,8 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
     }
 ```
 * Note: this will compile to the same structure as the css example above  
+* Use variables to set your MQs throughout so they are easy to update
+
 
 ### Values  
 * Avoid using arbitrary numeric values for properties:
@@ -369,6 +371,18 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
     // Using the theme palate color in a component variable:
     $component-text-heading: $color-text-primary !default;
 ```  
+* Create variables when the value is repeated more than once, or the value is likely to be updated more than once, or all occurrences of the value are tied to the variable.
+* The !global flag should only be used when overriding a global var from a local scope.
+* _**Variables across the whole scss codebase should be placed in their own file**_ - this needs team discussion
+* Don't name variables based on context:
+```css
+    // Wrong
+    $background-color: $color-ocean !default; 
+
+    // Right
+    $color-text-primary: $color-ocean !default;
+```
+* _**Set variables for breakpoints at the top of the stylesheet**_ - team discussion
 
 ### SCSS Mixins
 * All .SCSS component-named partials should keep the base styles in a base mixin that is contained at the top of the document:
