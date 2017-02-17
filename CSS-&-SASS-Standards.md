@@ -155,6 +155,26 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
     //for three hundred characters horizontally
 ```
 
+### Media Queries
+* Place media queries as close to relevant rulesets as possible. Do not bundle them in a separate stylesheet or bunch them at the bottom of the doc:
+```css
+    .class-name {...}
+    
+    @media (min-width: 680px) {
+       .class-name {...}
+    }
+```
+* Using SCSS you should nest your MQ in the relevant class:
+```css
+    .class-name {
+        background-color: lighten($primary-component-background, 10%);
+    
+        @media (min-width: 680px) {
+            background-color: $primary-component-background;
+        } 
+    }
+```
+    * Note: this will compile to the same structure as the css example above
 ### Values
 * Values less than 1 should have a leading zero - 0.5
 * Be consistent with the units used throughout your document
@@ -294,7 +314,6 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
     }
 ```
 
-
 ### SCSS Variables
 * Use imported or already existing branding or theme colors as bases for your variables, abstracted out and ensure you add 'default' at the end of any variables you create/use that you might need to easily override in a later partial: 
 ```css
@@ -308,7 +327,10 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
     $component-text-heading: $color-text-primary !default;
 ```  
 
-### Folder structure for SCSS partials
+### SCSS Mixins
+*
+
+### SCSS Folder Structure for Partials
 * There should be only one .CSS file in the "style" root, only one .SCSS file, and folders for mixins and components:  
     * **styles** - (project's root styles folder)
         * site.min.css
@@ -409,7 +431,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 
 ##Common Global Rules
 * When attempting a fix, always try to remove code before adding more.
-* Variable names should not be how something looks, but rather what the something *does*.
+* Variable names should not be how something looks, but rather what the something *_does_*.
 ```css
    //This is ok:
    $ocean: #00a3bb;
