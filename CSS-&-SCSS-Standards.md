@@ -1,5 +1,5 @@
 ## Contents
-[Guidelines](#css-guiding-principles-and-practices)  
+[CSS Guidelines and Principles](#css-guiding-principles-and-practices)  
 [Tools](#pre-processor)  
 [Formatting](#formatting)  
 [Selectors](#selectors)  
