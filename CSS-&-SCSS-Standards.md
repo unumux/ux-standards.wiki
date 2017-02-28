@@ -19,12 +19,14 @@ This is a living document, and as such should be amended as real-life examples a
 ## CSS File Construction
 
 * in order to set a project up, you will need to have various things installed and running. 
-    * Follow along with the [UX CLI](https://github.com/unumux/ux-cli) UX Command Line Interface.
+    * Follow along with the [UX CLI](https://github.com/unumux/ux-cli) (UX Command Line Interface).
 
 ### Pre-Processor
 
 * [SASS](http://sass-lang.com/) is currently being used to minify and construct our stylesheets. 
-    * 
+    * A single, minified css file is the desired outcome, linked in the head of the document.
+    * Avoid using multiple stylesheets.
+    * Make the CSS file external, so it is downloaded once and cached.
 
 ### CSS Methodologies
 

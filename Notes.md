@@ -1,21 +1,20 @@
 ## Notes on SCSS folder structure so far
 
-* Determine framework before coming up with project layout
-* Go over notes from Converge 
+### Where shall things like this reside?
+### HTML Advice
+* Prevent IE from doing dumb stuff:
+```HTML
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+```
+* Instruct mobile device to keep viewport the amount of pixels it has available (prevents scrolling out)
+```HTML
+    <meta name="viewport" content="initial-scale=1.0, width=device-width">
+```
 
-### Proposed Folder Structure
+* Minimize # of HTTP requests
 
-* Index file inside each folder
-* No 'pages' folder name, no page specific css partials – all css should be broken into components so it can work correctly in any circumstance/page
-* Variables should never be things like “$ocean” within a project. Strive for things like “$primary” or “$active”
 
-#### Themes
-Colonial life /unum branding…
 
-#### Global
-Framework-only
-
-#### Components
-Table, button etc
-
-* Components should be defined in the framework and not in the project…
+### JS Advice
+* Put JS calls at bottom of the page, right before closing body tag.
+* Make JS external (AKA Cacheable)
