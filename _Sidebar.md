@@ -1,9 +1,3 @@
-### Styles
+# Sidebar
+If you want to see pages, expand **pages** above.
 
-- [Linting](https://github.com/unumux/stylelint-config-unumux)
-
-### Development Environment
-- [Atom](Atom)
-
-### Notes
-- [Notes](Notes)
