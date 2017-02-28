@@ -19,7 +19,7 @@ This is a living document, and as such should be amended as real-life examples a
 ## CSS File Construction
 
 * in order to set a project up, you will need to have various things installed and running. 
-    * Follow along with the [UX CLI](#https://github.com/unumux/ux-cli) UX Command Line Interface.
+    * Follow along with the [UX CLI](https://github.com/unumux/ux-cli) UX Command Line Interface.
 
 ### Pre-Processor
 
