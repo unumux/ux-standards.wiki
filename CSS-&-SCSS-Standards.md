@@ -1,5 +1,5 @@
 ## Contents
-[CSS Guidelines and Principles](#css-guiding-principles-and-practices)  
+[CSS File Construction](#css-file-construction)  
 [Tools](#pre-processor)  
 [Formatting](#formatting)  
 [Selectors](#selectors)  
@@ -9,21 +9,33 @@
 
 [Future Discussion Items](#star-future-discussion-items) 
 
-## CSS Guiding Principles and Practices  
-The purpose of this document is to help create consistent CSS/SCSS across the Unum enterprise. This is a living document, and as such can be amended and alterations can be made as real-life examples are addressed.
+## Purpose
+
+This document is a collection of enterprise standards and best practices regarding CSS and styling.
+The purpose of this document is to be a single source of truth for consistent CSS/SCSS across the Unum enterprise,
+as well as a reference point that a developer may use to find information.
+This is a living document, and as such should be amended as real-life examples are discovered and addressed.
+
+## CSS File Construction
+
+* in order to set a project up, you will need to have various things installed and running. 
+    * Follow along with the [UX CLI](#https://github.com/unumux/ux-cli) UX Command Line Interface.
 
 ### Pre-Processor
-* The Unum enterprise is currently using SASS. 
-* [SCSS](http://sass-lang.com/)
+
+* [SASS](http://sass-lang.com/) is currently being used to minify and construct our stylesheets. 
+    * 
 
 ### CSS Methodologies
+
 * [BEM](getbem.com) for most SCSS/CSS selector structure
     * Strive for component-based modules, not content-based
-
 * OOCS reference for structural composition (reusable chunks of css for specific modules/components) 
 
 ## Formatting
+
 ### Spacing
+
 * Use tab indention 
 * Tabs should equal 4 spaces
 * Use a space between the opening brace and the class name:
@@ -62,12 +74,14 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 ```
 
 ### Measurements
+
 * Use percentages when layout components stay relational to each other (like a component that always takes up 75% of the screen and a second one that always takes up 25%)
 * Use px units for when measurement should not change based on user-set font size or browser zooming.
 * Use up to 10 decimal places in em units to ensure accuracy - overkill I know but hey
 * Use units when measuring dimensions (margins, borders, padding etc).
 
 ### Rule Structure
+
 * Remove empty rulesets
 * Selectors and declarations should be written on single lines:
 ```css
@@ -121,6 +135,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 * Do not include spaces after commas within () values (like rgb(), rgba() etc).
 
 ### Colors
+
 * Hexadecimal codes should be in lowercase
 * Use shorthand hex notation where available:
 ```css
@@ -142,6 +157,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 * For examples of color variables, see the section in [SCSS Color Variables](#scss-variables)
 
 ### Comments
+
 * Use line comments (//) over block comments
 * Put comments on their own line (avoid end-of-line comments)
 * Write detailed comments for code that isn't self-documenting:
@@ -167,11 +183,13 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 ```
 
 ### Fonts
+
 * Use number values for font weights, not words.
 * Use rem units for font sizes with a px fallback. [18f example](#https://pages.18f.gov/frontend/#measurements) with mixin. 
 * Set HTML font size to a default size (10px) so .1rem = 1px.
 
 ### Media Queries
+
 * Place media queries as close to relevant rulesets as possible. Do not bundle them in a separate stylesheet or bunch them at the bottom of the doc:
 ```css
     .class-name {...}
@@ -195,6 +213,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 
 
 ### Values  
+
 * Avoid using arbitrary numeric values for properties:
 ```css
     // Wrong
@@ -237,9 +256,11 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 ```
 
 ## Selectors
+
 * Use classes over generic element tag styling
 
 ### HTML and attribute selectors
+
 * Use HTML and attribute selectors **only when necessary**.
 * Attribute values in selectors should also be surrounded by double quotes as well.
 ```css
@@ -271,22 +292,27 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 ```
 
 ### Classes 
+
 * Use only classes to do the majority of the styling
 
 ### IDs
+
 * Do not use IDs as selectors
 
 ### Specificity
+
 * Use class name(s) to apply styles. Avoid using elements for as much as possible except base theme styles. 
     * This decreases specificity issues, leaky css, and aids in future-proofing code.
 * Scope classes to closest parent only when necessary.
 
 ### Nesting
+
 * Try to avoid using combined or nested selectors.
 * If you have no choice, apply styles to an element by using nested rulesets no more than three selectors deep.
     * BEM principles will help restrict and enforce this convention for most use cases
 
 ### JavaScript Hooks
+
 * Sometimes you will need to use JS in order to hook into a module. In that case, a separate class, prefixed with 'js' is recommended:
 ```html
     <h1 class="primary-feature--headline js-toggle">Title</h1>
@@ -294,7 +320,9 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 * Do not use a 'js-' class to attach styles to an element.
 
 ## Rule Properties and Values
+
 ### Order of CSS Property Declarations (Property: Value; pairs)
+
 * for a full list of all SCSS properties and their orders, [read the SCSS properties](#scss-rule-construction-and-property-order)
 * Property declaration should be alphabetical
 * Property declarations should not be written in shorthand:
@@ -321,13 +349,16 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 ```
 
 ## SCSS
+
 ### SCSS Basics
+
 * All sass partials should be prefixed with an underscore and use the .scss file extension:
 ```html
     _banner.scss   
 ```
 
 ### SCSS Selector Composition
+
 * Include files should be at the top of the selector:
 
 ```css
@@ -360,6 +391,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 ```
 
 ### SCSS Variables
+
 * Use imported or already existing branding or theme colors as bases for your variables, abstracted out and ensure you add 'default' at the end of any variables you create/use that you might need to easily override in a later partial: 
 ```css
     // Variable from the 'descriptive-colors.scss' theme partial:
@@ -385,6 +417,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 * _**Set variables for breakpoints at the top of the stylesheet**_ - team discussion
 
 ### SCSS Mixins
+
 * All .SCSS component-named partials should keep the base styles in a base mixin that is contained at the top of the document:
 ```css
     // This is scss in an individual component root file - for ex. 'banner.scss'
@@ -401,6 +434,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 * Use mixins to change size.
 
 ### SCSS Folder Structure for Partials
+
 * There should be only one .CSS file in the "style" root, only one .SCSS file, and folders for mixins and components:  
     * **styles** - (project's root styles folder)
         * site.min.css
@@ -436,7 +470,9 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
         @import "./actions";
     }
 ```
+
 ### SCSS Rule Construction and Property Order
+
 * @extends; // Do not use in day to day code unless there is a need
 * @includes;
 * declaration list (property: name;);
@@ -500,6 +536,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 ```
 
 ##Common Global Rules
+
 * When attempting a fix, always try to remove code before adding more.
 * Variable names should not be how something looks, but rather what the something *_does_*.
 ```css
@@ -515,7 +552,7 @@ The purpose of this document is to help create consistent CSS/SCSS across the Un
 * Avoid using '!important' to override styles. 
 
 ## :star: Future Discussion Items
+
 * **Basic setup of global resets**
 * Media Queries - global vs component
-* Do we need to link to UX CLI or any of our staging process in the 'preprocessor' area?
 * Should the long-handed declarations in the [shorthand](#order-of-css-property-declarations-property-value-pairs) section also be alphabetized, or arranged like the short-hand T-R-B-L order is? I believe they should but want team to confirm.
