@@ -392,6 +392,42 @@ This is a living document, and as such should be amended as real-life examples a
     }
 ```
 
+```
+_partial-file-example.scss
+ 
+    @mixin base() {
+        //code goes here
+    }
+ 
+    .main-selector {
+        // includes go here
+        @include base;
+ 
+        //properties not in the base mixin go here
+        color: red;
+        margin: 0;
+        padding: 20px;
+                
+        //psuedo selectors and elements go here
+        &:before {
+            ...
+        }
+ 
+        //media queries for selector go here
+        @media all and (min-width: 600px) {
+            ...
+        }
+ 
+        //sub-elements code goes here
+        &__content {
+            color: blue;
+        }
+ 
+        //import things here
+        @import “sub-import-thing”
+    } 
+```
+
 ### SCSS Variables
 
 * Use imported or already existing branding or theme colors as bases for your variables, abstracted out and ensure you add 'default' at the end of any variables you create/use that you might need to easily override in a later partial: 
