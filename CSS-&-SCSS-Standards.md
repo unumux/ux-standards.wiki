@@ -392,7 +392,7 @@ This is a living document, and as such should be amended as real-life examples a
     }
 ```
 
-```
+```scss
 _partial-file-example.scss
  
     @mixin base() {
