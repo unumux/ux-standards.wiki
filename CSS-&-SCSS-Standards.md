@@ -359,11 +359,64 @@ This is a living document, and as such should be amended as real-life examples a
     _banner.scss   
 ```
 
-### SCSS Selector Composition
+### SCSS Variables
+
+* Use imported or already existing branding or theme colors as bases for your variables, abstracted out and ensure you add 'default' at the end of any variables you create/use that you might need to easily override in a later partial: 
+```scss
+    // Variable from the 'descriptive-colors.scss' theme partial:
+    $color-ocean: #3baecc;
+
+    // Using the descriptive color in the theme palate:
+    $color-text-primary: $color-ocean !default;
+
+    // Using the theme palate color in a component variable:
+    $component-text-heading: $color-text-primary !default;
+```  
+* Create variables when the value is repeated more than once, or the value is likely to be updated more than once, or all occurrences of the value are tied to the variable.
+* The !global flag should only be used when overriding a global var from a local scope.
+* _**Variables across the whole scss codebase should be placed in their own file**_ - this needs team discussion
+* Don't name variables based on context:
+```scss
+    // Wrong
+    $background-color: $color-ocean !default; 
+
+    // Right
+    $color-text-primary: $color-ocean !default;
+```
+* _**Set variables for breakpoints at the top of the stylesheet**_ - team discussion
+
+### SCSS Mixins
+
+* All .SCSS component-named partials should keep the base styles in a base mixin that is contained at the top of the document:
+```scss
+    // This is scss in an individual component root file - for ex. 'banner.scss'
+    @mixin base() {
+        text-align: center;
+    }
+     
+   .banner {
+        @include base;
+    }
+```
+* Try to use mixins whenever possible for any groups of properties that are repeated and located together.
+* Use mixins when things require [parameters](#https://pages.18f.gov/frontend/#mixins).
+* Use mixins to change size.
+
+### SCSS Selector Construction and Property:Value; Organization
+
+* @extends; // Do not use in day to day code unless there is a need
+* @includes;
+* declaration list (property: name;);
+* media queries{};
+* :pseudo-states;
+* { nested elements {}};
+* { nested classes {}};
+* @imports;
+* repeat the above hierarchy within nested elements/classes.
+* Example css/scss properties (Start with any includes/extends, attributes for the element, property-value pairs, then media queries for the element, then nested selectors' attributes and MQs):
 
 * Include files should be at the top of the selector:
-
-```css
+```scss
     @mixin base() {
         color: $primary-component-background-color;
     }
@@ -376,8 +429,9 @@ This is a living document, and as such should be amended as real-life examples a
     }
 ```
 * Import mixins using @import, reserve using @extend for very specific use cases.
+
 * Import files should be at the end of the selector:
-```css
+```scss
     @mixin base() {
         color: $primary-component-background-color;
     }
@@ -392,13 +446,23 @@ This is a living document, and as such should be amended as real-life examples a
     }
 ```
 
+* 
 ```scss
 _partial-file-example.scss
- 
+    // Mixin at the top of the partial here
     @mixin base() {
         //code goes here
     }
  
+    // MQ specific to the selector
+    @media only screen and (min-width: 768px) {
+        box-sizing: border-box;
+    }
+
+    @media only screen and (min-width: 1024px) {
+        width: 65%;
+    }
+    
     .main-selector {
         // includes go here
         @include base;
@@ -412,6 +476,9 @@ _partial-file-example.scss
         &:before {
             ...
         }
+        &:hover { 
+            ...
+        }
  
         //media queries for selector go here
         @media all and (min-width: 600px) {
@@ -421,55 +488,28 @@ _partial-file-example.scss
         //sub-elements code goes here
         &__content {
             color: blue;
+
+            // sub-element specific MQs
+             @media only screen and (min-width: 768px) {
+                margin-left: 1rem;
+            }
+
+            @media only screen and (min-width: 1024px) {
+                display: inline-block;
+                width: 30%;
+            }
+
+            // sub-element psuedo-class/element styles
+            &:hover {
+                background-color: lighten($primary-component-heading-background, 10%);
+            }
         }
  
         //import things here
-        @import “sub-import-thing”
+        @import "heading";
+        @import "subheading";
     } 
 ```
-
-### SCSS Variables
-
-* Use imported or already existing branding or theme colors as bases for your variables, abstracted out and ensure you add 'default' at the end of any variables you create/use that you might need to easily override in a later partial: 
-```css
-    // Variable from the 'descriptive-colors.scss' theme partial:
-    $color-ocean: #3baecc;
-
-    // Using the descriptive color in the theme palate:
-    $color-text-primary: $color-ocean !default;
-
-    // Using the theme palate color in a component variable:
-    $component-text-heading: $color-text-primary !default;
-```  
-* Create variables when the value is repeated more than once, or the value is likely to be updated more than once, or all occurrences of the value are tied to the variable.
-* The !global flag should only be used when overriding a global var from a local scope.
-* _**Variables across the whole scss codebase should be placed in their own file**_ - this needs team discussion
-* Don't name variables based on context:
-```css
-    // Wrong
-    $background-color: $color-ocean !default; 
-
-    // Right
-    $color-text-primary: $color-ocean !default;
-```
-* _**Set variables for breakpoints at the top of the stylesheet**_ - team discussion
-
-### SCSS Mixins
-
-* All .SCSS component-named partials should keep the base styles in a base mixin that is contained at the top of the document:
-```css
-    // This is scss in an individual component root file - for ex. 'banner.scss'
-    @mixin base() {
-        text-align: center;
-    }
-     
-   .banner {
-        @include base;
-    }
-```
-* Try to use mixins whenever possible for any groups of properties that are repeated and located together.
-* Use mixins when things require [parameters](#https://pages.18f.gov/frontend/#mixins).
-* Use mixins to change size.
 
 ### SCSS Folder Structure for Partials
 
@@ -480,13 +520,13 @@ _partial-file-example.scss
         * **mixins** (folder)
         * **components** (folder)
 * The site.scss file would pull in the mixins, base styles, vars and component index:  
-```css
+```scss
     // Root site.scss
     @import "./components/index";
     @import "./mixins/index";
 ```
 * The root components index will import the base file for each of the component files nested in their own specific component folder:
-```css
+```scss
     // Base Component Index - the file in the root of the components folder
     @import "./banner/styles/banner";
     @import "./breadcrumbs/styles/breadcrumbs";
@@ -494,7 +534,7 @@ _partial-file-example.scss
     @import "./dialog/styles/dialog";
 ```
 * The component index file should be the name of component - this helps when you have many components open in text editor. This file imports the .scss partials that make up the component, and creates a base mixin:
-```css
+```scss
     // Individual Component root file - for ex. 'banner.scss'
     @mixin base() {
         text-align: center;
@@ -506,70 +546,6 @@ _partial-file-example.scss
         @import "./heading";
         @import "./subheading";
         @import "./actions";
-    }
-```
-
-### SCSS Rule Construction and Property Order
-
-* @extends; // Do not use in day to day code unless there is a need
-* @includes;
-* declaration list (property: name;);
-* media queries{};
-* :pseudo-states;
-* { nested elements {}};
-* { nested classes {}};
-* @imports;
-* repeat the above hierarchy within nested elements/classes.
-* Example css/scss properties (Start with any includes/extends, attributes for the element, property-value pairs, then media queries for the element, then nested selectors' attributes and MQs):
-```css
-    @mixin base() {
-        background-color: #fff;
-        margin-bottom: 1.5rem;
-    }
-
-
-    .banner {
-        @include base;
-
-        @media only screen and (min-width: 768px) {
-            box-sizing: border-box;
-        }
-
-        @media only screen and (min-width: 1024px) {
-            width: 65%;
-        }
-
-        &:hover {
-            background-color: darken($primary-component-heading-background, 10%);
-        }
-
-        &__heading {
-            background: $primary-component-heading-background;
-            color: #fff;
-            margin-bottom: 1.5rem;
-            
-            @media only screen and (min-width: 768px) {
-                margin-left: 1rem;
-            }
-
-            @media only screen and (min-width: 1024px) {
-                display: inline-block;
-                width: 30%;
-            }
-
-            &:hover {
-                background-color: lighten($primary-component-heading-background, 10%);
-            }
-
-            &--positive {
-                min-height: 150px;
-                padding-top: 1rem;
-                position: relative;
-            }
-        }
-
-    @import "heading";
-    @import "subheading";
     }
 ```
 
