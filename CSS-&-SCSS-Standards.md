@@ -413,7 +413,6 @@ This is a living document, and as such should be amended as real-life examples a
 * { nested classes {}};
 * @imports;
 * repeat the above hierarchy within nested elements/classes.
-* Example css/scss properties (Start with any includes/extends, attributes for the element, property-value pairs, then media queries for the element, then nested selectors' attributes and MQs):
 
 * Include files should be at the top of the selector:
 ```scss
@@ -445,21 +444,12 @@ This is a living document, and as such should be amended as real-life examples a
     }
 ```
 
-* 
+* Example partial css/scss structure (Starting with any includes, attributes for the element, property-value pairs, then media queries for the element, then nested selectors' attributes and MQs):
 ```scss
 _partial-file-example.scss
     // Mixin at the top of the partial here
     @mixin base() {
         //code goes here
-    }
- 
-    // MQ specific to the selector
-    @media only screen and (min-width: 768px) {
-        box-sizing: border-box;
-    }
-
-    @media only screen and (min-width: 1024px) {
-        width: 65%;
     }
     
     .main-selector {
@@ -470,7 +460,16 @@ _partial-file-example.scss
         color: red;
         margin: 0;
         padding: 20px;
-                
+
+        // MQ specific to the selector not in base:
+        @media only screen and (min-width: 768px) {
+            box-sizing: border-box;
+        }
+
+        @media only screen and (min-width: 1024px) {
+            width: 65%;
+        }
+
         //psuedo selectors and elements go here
         &:before {
             ...
