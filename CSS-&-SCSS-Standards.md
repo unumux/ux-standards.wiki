@@ -404,15 +404,15 @@ This is a living document, and as such should be amended as real-life examples a
 
 ### SCSS Selector Construction and Property:Value; Organization
 
-* @extends; // Do not use in day to day code unless there is a need
-* @includes;
-* declaration list (property: name;);
-* media queries{};
-* :pseudo-states;
-* { nested elements {}};
-* { nested classes {}};
-* @imports;
-* repeat the above hierarchy within nested elements/classes.
+    * @extends; // Do not use in day to day code unless there is a need
+    * @includes;
+    * declaration list (property: name;);
+    * media queries{};
+    * :pseudo-states;
+    * { nested elements {}};
+    * { nested classes {}};
+    * @imports;
+    * repeat the above hierarchy within nested elements/classes.
 
 * Include files should be at the top of the selector:
 ```scss
