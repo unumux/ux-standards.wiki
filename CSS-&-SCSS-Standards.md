@@ -32,7 +32,7 @@ This is a living document, and as such should be amended as real-life examples a
 
 * [BEM](getbem.com) for most SCSS/CSS selector structure
     * Strive for component-based modules, not content-based
-* OOCS reference for structural composition (reusable chunks of css for specific modules/components) 
+* OOCSS reference for structural composition (reusable chunks of css for specific modules/components) 
 
 ## Formatting
 
@@ -43,14 +43,14 @@ This is a living document, and as such should be amended as real-life examples a
 * Use a space between the opening brace and the class name:
 ```css
     // Wrong
-    .class-name{...}
+    .example-class{...}
  
     // Right
-    .class-name {...}
+    .example-class {...}
 ```
 * Vendor prefixes should be aligned:  
 ```css
-     .example {
+     .example-class {
         -webkit-border-radius: 3px;
            -moz-border-radius: 3px;
                 border-radius: 3px;
@@ -58,19 +58,19 @@ This is a living document, and as such should be amended as real-life examples a
 ```
 * Combinators (and any calc or SCSS computations) should have a space before and after:
 ```css
-    .block > block__element {
+    .example-class > .example-class {
         height: calc(50% - 1rem);
     }
 ```
 * Ensure all calculations are wrapped in parentheses:
 ```css
-    .class-name {
+    .example-class {
         width: calc(100vw / 2);
     }
 ```
 * Closing selector braces should be in line with the selector name and on their own line:
 ```css
-    .class-name {
+    .example-class {
         color: #fff;
     } // This brace should be in line with the namespace
 ```
@@ -79,6 +79,7 @@ This is a living document, and as such should be amended as real-life examples a
 
 * Use percentages when layout components stay relational to each other (like a component that always takes up 75% of the screen and a second one that always takes up 25%)
 * Use px units for when measurement should not change based on user-set font size or browser zooming.
+* Use rem units for font sizes.
 * Use up to 10 decimal places in em units to ensure accuracy - overkill I know but hey
 * Use units when measuring dimensions (margins, borders, padding etc).
 
@@ -96,38 +97,38 @@ This is a living document, and as such should be amended as real-life examples a
 ```
 * Rulesets should have an empty line between them:
 ```css
-    .example {
+    .example-class {
         property-name: value;
     }
   
-    .another-example {
+    .example-class {
         property-name: value;
     }
 ```
 * Use all lowercase when creating a class or variable, or when referencing a div or element:
 ```css
-    .banner__heading--positive {...}
+    .example-class {...}
 
     $component-heading-text: #ccc;
 ```
 * Use dashes over camelCasing in class names. Underscores are used as part of the BEM methodology.
 ```css
     // This is a good -if verbose- example:
-    .primary-banner__heading--postive {...} 
+    .example-class__heading--postive {...} 
 
     // This is terrible dont do this:
     .thisIsBad_dontDoThis-BadStuff {...}
 ```
 * Use double quotes for properties:
 ```css
-    .banner__heading--positive {
+    .example-class__heading--positive {
         font-family: "Open Sans", helvetica, sans-serif;
           background-image: url("/images/logo.jpg");
     }
 ```
 * All property-value pairs should be on a new line, indented once and have an ending semi-colon:
 ```css
-    .class-name {
+    .example-class {
         color: #fff;
         font-weight: 300;
         text-decoration: underline;
@@ -141,18 +142,18 @@ This is a living document, and as such should be amended as real-life examples a
 * Hexadecimal codes should be in lowercase
 * Use shorthand hex notation where available:
 ```css
-    .class-name {
+    .example-class {
         color: #ffffff; //regular hex notation
     }
   
     // Should be
-    .class-name {
+    .example-class {
         color: #fff; //shortened hex notation
     }
 ```
 * Do not use named colors:  
 ```css 
-    .class-name {
+    .example-class {
         color: blue; //bad   
     }
 ```
@@ -170,11 +171,11 @@ This is a living document, and as such should be amended as real-life examples a
 ```css 
     // Bad example of a comment:
     // Class Name
-    .class-name {...}
+    .example-class {...}
 
     // Good example of a comment:
     // Wrapping element for .class-a and .class-b
-    .class-name {...}
+    .example-class {...}
 ```
 * Length of code or comment lines should be 80 characters or less:
 ```css
@@ -194,15 +195,15 @@ This is a living document, and as such should be amended as real-life examples a
 
 * Place media queries as close to relevant rulesets as possible. Do not bundle them in a separate stylesheet or bunch them at the bottom of the doc:
 ```css
-    .class-name {...}
+    .example-class {...}
     
     @media (min-width: 680px) {
-       .class-name {...}
+       .example-class {...}
     }
 ```
 * Using SCSS you should nest your MQ in the relevant class:
 ```css
-    .class-name {
+    .example-class {
         background-color: lighten($primary-component-background, 10%);
     
         @media (min-width: 680px) {
@@ -219,12 +220,12 @@ This is a living document, and as such should be amended as real-life examples a
 * Avoid using arbitrary numeric values for properties:
 ```css
     // Wrong
-    .class-name {
+    .example-class {
         margin-top: .37rem;
     }
 
     // Right
-    .class-name {
+    .example-class {
         margin-top: $computed-shared-value;    
     }
     // Where that value is used across multiple components
@@ -234,25 +235,25 @@ This is a living document, and as such should be amended as real-life examples a
 * Be consistent with the units used throughout your document
 * Line-height value should be [unitless](https://css-tricks.com/almanac/properties/l/line-height/#article-header-id-0)
 ```css
-    .good-example {
+    .example-class {
         line-height: 1;
     }
 ```
 * Use a value of '0' instead of none to specify an element has no border or padding or margin etc:
 ```css
-    .class-name {
+    .example-class {
         border: 0;
     }
 ```
 * Avoid specifying units for zero values:  
 ```css
     // Wrong
-    .class-name {
+    .example-class {
         border: 0px;
     }
 
     // Right
-   .class-name {
+   .example-class {
         border: 0;
     }
 ```
@@ -283,12 +284,12 @@ This is a living document, and as such should be amended as real-life examples a
 * Do not use tag selectors unnecessarily: 
 ```css
     // Wrong
-    p.context-style {
+    p.example-class {
         font-weight: 700;
     }
 
     // Right
-    .context-style {
+    .example-class {
         font-weight: 700;
     }
 ```
@@ -323,6 +324,8 @@ This is a living document, and as such should be amended as real-life examples a
 
 ## Rule Properties and Values
 
+* Avoid using '!important' to override styles. 
+
 ### Order of CSS Property Declarations (Property: Value; pairs)
 
 * for a full list of all SCSS properties and their orders, [read the SCSS properties](#scss-rule-construction-and-property-order)
@@ -337,12 +340,12 @@ This is a living document, and as such should be amended as real-life examples a
         * border-radius
 ```css
     // Wrong
-    .class-name {
+    .example-class {
         padding: 0 0 1rem 0;
     }
     
     // Right
-    .class-name {
+    .example-class {
         padding-bottom: 0;
         padding-left: 0;
         padding-right: 0;
@@ -360,6 +363,18 @@ This is a living document, and as such should be amended as real-life examples a
 ```
 
 ### SCSS Variables
+
+* Variable names should not be how something looks, but rather what the something *_does_*.
+```css
+   // This is ok:
+   $ocean: #00a3bb;
+
+   // This is better:
+   $primary-color: #00a3bb;
+
+   // This is even BETTER better:
+   $component-banner-background: $primary-color;
+```   
 
 * Use imported or already existing branding or theme colors as bases for your variables, abstracted out and ensure you add 'default' at the end of any variables you create/use that you might need to easily override in a later partial: 
 ```scss
@@ -420,7 +435,7 @@ This is a living document, and as such should be amended as real-life examples a
         color: $primary-component-background-color;
     }
 
-    .class-name {
+    .example-class {
         @include base;
 
         font-weight: 700;
@@ -434,7 +449,7 @@ This is a living document, and as such should be amended as real-life examples a
         color: $primary-component-background-color;
     }
 
-    .class-name {
+    .example-class {
         @include base;
 
         font-weight: 700;
@@ -452,7 +467,7 @@ _partial-file-example.scss
         //code goes here
     }
     
-    .main-selector {
+    .example-class {
         // includes go here
         @include base;
  
@@ -546,22 +561,6 @@ _partial-file-example.scss
         @import "./actions";
     }
 ```
-
-##Common Global Rules
-
-* When attempting a fix, always try to remove code before adding more.
-* Variable names should not be how something looks, but rather what the something *_does_*.
-```css
-   // This is ok:
-   $ocean: #00a3bb;
-
-   // This is better:
-   $primary-color: #00a3bb;
-
-   // This is even BETTER better:
-   $component-banner-background: $primary-color;
-```   
-* Avoid using '!important' to override styles. 
 
 ## :star: Future Discussion Items
 
