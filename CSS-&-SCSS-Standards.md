@@ -428,7 +428,6 @@ This is a living document, and as such should be amended as real-life examples a
     
     }
 ```
-* Import mixins using @import, reserve using @extend for very specific use cases.
 
 * Import files should be at the end of the selector:
 ```scss
