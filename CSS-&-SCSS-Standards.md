@@ -565,5 +565,4 @@ _partial-file-example.scss
 ## :star: Future Discussion Items
 
 * **Basic setup of global resets**
-* Media Queries - global vs component
 * Should the long-handed declarations in the [shorthand](#order-of-css-property-declarations-property-value-pairs) section also be alphabetized, or arranged like the short-hand T-R-B-L order is? I believe they should but want team to confirm.
