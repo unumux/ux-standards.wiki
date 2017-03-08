@@ -15,11 +15,12 @@ This document is a collection of enterprise standards and best practices regardi
 The purpose of this document is to be a single source of truth for consistent CSS/SCSS across the Unum enterprise,
 as well as a reference point that a developer may use to find information.
 This is a living document, and as such should be amended as real-life examples are discovered and addressed.
+The goal is a CSS/SCSS document that is easy to read, easy to maintain, and does what it is supposed to do.
 
 ## CSS File Construction
 
-* in order to set a project up, you will need to have various things installed and running. 
-    * Follow along with the [UX CLI](https://github.com/unumux/ux-cli) (UX Command Line Interface).
+* In order to create a project up or work on an existing one, there is some preliminary set up that needs to be completed. 
+    * Follow the steps to install and run UX with the [UX CLI](https://github.com/unumux/ux-cli) (UX Command Line Interface).
 
 ### Pre-Processor
 
@@ -32,7 +33,7 @@ This is a living document, and as such should be amended as real-life examples a
 
 * [BEM](getbem.com) for most SCSS/CSS selector structure
     * Strive for component-based modules, not content-based
-* OOCSS reference for structural composition (reusable chunks of css for specific modules/components) 
+* [OOCSS](https://github.com/stubbornella/oocss/wiki) is a good reference for structural composition (reusable chunks of css for specific modules/components) 
 
 ## Formatting
 
@@ -161,7 +162,9 @@ This is a living document, and as such should be amended as real-life examples a
 
 ### Comments
 
-* Use line comments (//) over block comments
+* Well-commented code is important, take time to properly describe 
+    what the code does, limitations, construction etc
+* Try to use line comments (//) over block comments (/* ... */)
 * Put comments on their own line (avoid end-of-line comments)
 * Write detailed comments for code that isn't self-documenting:
     * Uses of z-index
