@@ -165,7 +165,7 @@ The goal is a CSS/SCSS document that is easy to read, easy to maintain, and does
 * Well-commented code is important, take time to properly describe 
     what the code does, limitations, construction etc
 * Try to use line comments (//) over block comments (/* ... */)
-* Put comments on their own line (avoid end-of-line comments)
+* Put comments on their own line above the class or declaration in question, and avoid end-of-line comments
 * Write detailed comments for code that isn't self-documenting:
     * Uses of z-index
     * Compatibility or browser-specific hacks
