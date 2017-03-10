@@ -6,6 +6,7 @@
 [Properties and Values](#rule-properties-and-values)  
 [Comments](#star-comments)  
 [SCSS](#scss)  
+[Print Styles](#print-styles)
 
 [Future Discussion Items](#star-future-discussion-items) 
 
@@ -580,11 +581,10 @@ _partial-file-example.scss
 
 * Include a print styles partial within the base elements file:
 ```scss
-    @include: "print/print";
+    @include: "print/print"; //need a better path
 ```
 
-* Make sure all font sizes are in points (printers render that better than px, ems or %s)
-
+* Make sure all font sizes are in points (printers render that better than px, ems or %s):
 ```scss
 	@media print {
 		body {
@@ -594,33 +594,36 @@ _partial-file-example.scss
 	}
 ```  
 
-* Set the page background-color to white as a default, and any text as black for the printer: 
+* Use a serif font for easier readability on a piece of paper.
 ```scss
 	@media print {
 		body {
-			background: #fff;
+			font-family: Georgia, serif;
+		}
+		....
+	}
+```
+
+* Remove/reset background colors to white as a default, and any text as black for the printer: 
+```scss
+	@media print {
+		body {
+			background-color: #fff; // or 'none'
 			color: #000;
 		}
 		....
 	}
-```  
-* We can set a margin for the printed page as well, if we do, use centimeters for printer ease:
+```
+
+* If a margin is needed, use centimeters for printer ease:
 ```scss
 	@media print {
 		body {
-			background: #fff;
-			color: #000;
-			font-size: 12pt;
-			margin :0;
-			padding: 0;
-			width: 100%;
-		}
-        // @page only handles margin, orphans, widows and bage breaks in document.
-		@page {
 			margin: 2cm;
 		}
 	}
 ```
+
 * Remove all images –especially any background images (logo Included)
 ```scss
 	@media print {
@@ -634,17 +637,6 @@ _partial-file-example.scss
 * Specify rules to avoid breaking elements in certain places:
 ```scss
 	@media print {
-		body {
-			background: #fff;
-			color: #000;
-			font-size: 12pt;
-			margin :0;
-			padding: 0;
-			width: 100%;
-		}
-		@page {
-			margin: 2cm;
-		}
 		h2, h3 {
 			page-break-after: avoid;
 		}
@@ -663,18 +655,25 @@ OR This handy JS will insert the URL of the page you are on currently on the pri
 	$(‘.printLink’).append(footerPrintLink);
 	});
 
-	(  also requires a <p class=’printLink’></p>somewhere in the footer.  )
+	// also requires a <p class=’printLink’></p>somewhere in the footer
 ```
-* Remove/reset background colors
-* Enlarge the content area to fit nicely on an 8.5 x 11 piece of paper
 
-* Minimize and adjust text color/size
+* Enlarge the content area to fit nicely on an 8.5 x 11 piece of paper
+```scss
+	@media print {
+		body {
+			width: 100%;
+            margin: 0;
+            padding: 0;
+		}
+	}
+```
 * Add back any global styles that would mirror the look of the website (font-family, size, etc)_
-* Use a serif font for easier readability on a piece of paper.
+
 
 ### Print Stylesheet Links
-Add web URL or contact info to each page ( ensure that carries over from footer or somewhere)
-Spell out hyperlinks and treat linked text a little differently (underline etc)
+* Add web URL or contact info to each page (ensure that carries over from footer or somewhere)
+* Spell out hyperlinks and treat linked text a little differently (underline etc)
 Use something like:
 ```scss
 	* a:link:after {
@@ -690,10 +689,8 @@ Use something like:
 * To print out URLS behind links for the web. The second one appends relative links to the end of the URL that is within the parentheses. 
 
 ### Floats
-* Floats that contain more than 1 page of information have a tendency to not print out after the first page. To solve that, set the float of the element to 
-	‘none’ (float: none !important;) 
-adding the important if necessary.  This puts the content of the float back in the normal doc flow.
-Some browsers do not handle padding well for print. Use margins instead.
+* Floats that contain more than 1 page of information have a tendency to not print out after the first page. To solve that, set the float of the element to ‘none’ (float: none !important;) on whichever element needs it, only adding the important if necessary. This puts the content of the float back in the normal doc flow.
+* Use margins for all spacial requirements. Some browsers do not handle padding well for print.
 
 
 ## Selectors
