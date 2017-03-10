@@ -2,9 +2,8 @@
 [CSS File Construction](#css-file-construction)  
 [Tools](#pre-processor)  
 [Formatting](#formatting)  
-[Selectors](#selectors)  
-[Properties and Values](#rule-properties-and-values)  
-[Comments](#star-comments)  
+[Rule Properties and Values](#rule-properties-and-values)  
+[Comments](#comments)  
 [SCSS](#scss)  
 [Print Styles](#print-styles)
 
