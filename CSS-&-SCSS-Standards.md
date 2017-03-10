@@ -296,7 +296,7 @@ The goal is a CSS/SCSS document that is easy to read, easy to maintain, and does
 
 ### Classes 
 
-* Use only classes to do the majority of the styling
+* Try to use only classes to style the project
 
 ### IDs
 
@@ -581,10 +581,11 @@ _partial-file-example.scss
 
 * Include a print styles partial within the base elements file:
 ```scss
-    @include: "print/print"; //need a better path
+    //need a better path
+    @include: "print/print"; 
 ```
 
-* Make sure all font sizes are in points (printers render that better than px, ems or %s):
+* Make sure all font sizes are in points (printers render that better than px, ems or %s). 12pt is the most recommended:
 ```scss
 	@media print {
 		body {
@@ -594,11 +595,11 @@ _partial-file-example.scss
 	}
 ```  
 
-* Use a serif font for easier readability on a piece of paper.
+* Use a serif font for easier readability on paper.
 ```scss
 	@media print {
 		body {
-			font-family: Georgia, serif;
+			font-family: Georgia, "Times New Roman", serif;
 		}
 		....
 	}
@@ -608,12 +609,14 @@ _partial-file-example.scss
 ```scss
 	@media print {
 		body {
-			background-color: #fff; // or 'none'
+            // or background-color: none;
+			background-color: #fff;
 			color: #000;
 		}
 		....
 	}
 ```
+** This will have to be repeated as necessary for any specifically styled content that would be hard to see/ invisible against a light background **
 
 * If a margin is needed, use centimeters for printer ease:
 ```scss
@@ -645,6 +648,17 @@ _partial-file-example.scss
 		}
 	}
 ```
+
+* You can also specify when to start a new page for elements in certain places:
+```scss
+	@media print {
+        //Say this is for a comments section that a user may want to opt out of printing...
+		.comments {  
+			page-break-before: always;
+		}
+	}
+```
+
 ### Print Stylesheet Navigation
 * Remove the navigation – it does not help you on a printed page
 * You can keep breadcrumbs as a reference point to the page you were on when you printed; 
@@ -690,12 +704,8 @@ Use something like:
 
 ### Floats
 * Floats that contain more than 1 page of information have a tendency to not print out after the first page. To solve that, set the float of the element to ‘none’ (float: none !important;) on whichever element needs it, only adding the important if necessary. This puts the content of the float back in the normal doc flow.
-* Use margins for all spacial requirements. Some browsers do not handle padding well for print.
+* Use margins for all spatial requirements. Some browsers do not handle padding well for print.
 
-
-## Selectors
-
-* Use classes over generic element tag styling
 
 ## :star: Future Discussion Items
 
