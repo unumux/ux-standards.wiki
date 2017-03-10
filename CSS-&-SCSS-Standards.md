@@ -653,7 +653,8 @@ _Some of the example rules may have to be repeated as necessary for any specific
 * You can also specify when to start a new page for elements in certain places:
 ```scss
 	@media print {
-        //Say this is for a comments section that a user may want to opt out of printing...
+        //Say this is for a comments section 
+        //that a user may want to opt out of printing...
 		.comments {  
 			page-break-before: always;
 		}
