@@ -579,6 +579,8 @@ _partial-file-example.scss
 	}
 ```  
 
+_Some of the example rules may have to be repeated as necessary for any specifically styled content that would be hard to see/ invisible against a light background, and suffoxed with an !important tag_
+
 * Include a print styles partial within the base elements file:
 ```scss
     //need a better path
@@ -616,7 +618,6 @@ _partial-file-example.scss
 		....
 	}
 ```
-_This will have to be repeated as necessary for any specifically styled content that would be hard to see/ invisible against a light background_
 
 * If a margin is needed, use centimeters for printer ease:
 ```scss
@@ -636,7 +637,7 @@ _This will have to be repeated as necessary for any specifically styled content 
 		....
 	}
 ```  
-_This will have to be repeated as necessary for any specifically styled content that would be hard to see/ invisible against a light background_
+
 * Specify rules to avoid breaking elements in certain places:
 ```scss
 	@media print {
