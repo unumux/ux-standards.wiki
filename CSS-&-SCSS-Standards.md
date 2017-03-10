@@ -579,7 +579,7 @@ _partial-file-example.scss
 	}
 ```  
 
-_Some of the example rules may have to be repeated as necessary for any specifically styled content that would be hard to see/ invisible against a light background, and suffoxed with an !important tag_
+_Some of the example rules may have to be repeated as necessary for any specifically styled content that might supercede it in specificity, and/or suffoxed with an !important tag_
 
 * Include a print styles partial within the base elements file:
 ```scss
