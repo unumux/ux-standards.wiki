@@ -627,7 +627,7 @@ _This will have to be repeated as necessary for any specifically styled content 
 	}
 ```
 
-* Remove all images –especially any background images (logo Included)
+* Remove all images –especially any background images (logo Included):
 ```scss
 	@media print {
         img {
@@ -636,7 +636,7 @@ _This will have to be repeated as necessary for any specifically styled content 
 		....
 	}
 ```  
-
+_This will have to be repeated as necessary for any specifically styled content that would be hard to see/ invisible against a light background_
 * Specify rules to avoid breaking elements in certain places:
 ```scss
 	@media print {
@@ -672,7 +672,7 @@ OR This handy JS will insert the URL of the page you are on currently on the pri
 	// also requires a <p class=’printLink’></p>somewhere in the footer
 ```
 
-* Enlarge the content area to fit nicely on an 8.5 x 11 piece of paper
+* Enlarge the content area to fit on an 8.5 x 11 piece of paper
 ```scss
 	@media print {
 		body {
