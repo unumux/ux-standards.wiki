@@ -595,7 +595,7 @@ _partial-file-example.scss
 	}
 ```  
 
-* Use a serif font for easier readability on paper.
+* Use a serif font for easier readability on paper:
 ```scss
 	@media print {
 		body {
@@ -616,7 +616,7 @@ _partial-file-example.scss
 		....
 	}
 ```
-** This will have to be repeated as necessary for any specifically styled content that would be hard to see/ invisible against a light background **
+**This will have to be repeated as necessary for any specifically styled content that would be hard to see/ invisible against a light background**
 
 * If a margin is needed, use centimeters for printer ease:
 ```scss
