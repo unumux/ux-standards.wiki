@@ -616,7 +616,7 @@ _partial-file-example.scss
 		....
 	}
 ```
-**This will have to be repeated as necessary for any specifically styled content that would be hard to see/ invisible against a light background**
+_This will have to be repeated as necessary for any specifically styled content that would be hard to see/ invisible against a light background_
 
 * If a margin is needed, use centimeters for printer ease:
 ```scss
