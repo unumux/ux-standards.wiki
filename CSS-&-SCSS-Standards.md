@@ -261,10 +261,6 @@ The goal is a CSS/SCSS document that is easy to read, easy to maintain, and does
     }
 ```
 
-## Selectors
-
-* Use classes over generic element tag styling
-
 ### HTML and attribute selectors
 
 * Use HTML and attribute selectors **only when necessary**.
@@ -564,6 +560,145 @@ _partial-file-example.scss
         @import "./actions";
     }
 ```
+
+## Print Styles
+* Print styles can be placed on elements rather than selectors, even though there might be a specificity issue that could arise it is more important to target as wide a swath of code as possible with as little css.
+```scss
+	@media print {
+		body {
+            ...
+		}
+        h1 {
+            ...
+        }
+        img {
+            ...
+        }
+		....
+	}
+```  
+
+* Include a print styles partial within the base elements file:
+```scss
+    @include: "print/print";
+```
+
+* Make sure all font sizes are in points (printers render that better than px, ems or %s)
+
+```scss
+	@media print {
+		body {
+			font-size: 12pt;
+		}
+		....
+	}
+```  
+
+* Set the page background-color to white as a default, and any text as black for the printer: 
+```scss
+	@media print {
+		body {
+			background: #fff;
+			color: #000;
+		}
+		....
+	}
+```  
+* We can set a margin for the printed page as well, if we do, use centimeters for printer ease:
+```scss
+	@media print {
+		body {
+			background: #fff;
+			color: #000;
+			font-size: 12pt;
+			margin :0;
+			padding: 0;
+			width: 100%;
+		}
+        // @page only handles margin, orphans, widows and bage breaks in document.
+		@page {
+			margin: 2cm;
+		}
+	}
+```
+* Remove all images –especially any background images (logo Included)
+```scss
+	@media print {
+        img {
+            display: none;
+        }
+		....
+	}
+```  
+
+* Specify rules to avoid breaking elements in certain places:
+```scss
+	@media print {
+		body {
+			background: #fff;
+			color: #000;
+			font-size: 12pt;
+			margin :0;
+			padding: 0;
+			width: 100%;
+		}
+		@page {
+			margin: 2cm;
+		}
+		h2, h3 {
+			page-break-after: avoid;
+		}
+		ul, ol, dl {
+			page-break-inside: avoid;
+		}
+	}
+```
+### Print Stylesheet Navigation
+* Remove the navigation – it does not help you on a printed page
+* You can keep breadcrumbs as a reference point to the page you were on when you printed; 
+OR This handy JS will insert the URL of the page you are on currently on the printed page:
+```js
+	$(document).ready(function () {
+	var footerPrintLink = window.location.href;
+	$(‘.printLink’).append(footerPrintLink);
+	});
+
+	(  also requires a <p class=’printLink’></p>somewhere in the footer.  )
+```
+* Remove/reset background colors
+* Enlarge the content area to fit nicely on an 8.5 x 11 piece of paper
+
+* Minimize and adjust text color/size
+* Add back any global styles that would mirror the look of the website (font-family, size, etc)_
+* Use a serif font for easier readability on a piece of paper.
+
+### Print Stylesheet Links
+Add web URL or contact info to each page ( ensure that carries over from footer or somewhere)
+Spell out hyperlinks and treat linked text a little differently (underline etc)
+Use something like:
+```scss
+	* a:link:after {
+	content: " (" attr(href) ") ";
+	font-size: 9pt;
+	text-decoration: underline;
+	}
+
+	a[href^="/"]:after {
+	content: " (http://my.coloniallife.com" attr(href) ") ";
+	}
+```
+* To print out URLS behind links for the web. The second one appends relative links to the end of the URL that is within the parentheses. 
+
+### Floats
+* Floats that contain more than 1 page of information have a tendency to not print out after the first page. To solve that, set the float of the element to 
+	‘none’ (float: none !important;) 
+adding the important if necessary.  This puts the content of the float back in the normal doc flow.
+Some browsers do not handle padding well for print. Use margins instead.
+
+
+## Selectors
+
+* Use classes over generic element tag styling
 
 ## :star: Future Discussion Items
 
