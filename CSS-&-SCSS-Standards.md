@@ -1,8 +1,7 @@
 ## Contents
 [CSS File Construction](#css-file-construction)  
 [Tools](#pre-processor)  
-[Formatting](#formatting)  
-[Rule Properties and Values](#rule-properties-and-values)  
+[Formatting](#css-rule-formatting)   
 [Comments](#comments)  
 [SCSS](#scss)  
 [Print Styles](#print-styles)
@@ -84,7 +83,37 @@ The goal is a CSS/SCSS document that is easy to read, easy to maintain, and does
 * Use up to 10 decimal places in em units to ensure accuracy - overkill I know but hey
 * Use units when measuring dimensions (margins, borders, padding etc).
 
-### Rule Structure
+### CSS Rule Formatting
+
+#### Order of CSS Property Declarations (Property: Value; pairs)
+
+* for a full list of all SCSS properties and their orders, [read the SCSS properties](#scss-rule-construction-and-property-order)
+* Property declaration should be alphabetical
+* Property declarations should not be written in shorthand:
+    * common overused shorthand properties include:
+        * padding
+        * margin
+        * font
+        * background
+        * border
+        * border-radius
+```css
+    // Wrong
+    .example-class {
+        padding: 0 0 1rem 0;
+    }
+    
+    // Right
+    .example-class {
+        padding-bottom: 0;
+        padding-left: 0;
+        padding-right: 0;
+        padding-top: 1rem;
+    }
+```
+* Only include properties being used in rule declarations. For example, if there are no styles necessary for 'border-top', then do not declare it in the rule.
+
+* Avoid using '!important' to override styles. 
 
 * Remove empty rulesets
 * Selectors and declarations should be written on single lines:
@@ -195,12 +224,20 @@ The goal is a CSS/SCSS document that is easy to read, easy to maintain, and does
 * Set HTML font size to a default size (10px) so .1rem = 1px.
 
 ### Media Queries
-
-* Place media queries as close to relevant rulesets as possible. Do not bundle them in a separate stylesheet or bunch them at the bottom of the doc:
+* Try to specify in the rule what your MQ is for (screen, tv, handheld etc) so it will not be applied to ALL stylesheets:
 ```css
     .example-class {...}
     
-    @media (min-width: 680px) {
+    @media screen (min-width: 680px) {
+       .example-class {...}
+    }
+```
+* Use relative units for MQ's, avoid using pixel-based units.
+* Place media queries as close to relevant rulesets as possible. Do not bundle them in a separate stylesheet([print](#print-styles) is an exception) or bunch them at the bottom of the doc:
+```css
+    .example-class {...}
+    
+    @media screen (min-width: 680px) {
        .example-class {...}
     }
 ```
@@ -209,14 +246,14 @@ The goal is a CSS/SCSS document that is easy to read, easy to maintain, and does
     .example-class {
         background-color: lighten($primary-component-background, 10%);
     
-        @media (min-width: 680px) {
+        @media screen (min-width: 680px) {
             background-color: $primary-component-background;
         } 
     }
 ```
 * Note: this will compile to the same structure as the css example above  
 * Use variables to set your MQs throughout so they are easy to update
-
+* Avoid using an arbitrary number of media queries or breakpoints
 
 ### Values  
 
@@ -320,37 +357,6 @@ The goal is a CSS/SCSS document that is easy to read, easy to maintain, and does
     <h1 class="primary-feature--headline js-toggle">Title</h1>
 ```
 * Do not use a 'js-' class to attach styles to an element.
-
-## Rule Properties and Values
-
-* Avoid using '!important' to override styles. 
-
-### Order of CSS Property Declarations (Property: Value; pairs)
-
-* for a full list of all SCSS properties and their orders, [read the SCSS properties](#scss-rule-construction-and-property-order)
-* Property declaration should be alphabetical
-* Property declarations should not be written in shorthand:
-    * common overused shorthand properties include:
-        * padding
-        * margin
-        * font
-        * background
-        * border
-        * border-radius
-```css
-    // Wrong
-    .example-class {
-        padding: 0 0 1rem 0;
-    }
-    
-    // Right
-    .example-class {
-        padding-bottom: 0;
-        padding-left: 0;
-        padding-right: 0;
-        padding-top: 1rem;
-    }
-```
 
 ## SCSS
 
@@ -562,7 +568,7 @@ _partial-file-example.scss
 ```
 
 ## Print Styles
-* Print styles can be placed on elements rather than selectors, even though there might be a specificity issue that could arise it is more important to target as wide a swath of code as possible with as little css.
+* Try to attach print styles on elements rather than selectors. It is more important to target as much code as possible with as little css. The 'print' attribute, when used to invoke the print stylesheet, should help avoid any specificity conflicts. 
 ```scss
 	@media print {
 		body {
