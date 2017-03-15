@@ -1,11 +1,12 @@
 ## Contents
-[CSS File Construction](#css-file-construction)
-[Tools](#pre-processor)
+[CSS File Construction](#css-file-construction)  
+[Tools](#pre-processor)  
 [Formatting](#css-rule-formatting)
  * [Spacing](#spacing)
  * [Measurements](#measurements)
  * [Comments](#comments)
- * [Colors](#colors)
+ * [Colors](#colors)  
+ 
 [SCSS](#scss)  
 [Print Styles](#print-styles)
 
