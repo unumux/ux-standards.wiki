@@ -1,10 +1,11 @@
 ## Contents
-[CSS File Construction](#css-file-construction)  
-[Tools](#pre-processor)  
+[CSS File Construction](#css-file-construction)
+[Tools](#pre-processor)
 [Formatting](#css-rule-formatting)
  * [Spacing](#spacing)
  * [Measurements](#measurements)
- * [Comments](#comments)  
+ * [Comments](#comments)
+ * [Colors](#colors)
 [SCSS](#scss)  
 [Print Styles](#print-styles)
 
@@ -36,7 +37,7 @@ The goal is a CSS/SCSS document that is easy to read, easy to maintain, and does
     * Strive for component-based modules, not content-based
 * [OOCSS](https://github.com/stubbornella/oocss/wiki) is a good reference for structural composition (reusable chunks of css for specific modules/components) 
 
-## Formatting
+## CSS Rule Formatting
 
 ### Spacing
 
@@ -85,9 +86,7 @@ The goal is a CSS/SCSS document that is easy to read, easy to maintain, and does
 * Use up to 10 decimal places in em units to ensure accuracy - overkill I know but hey
 * Use units when measuring dimensions (margins, borders, padding etc).
 
-### CSS Rule Formatting
-
-#### Order of CSS Property Declarations (Property: Value; pairs)
+### Order of CSS Property Declarations (Property: Value; pairs)
 
 * for a full list of all SCSS properties and their orders, [read the SCSS properties](#scss-rule-construction-and-property-order)
 * Property declaration should be alphabetical
@@ -360,7 +359,7 @@ The goal is a CSS/SCSS document that is easy to read, easy to maintain, and does
 ```
 * Do not use a 'js-' class to attach styles to an element.
 
-## SCSS
+## SCSS Formatting
 
 ### SCSS Basics
 
