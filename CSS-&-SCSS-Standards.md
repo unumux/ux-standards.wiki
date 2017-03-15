@@ -4,9 +4,13 @@
 [Formatting](#css-rule-formatting)
  * [Spacing](#spacing)
  * [Measurements](#measurements)
- * [Comments](#comments)
+ * [Order](#order-of-css-property-declarations-property-value-pairs)
  * [Colors](#colors)  
- 
+ * [Comments](#comments)
+ * [Fonts](#fonts)
+ * [Media Queries](#media-queries)
+ * [Values](#values)
+
 [SCSS](#scss)  
 [Print Styles](#print-styles)
 
