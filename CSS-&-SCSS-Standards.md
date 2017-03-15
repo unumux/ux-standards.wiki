@@ -574,7 +574,8 @@ _partial-file-example.scss
 ```
 
 ## Print Styles
-* Try to write print styles to elements rather than selectors. It is more important to target as much code with as little css as possible than write more lines to address specific classes. The 'print' attribute, when used to invoke the print stylesheet, should help avoid any specificity conflicts. 
+* Try to write print styles to elements rather than selectors. It is more important to target as much code with as little css as possible than write more lines to address specific classes. 
+* The 'print' attribute, when used to invoke the print stylesheet, should help avoid any specificity conflicts. 
 ```scss
 	@media print {
 		body {
