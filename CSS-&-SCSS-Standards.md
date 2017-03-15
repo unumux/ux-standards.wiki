@@ -574,7 +574,7 @@ _partial-file-example.scss
 ```
 
 ## Print Styles
-* Try to attach print styles on elements rather than selectors. It is more important to target as much code as possible with as little css. The 'print' attribute, when used to invoke the print stylesheet, should help avoid any specificity conflicts. 
+* Try to write print styles to elements rather than selectors. It is more important to target as much code with as little css as possible than write more lines to address specific classes. The 'print' attribute, when used to invoke the print stylesheet, should help avoid any specificity conflicts. 
 ```scss
 	@media print {
 		body {
@@ -590,7 +590,7 @@ _partial-file-example.scss
 	}
 ```  
 
-_Some of the example rules may have to be repeated as necessary for any specifically styled content that might supercede it in specificity, and/or suffoxed with an !important tag_
+_Some of the example rules **may** have to be repeated as necessary for any specifically styled content that might supercede it in specificity, and/or suffoxed with an !important tag_
 
 * Include a print styles partial within the base elements file:
 ```scss
