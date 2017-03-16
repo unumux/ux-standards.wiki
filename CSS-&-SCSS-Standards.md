@@ -1,7 +1,7 @@
 ## Contents
 [CSS File Construction](#css-file-construction)  
-[Tools](#pre-processor)  
-[CSS Formatting](#css-rule-formatting)
+* [Tools](#pre-processor)  
+[CSS Rule Formatting](#css-rule-formatting)
  * [Spacing](#spacing)
  * [Measurements](#measurements)
  * [Order](#order-of-css-property-declarations-property-value-pairs)
