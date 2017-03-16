@@ -21,8 +21,14 @@
 [SCSS Formatting](#scss-formatting)  
 * [Folder Contstruction](#scss-folder-structure)
 * [Partial Construction](#scss-partial-structure)  
+* [SCSS Variables](#scss-variables)
+* [SCSS Mixins](#scss-mixins)
+* [SCSS Selector Construction](#scss-selector-construction-and-propertyvalue-organization)  
 
-[Print Style Formatting](#print-styles)
+[Print Style Formatting](#print-styles)  
+* [Print Stylesheet Navigation](#print-stylesheet-navigation)
+* [Print Stylesheet Links](#print-stylesheet-links)
+* [Print Floats](#print-floats)  
 
 [Future Discussion Items](#star-future-discussion-items) 
 
@@ -726,7 +732,7 @@ Use something like:
 ```
 * To print out URLS behind links for the web. The second one appends relative links to the end of the URL that is within the parentheses. 
 
-### Floats
+### Print Floats
 * Floats that contain more than 1 page of information have a tendency to not print out after the first page. To solve that, set the float of the element to ‘none’ (float: none !important;) on whichever element needs it, only adding the important if necessary. This puts the content of the float back in the normal doc flow.
 * Use margins for all spatial requirements. Some browsers do not handle padding well for print.
 
