@@ -1,5 +1,5 @@
 ## Contents
-| Nav                                                                            | Nav                                                 |
+| Nav                                                                            |                                                     |
 | -------------------------------------------------------------------------------|---------------------------------------------------- |
 | [CSS File Construction](#css-file-construction)                                | [SCSS Formatting](#scss-formatting)                 |
 | * [Tools](#pre-processor)                                                      | * [Folder Contstruction](#scss-folder-structure)    |
