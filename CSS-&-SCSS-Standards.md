@@ -196,12 +196,14 @@ _This is a living document, and as such should be amended as real-life examples 
 * Use shorthand hex notation where available:
 ```css
     .example-class {
-        color: #ffffff; //regular hex notation
+        //regular 6 char hex notation
+        color: #ffffff; 
     }
   
     // Right
     .example-class {
-        color: #fff; //shortened hex notation
+        //shortened 3 char hex notation
+        color: #fff; 
     }
 ```
 * Do not use named colors:  
