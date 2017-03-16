@@ -1,27 +1,25 @@
 ## Contents
-[CSS File Construction](#css-file-construction)  
-* [Tools](#pre-processor)  
-[CSS Rule Formatting](#css-rule-formatting)
- * [Spacing](#spacing)
- * [Measurements](#measurements)
- * [Order](#order-of-css-property-declarations-property-value-pairs)
- * [Colors](#colors)  
- * [Comments](#comments)
- * [Fonts](#fonts)
- * [Media Queries](#media-queries)
- * [Values](#values)
- * [Selectors](#html-and-attribute-selectors)
- * [Classes](#classes)
- * [IDs](#ids)
- * [Specificity](#specificity)
- * [Nesting](#nesting)
- * [Javascript Hooks](#javascript-hooks)
+|--------------------------------------------------------------------------------|-----------------------------------------------------|
+| [CSS File Construction](#css-file-construction)                                | [SCSS Formatting](#scss-formatting)                 |
+| * [Tools](#pre-processor)                                                      | * [Folder Contstruction](#scss-folder-structure)    |
+| [CSS Rule Formatting](#css-rule-formatting)                                    | * [Partial Construction](#scss-partial-structure)   |
+| * [Spacing](#spacing)                                                          |                                                     |
+| * [Measurements](#measurements)                                                |                                                     |
+| * [Order](#order-of-css-property-declarations-property-value-pairs)            |                                                     |
+| * [Colors](#colors)                                                            |-----------------------------------------------------|
+| * [Comments](#comments)                                                        | [Print Style Formatting](#print-styles)             |
+| * [Fonts](#fonts)                                                              |                                                     |
+| * [Media Queries](#media-queries)                                              |                                                     |
+| * [Values](#values)                                                            |                                                     |
+| * [Selectors](#html-and-attribute-selectors)                                   |                                                     |
+| * [Classes](#classes)                                                          |                                                     |
+| * [IDs](#ids)                                                                  |                                                     |
+| * [Specificity](#specificity)                                                  |                                                     |
+| * [Nesting](#nesting)                                                          |                                                     |
+| * [Javascript Hooks](#javascript-hooks)                                        |                                                     |
+|--------------------------------------------------------------------------------|-----------------------------------------------------|
 
-[SCSS Formatting](#scss-formatting)  
-* [Folder Contstruction](#scss-folder-structure)
-* [Partial Construction](#scss-partial-structure)  
 
-[Print Style Formatting](#print-styles)
 
 [Future Discussion Items](#star-future-discussion-items) 
 
