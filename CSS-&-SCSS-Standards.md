@@ -1,12 +1,13 @@
 ## Contents
-|--------------------------------------------------------------------------------|-----------------------------------------------------|
+
+| -------------------------------------------------------------------------------|---------------------------------------------------- |
 | [CSS File Construction](#css-file-construction)                                | [SCSS Formatting](#scss-formatting)                 |
 | * [Tools](#pre-processor)                                                      | * [Folder Contstruction](#scss-folder-structure)    |
 | [CSS Rule Formatting](#css-rule-formatting)                                    | * [Partial Construction](#scss-partial-structure)   |
 | * [Spacing](#spacing)                                                          |                                                     |
 | * [Measurements](#measurements)                                                |                                                     |
 | * [Order](#order-of-css-property-declarations-property-value-pairs)            |                                                     |
-| * [Colors](#colors)                                                            |-----------------------------------------------------|
+| * [Colors](#colors)                                                            |---------------------------------------------------- |
 | * [Comments](#comments)                                                        | [Print Style Formatting](#print-styles)             |
 | * [Fonts](#fonts)                                                              |                                                     |
 | * [Media Queries](#media-queries)                                              |                                                     |
@@ -17,7 +18,7 @@
 | * [Specificity](#specificity)                                                  |                                                     |
 | * [Nesting](#nesting)                                                          |                                                     |
 | * [Javascript Hooks](#javascript-hooks)                                        |                                                     |
-|--------------------------------------------------------------------------------|-----------------------------------------------------|
+
 
 
 
