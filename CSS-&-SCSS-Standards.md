@@ -1,5 +1,5 @@
 ## Contents
-
+| Nav                                                                            | Nav                                                 |
 | -------------------------------------------------------------------------------|---------------------------------------------------- |
 | [CSS File Construction](#css-file-construction)                                | [SCSS Formatting](#scss-formatting)                 |
 | * [Tools](#pre-processor)                                                      | * [Folder Contstruction](#scss-folder-structure)    |
@@ -7,7 +7,7 @@
 | * [Spacing](#spacing)                                                          |                                                     |
 | * [Measurements](#measurements)                                                |                                                     |
 | * [Order](#order-of-css-property-declarations-property-value-pairs)            |                                                     |
-| * [Colors](#colors)                                                            |---------------------------------------------------- |
+| * [Colors](#colors)                                                            |                                                     |
 | * [Comments](#comments)                                                        | [Print Style Formatting](#print-styles)             |
 | * [Fonts](#fonts)                                                              |                                                     |
 | * [Media Queries](#media-queries)                                              |                                                     |
