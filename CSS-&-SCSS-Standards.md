@@ -385,20 +385,20 @@ _This is a living document, and as such should be amended as real-life examples 
 
 ### SCSS Folder Structure
 
-_this needs more review, it is now out of sync with the framework..._
+_this needs more review, it is now out of sync with the framework and should probably link back over to it..._
 * There should be only one .CSS file in the "style" root, only one .SCSS file, and folders for mixins and components:  
     * **styles** - (project's root styles folder)
-        * site.min.css
-        * site.scss
+        * styles.min.css
+        * styles.scss
         * **mixins** (folder)
         * **components** (folder)
-* The site.scss file would pull in the mixins, base styles, vars and component index:  
+* The styles.scss file would pull in the mixins, base styles, vars and component index:  
 ```scss
-    // Root site.scss
-    @import "./components/index";
-    @import "./mixins/index";
+    // Root styles.scss
+    @import "./components/components";
+    @import "./mixins/mixins";
 ```
-* The root components index will import the base file for each of the component files nested in their own specific component folder:
+* The root components index(_components.scss) will import the base file for each of the component files nested in their own specific component folder:
 ```scss
     // Base Component Index - the file in the root of the components folder
     @import "./banner/styles/banner";
