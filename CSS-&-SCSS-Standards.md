@@ -20,6 +20,7 @@
 [SCSS Formatting](#scss-formatting)  
 * [Folder Contstruction](#scss-folder-structure)
 * [Partial Construction](#scss-partial-structure)  
+
 [Print Style Formatting](#print-styles)
 
 [Future Discussion Items](#star-future-discussion-items) 
