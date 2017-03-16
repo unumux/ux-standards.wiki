@@ -18,6 +18,8 @@
  * [Javascript Hooks](#javascript-hooks)
 
 [SCSS Formatting](#scss-formatting)  
+* [Folder Contstruction](#scss-folder-structure)
+* [Partial Construction](#scss-partial-construction)
 [Print Style Formatting](#print-styles)
 
 [Future Discussion Items](#star-future-discussion-items) 
@@ -372,7 +374,45 @@ The goal is a CSS/SCSS document that is easy to read, easy to maintain, and does
 
 ## SCSS Formatting
 
-### SCSS Basics
+### SCSS Folder Structure
+
+* There should be only one .CSS file in the "style" root, only one .SCSS file, and folders for mixins and components:  
+    * **styles** - (project's root styles folder)
+        * site.min.css
+        * site.scss
+        * **mixins** (folder)
+        * **components** (folder)
+* The site.scss file would pull in the mixins, base styles, vars and component index:  
+```scss
+    // Root site.scss
+    @import "./components/index";
+    @import "./mixins/index";
+```
+* The root components index will import the base file for each of the component files nested in their own specific component folder:
+```scss
+    // Base Component Index - the file in the root of the components folder
+    @import "./banner/styles/banner";
+    @import "./breadcrumbs/styles/breadcrumbs";
+    @import "./button/styles/button";
+    @import "./dialog/styles/dialog";
+```
+* The component index file should be the name of component - this helps when you have many components open in text editor. This file imports the .scss partials that make up the component, and creates a base mixin:
+```scss
+    // Individual Component root file - for ex. 'banner.scss'
+    @mixin base() {
+        text-align: center;
+    }
+     
+   .banner {
+        @include base;
+
+        @import "./heading";
+        @import "./subheading";
+        @import "./actions";
+    }
+```
+
+### SCSS Partial Structure
 
 * All sass partials should be prefixed with an underscore and use the .scss file extension:
 ```html
@@ -539,44 +579,6 @@ _partial-file-example.scss
         @import "heading";
         @import "subheading";
     } 
-```
-
-### SCSS Folder Structure for Partials
-
-* There should be only one .CSS file in the "style" root, only one .SCSS file, and folders for mixins and components:  
-    * **styles** - (project's root styles folder)
-        * site.min.css
-        * site.scss
-        * **mixins** (folder)
-        * **components** (folder)
-* The site.scss file would pull in the mixins, base styles, vars and component index:  
-```scss
-    // Root site.scss
-    @import "./components/index";
-    @import "./mixins/index";
-```
-* The root components index will import the base file for each of the component files nested in their own specific component folder:
-```scss
-    // Base Component Index - the file in the root of the components folder
-    @import "./banner/styles/banner";
-    @import "./breadcrumbs/styles/breadcrumbs";
-    @import "./button/styles/button";
-    @import "./dialog/styles/dialog";
-```
-* The component index file should be the name of component - this helps when you have many components open in text editor. This file imports the .scss partials that make up the component, and creates a base mixin:
-```scss
-    // Individual Component root file - for ex. 'banner.scss'
-    @mixin base() {
-        text-align: center;
-    }
-     
-   .banner {
-        @include base;
-
-        @import "./heading";
-        @import "./subheading";
-        @import "./actions";
-    }
 ```
 
 ## Print Styles
