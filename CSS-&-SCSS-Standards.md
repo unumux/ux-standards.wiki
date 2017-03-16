@@ -29,10 +29,10 @@
 ## Purpose
 
 This document is a collection of enterprise standards and best practices regarding CSS and styling.
-The purpose of this document is to be a single source of truth for consistent CSS/SCSS across the Unum enterprise,
-as well as a reference point that a developer may use to find information.
-This is a living document, and as such should be amended as real-life examples are discovered and addressed.
-The goal is a CSS/SCSS document that is easy to read, easy to maintain, and does what it is supposed to do.
+The purpose of this document is to be a single source of truth for consistent CSS/SCSS across the enterprise,
+as well as a reference point that developers may use to find information.
+The goal is to provide a set of standards to help create a CSS/SCSS document that is easy to read and easy to maintain.
+_This is a living document, and as such should be amended as real-life examples are discovered and addressed._
 
 ## CSS File Construction
 
