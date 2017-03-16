@@ -199,15 +199,16 @@ _This is a living document, and as such should be amended as real-life examples 
         color: #ffffff; //regular hex notation
     }
   
-    // Should be
+    // Right
     .example-class {
         color: #fff; //shortened hex notation
     }
 ```
 * Do not use named colors:  
 ```css 
+    // Wrong
     .example-class {
-        color: blue; //bad   
+        color: blue;   
     }
 ```
 * For examples of color variables, see the section in [SCSS Color Variables](#scss-variables)
@@ -224,12 +225,12 @@ _This is a living document, and as such should be amended as real-life examples 
 * Ensure comments are user-friendly (can easily be understood by other devs)
 * highlight purpose or context of item being explained in comment
 ```css 
-    // Bad example of a comment:
+    // Wrong
     // Class Name
     .example-class {...}
 
-    // Good example of a comment:
-    // Wrapping element for .class-a and .class-b
+    // Right
+    // Wrapping element for .class-example__heading
     .example-class {...}
 ```
 * Length of code or comment lines should be 80 characters or less:
