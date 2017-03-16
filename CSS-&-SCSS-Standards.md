@@ -1,7 +1,7 @@
 ## Contents
 [CSS File Construction](#css-file-construction)  
 [Tools](#pre-processor)  
-[Formatting](#css-rule-formatting)
+[CSS Formatting](#css-rule-formatting)
  * [Spacing](#spacing)
  * [Measurements](#measurements)
  * [Order](#order-of-css-property-declarations-property-value-pairs)
@@ -10,9 +10,15 @@
  * [Fonts](#fonts)
  * [Media Queries](#media-queries)
  * [Values](#values)
+ * [Selectors](#html-and-attribute-selectors)
+ * [Classes](#classes)
+ * [IDs](#ids)
+ * [Specificity](#specificity)
+ * [Nesting](#nesting)
+ * [Javascript Hooks](#javascript-hooks)
 
-[SCSS](#scss)  
-[Print Styles](#print-styles)
+[SCSS Formatting](#scss-formatting)  
+[Print Style Formatting](#print-styles)
 
 [Future Discussion Items](#star-future-discussion-items) 
 
