@@ -385,6 +385,7 @@ _This is a living document, and as such should be amended as real-life examples 
 
 ### SCSS Folder Structure
 
+_this needs more review, it is now out of sync with the framework..._
 * There should be only one .CSS file in the "style" root, only one .SCSS file, and folders for mixins and components:  
     * **styles** - (project's root styles folder)
         * site.min.css
